@@ -1,0 +1,23 @@
+version: "1.0.0"
+status: "proposed"
+product:
+  name: "Fill from host"
+  primary_tasks: []
+  content_types: []
+  brand_direction: "Use approved host art direction"
+  density_by_task: {}
+  page_strategies: [] # Optional: page/region, user task, content roles, emphasis; combine strategies as needed.
+engineering:
+  deployment_target: "Read host setting"
+  ui_framework: "SwiftUI/UIKit/hybrid"
+  token_source: "Read host source of truth"
+  architecture: "Preserve host"
+  routes: "Read host semantic routing"
+  tests: "Read host test commands"
+overrides: []
+# Each entry: rule_ids, scope, reason, replacement, evidence, tests, owner, status.
+validation:
+  devices: []
+  appearances: ["light", "dark", "highContrast"]
+  text_sizes: ["default", "large", "accessibility5"]
+  locales: ["zh-Hans", "mixed", "RTL"]

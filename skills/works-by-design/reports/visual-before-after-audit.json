@@ -1,0 +1,12 @@
+{
+  "changedFraction" : 0.016013993003498251,
+  "changedPixels" : 16022,
+  "comparedPixels" : 1000500,
+  "height" : 1334,
+  "ignoredTopPixels" : 0,
+  "limits" : "Pixel similarity only; independent capture provenance and visual review required.",
+  "meanAbsoluteChannelDelta" : 0.73652207229718469,
+  "status" : "FAIL",
+  "threshold" : 0.001,
+  "width" : 750
+}

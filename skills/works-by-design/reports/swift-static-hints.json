@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+      "line": 121,
+      "code": "GLOBAL_ANIMATION",
+      "original_rule": "E5-34",
+      "message": "Check explicit value binding and animation scope.",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+      "line": 181,
+      "code": "GLASS_SCOPE",
+      "original_rule": "E7-03",
+      "message": "Review content/control layer and availability; glass is not automatically wrong.",
+      "status": "REVIEW_REQUIRED"
+    }
+  ],
+  "limits": "Heuristic hints only. No findings does not prove visual or accessibility quality."
+}

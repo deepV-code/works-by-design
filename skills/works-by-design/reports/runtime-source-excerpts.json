@@ -1,0 +1,365 @@
+{
+  "scope": "B/C1/C3 only. Exact old runtime excerpts; original source and Source Ledger remain unchanged. Other topics are not migrated.",
+  "blocks": [
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000022",
+      "source_lines": [
+        42,
+        44
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000022 / L42–L44\n```text\nB-01\n颜色必须具有明确职责\n建立基础色、品牌色、语义色、类别色和数据色等角色。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000023",
+      "source_lines": [
+        45,
+        47
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000023 / L45–L47\n```text\nB-02\n类别色与状态色分离\n同一个类别不能因为状态变化而随意改变身份色。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000024",
+      "source_lines": [
+        48,
+        50
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000024 / L48–L50\n```text\nB-03\n优先使用感知均匀的色彩方法\n设计阶段可使用 OKLCH 建立色阶，最终进行色域转换与验证。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000025",
+      "source_lines": [
+        51,
+        53
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000025 / L51–L53\n```text\nB-04\n不使用固定色彩面积比例\n根据视觉注意力、内容重要性和对比关系分配颜色。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000026",
+      "source_lines": [
+        54,
+        56
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000026 / L54–L56\n```text\nB-05\n先建立中性色体系\n先确定页面环境、背景和表面，再建立品牌色。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000027",
+      "source_lines": [
+        57,
+        59
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000027 / L57–L59\n```text\nB-06\n颜色必须符合数据类型\n分类、连续数值和正负偏差使用不同的数据配色逻辑。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000028",
+      "source_lines": [
+        60,
+        62
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000028 / L60–L62\n```text\nB-07\n深色模式必须重新设计色阶\n保持语义身份，调整明度、色度和层次。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000029",
+      "source_lines": [
+        63,
+        65
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000029 / L63–L65\n```text\nB-08\n颜色必须通过对比度验收\n检查浅色、深色和增强对比度环境。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000030",
+      "source_lines": [
+        66,
+        68
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000030 / L66–L68\n```text\nB-09\n禁止仅通过颜色传达重要信息\n使用文字、图标、形状等提供冗余信息。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000031",
+      "source_lines": [
+        69,
+        71
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000031 / L69–L71\n```text\nB-10\n考虑文化和本地化\n颜色语义应根据语言、地区和业务场景确定。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000032",
+      "source_lines": [
+        72,
+        74
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000032 / L72–L74\n```text\nB-11\n合理管理色彩空间\n根据显示设备和内容需求选择 sRGB 或 Display P3。\n```\n\n"
+    },
+    {
+      "topic": "B",
+      "source_record_key": "SRC-000033",
+      "source_lines": [
+        75,
+        77
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000033 / L75–L77\n```text\nB-12\n优先使用语义 Token\n组件不应直接依赖随意编写的 HEX 色值。\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000034",
+      "source_lines": [
+        78,
+        80
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000034 / L78–L80\n```text\nC1-01\n先定义页面主要任务，再设计布局\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000035",
+      "source_lines": [
+        81,
+        83
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000035 / L81–L83\n```text\nC1-02\n先确定信息优先级，再分配视觉层级\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000036",
+      "source_lines": [
+        84,
+        86
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000036 / L84–L86\n```text\nC1-03\n每个主要视口应有明确的主视觉锚点\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000037",
+      "source_lines": [
+        87,
+        89
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000037 / L87–L89\n```text\nC1-04\n视觉焦点不必位于几何中心\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000038",
+      "source_lines": [
+        90,
+        92
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000038 / L90–L92\n```text\nC1-05\n通过尺寸、对比、位置和间距建立层级\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000039",
+      "source_lines": [
+        93,
+        95
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000039 / L93–L95\n```text\nC1-06\n根据视觉重量而不是组件数量建立平衡\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000040",
+      "source_lines": [
+        96,
+        98
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000040 / L96–L98\n```text\nC1-07\n留白必须承担分组、聚焦或节奏职责\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000041",
+      "source_lines": [
+        99,
+        101
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000041 / L99–L101\n```text\nC1-08\n优先使用对齐和邻近关系组织内容\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000042",
+      "source_lines": [
+        102,
+        104
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000042 / L102–L104\n```text\nC1-09\n避免多个元素同时争夺最高视觉优先级\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000043",
+      "source_lines": [
+        105,
+        107
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000043 / L105–L107\n```text\nC1-10\n使用实际内容进行截图审查和迭代\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000044",
+      "source_lines": [
+        108,
+        110
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000044 / L108–L110\n```text\nC1-11\n动态字体下必须保持层级关系\n必须\n```\n\n"
+    },
+    {
+      "topic": "C1",
+      "source_record_key": "SRC-000045",
+      "source_lines": [
+        111,
+        113
+      ],
+      "exact_runtime_block": "### 旧汇总源片段 — SRC-000045 / L111–L113\n```text\nC1-12\n视觉层级应符合页面任务和自然阅读顺序\n必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000060",
+      "source_lines": [
+        170,
+        170
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000060 / L170–L170\n```text\nC3-01\t根据用户任务确定信息密度，而不是根据审美偏好\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000061",
+      "source_lines": [
+        171,
+        171
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000061 / L171–L171\n```text\nC3-02\t区分信息密度、视觉密度、交互密度与认知负担\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000062",
+      "source_lines": [
+        172,
+        172
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000062 / L172–L172\n```text\nC3-03\t追求最低必要复杂度，而不是最少信息\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000063",
+      "source_lines": [
+        173,
+        173
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000063 / L173–L173\n```text\nC3-04\t优先消除无意义的视觉与信息冗余\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000064",
+      "source_lines": [
+        174,
+        174
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000064 / L174–L174\n```text\nC3-05\t根据内容性质选择列表、网格、卡片、图表等容器\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000065",
+      "source_lines": [
+        175,
+        175
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000065 / L175–L175\n```text\nC3-06\t不将卡片作为所有内容的默认容器\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000066",
+      "source_lines": [
+        176,
+        176
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000066 / L176–L176\n```text\nC3-07\t相关信息优先共享标题、单位和上下文\t推荐\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000067",
+      "source_lines": [
+        177,
+        177
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000067 / L177–L177\n```text\nC3-08\t通过渐进式披露呈现次级信息与高级功能\t推荐\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000068",
+      "source_lines": [
+        178,
+        178
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000068 / L178–L178\n```text\nC3-09\t不隐藏高频操作、必要信息与重要异常\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000069",
+      "source_lines": [
+        179,
+        179
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000069 / L179–L179\n```text\nC3-10\t不将需要直接比较的信息分散到不同页面\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000070",
+      "source_lines": [
+        180,
+        180
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000070 / L180–L180\n```text\nC3-11\t同类信息使用一致的视觉结构和位置\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000071",
+      "source_lines": [
+        181,
+        181
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000071 / L181–L181\n```text\nC3-12\t根据页面任务决定信息密度，允许跨页面变化\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000072",
+      "source_lines": [
+        182,
+        182
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000072 / L182–L182\n```text\nC3-13\t图表必须服务于信息理解或比较\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000073",
+      "source_lines": [
+        183,
+        183
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000073 / L183–L183\n```text\nC3-14\t空间不足时优先重排内容，而非牺牲可读性\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000074",
+      "source_lines": [
+        184,
+        184
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000074 / L184–L184\n```text\nC3-15\t保留必要的无障碍信息冗余\t必须\n```\n\n"
+    },
+    {
+      "topic": "C3",
+      "source_record_key": "SRC-000075",
+      "source_lines": [
+        185,
+        185
+      ],
+      "exact_runtime_block": "### 旧汇总源摘要 — SRC-000075 / L185–L185\n```text\nC3-16\t使用真实内容和典型用户任务验收信息组织效率\t必须\n```\n"
+    }
+  ]
+}

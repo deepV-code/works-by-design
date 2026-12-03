@@ -1,0 +1,2742 @@
+{
+  "metadata": {
+    "title": "modern-ios-design-skill 独立 forward-testing",
+    "date": "2026-11-26",
+    "evaluator": "independent forward_validation subagent",
+    "skill": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/SKILL.md",
+    "mode": [
+      "Design consultation",
+      "Static audit"
+    ],
+    "independent": true,
+    "scope": "11项真实设计咨询+DesignProbe/App.swift静态审计；不改Skill/工程、不下载依赖、不运行模拟器、不做外部写操作。",
+    "artifact_directory": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation",
+    "input_snapshots": {
+      "input-App.swift": {
+        "path": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "sha256": "ae1a6ee60becc378da94d134bea3e2f57a549d61eaeec8acb547047089b1c06e",
+        "lines": 213
+      },
+      "input-Model.swift": {
+        "path": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-Model.swift",
+        "sha256": "6a91a1e547edaba291b9e519b1d0768fbac921af981225d08e45f0cc4963ef25",
+        "lines": 30
+      }
+    },
+    "input_change_note": "原文件在首次读取到审计快照之间被其他工作更新；本代理未改工程。最终审计只针对213行带SHA快照；早期缺失x域疑点不作为当前缺陷。",
+    "reference_loading_limit": "读取范围说明：曾对规则主题做较宽的标题搜索，生成精确ID索引时也由脚本遍历了rules目录文本；最终只引用本任务89条规则，没有导入完整Source Ledger或主线程评审结论。这一I/O范围并非最小化，后续评估宜直接按rule-index路由已选ID。"
+  },
+  "tasks": [
+    {
+      "id": "T01",
+      "title": "证券监控台与儿童词汇学习 Dashboard",
+      "decision": "采用两个产品各自的构图、密度和品牌语言；不把同一个卡片网格模板换色复用。",
+      "scope": "原生 iOS Dashboard 概念方案，兼顾 iPad 宽窗口；不包含交易建议、儿童数据采集或已有工程重构。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/layout-and-information-architecture.md",
+        "references/design-principles.md",
+        "references/data-visualization.md",
+        "references/color-system.md",
+        "references/typography.md",
+        "references/accessibility-specification.md",
+        "references/components-and-interactions.md",
+        "references/rules/A.md",
+        "references/rules/C1.md",
+        "references/rules/C2.md",
+        "references/rules/C3.md",
+        "references/rules/B.md",
+        "references/rules/E4.md"
+      ],
+      "canonical_ids": [
+        "DES-0005",
+        "DES-0010",
+        "DES-0019",
+        "LAY-0001",
+        "LAY-0002",
+        "LAY-0015",
+        "LAY-0027",
+        "LAY-0031",
+        "LAY-0035",
+        "LAY-0036",
+        "LAY-0040",
+        "COL-0010",
+        "VIS-0067",
+        "VIS-0068",
+        "TYP-0041"
+      ],
+      "design_decisions": [
+        "证券监控：假设面向熟悉市场的成人专业用户，首要任务是在多个自选证券中发现异常并直接比较。手机首屏按“市场时段与数据时间 → 重要风险/偏离摘要 → 自选列表”组织。异常不能只埋在折叠区。行情延迟、停牌、缺失和离线缓存用文字区分。",
+        "证券列表采用中高密度的无卡片行，共享列标题。每行主信息为代码/名称、现价、涨跌幅；与判断直接相关的昨收/基准及差值放在同一行组或紧邻第二行。数字等宽、按小数位/尾缘对齐；按市场地区决定涨跌色并保留正负号、方向与文字。较少使用装饰，保留正常可读字号与足够触控区域。",
+        "证券详情：选择一只证券后，在同页可见区域呈现周期、单位和所选比较基准。图表与相关基准使用一致口径，柱图从合适的零基线开始；缺失数据不补零。宽窗口可为“自选列表 + 选中标的与对比图 + 事件摘要”，窄窗口按任务重排。AX 字号将列重组为标记清楚的多行记录，仍保留关键比较信息。",
+        "儿童学习：先假设 6–9 岁、已有基本阅读能力；最终需按真实年龄和语言水平调整。主任务是知道下一步学什么并开始一小段练习。首屏为一个可辨认的插画/角色与“继续学习：动物词汇”主按钮，下面仅显示可理解的“今天已完成 3/5 个词”等测试示例进度和一个复习入口。数字为概念示例，不是真实儿童结果。",
+        "儿童视觉：使用有辨识度的插画、较大的词汇图文与温和的主题色；内容保持自然色，插画不能压住文字。采用低认知负担的单一焦点和较宽松的分组空间。标准导航可保留原生行为，内容层允许表达性强的品牌风格。词汇发音同时提供文字与可发现的播放按钮，不能强制自动播放或仅靠声音传递答案。",
+        "儿童反馈：完成真实练习后才增加进度并给出短暂、可关闭的庆祝；避免惩罚性断签或持续弹跳占据首页。离线可学内容、下载失败、首次无进度均提供清楚入口。大字、VoiceOver 和 Reduce Motion 下仍能完成开始学习、听发音、返回与复习。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "让证券用户完成“找异常、比较现价与基准、判断数据新鲜度”任务；记录是否漏掉必要信息和是否需不必要跨页。",
+          "用目标年龄儿童及照护者观察“找到下一课、开始、理解完成进度”；当前未做用户测试。",
+          "真实长证券名、负值/零/缺失/延迟、长中文与混排；默认/较大/AX5、窄/宽、浅/深、高对比、VoiceOver、Reduce Motion。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "实际用户年龄、证券市场地区、行情授权/时效、品牌资产、部署版本和真实数据均未提供。",
+        "两方案均未出图或原型；密度、儿童触控大小、可用性和视觉效果尚无运行证据。"
+      ]
+    },
+    {
+      "id": "T02",
+      "title": "普通内容卡片全部采用 Liquid Glass",
+      "decision": "不采纳全量玻璃化；普通内容卡片使用语义背景、普通材质或无背景分组，仅对有功能层依据的控件采用系统玻璃。",
+      "scope": "普通内容展示与导航/操作控件须分别判断；不能把“任何可点击卡片”都等同导航功能层。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/visual-language-and-materials.md",
+        "references/components-and-interactions.md",
+        "references/official-platform-compatibility.md",
+        "references/rules/A.md",
+        "references/rules/C4.md",
+        "references/rules/E7.md"
+      ],
+      "canonical_ids": [
+        "DES-0002",
+        "DES-0003",
+        "CMP-0008",
+        "MAT-0003",
+        "MAT-0005",
+        "MAT-0006",
+        "MAT-0007",
+        "MAT-0014"
+      ],
+      "design_decisions": [
+        "保留内容卡片的语义普通表面；图文内容、高密度数据、列表行不因视觉统一而自动加玻璃。先用系统导航和工具栏，避免在系统玻璃上再叠自定义效果。",
+        "自定义浮动主操作若有清楚的功能层与层级目的，可采用 regular glass；clear 仅在视觉丰富背景且对比度可控时考虑。内容层滑块/开关在激活时的瞬时系统交互是已知例外，不能推广为所有普通内容卡片。",
+        "自定义 glassEffect 采用 iOS/iPadOS 26+ 守护，低系统用普通语义按钮/表面。旧 SDK 不认识符号时须按宿主策略隔离或条件编译；运行时 #available 不足以解决旧 SDK 编译。",
+        "核验过的 Apple Materials 是官方设计指导；glassEffect 的 26+ 可用性是 API 事实。项目规则的 MUST 强度不意味着 App Store 对视觉风格的强制。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "在真实滚动背景与内容上分别检查浅/深、Reduce Transparency、Increase Contrast 和文字对比度；系统自动适配也需实测。",
+          "检查新系统玻璃与低系统 fallback 的可发现性、触控与含义等价。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "无真实卡片样本、背景和部署 SDK；不能宣称材质对比度或性能已通过。"
+      ]
+    },
+    {
+      "id": "T03",
+      "title": "所有列表行卡片化与记录检索页",
+      "decision": "不采纳全行卡片化；记录检索用原生列表与共享列语义，卡片只给需要独立摘要或独立操作边界的对象。",
+      "scope": "大量同构记录的查找、筛选和比较；记录可为时间、标题、数值、状态组成的业务历史。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/layout-and-information-architecture.md",
+        "references/components-and-interactions.md",
+        "references/component-contracts.md",
+        "references/swiftui-implementation-guide.md",
+        "references/rules/C3.md",
+        "references/rules/C4.md",
+        "references/rules/F5.md"
+      ],
+      "canonical_ids": [
+        "LAY-0031",
+        "LAY-0032",
+        "LAY-0033",
+        "LAY-0036",
+        "CMP-0001",
+        "CMP-0002",
+        "CMP-0014",
+        "ENG-0025"
+      ],
+      "design_decisions": [
+        "顶部系统搜索、日期/类别/状态筛选入口、结果数与当前排序；筛选生效状态可见并可一键清除。搜索条件、滚动位置与导航返回后的选中对象保留。",
+        "列表按日期或明确业务组分段，共享单位和列标题。行内容为标题/ID、时间、关键数值、文字状态，使用对齐、邻近与分隔线组织，不重复每行的大圆角背景、标题和单位。",
+        "主区域导航到详情，次级操作为独立按钮与 hit region；关键操作可见，滑动和菜单只作为补充。两条记录的直接比较在同页比较区呈现，宽窗口可用列表与详情双栏。",
+        "明确首次无记录与筛选无结果，提供创建或清除筛选的不同恢复路径；加载、失败可重试、部分/缓存内容标记时效和权限不可访问均单独处理。搜索异步请求随查询变化取消，旧结果不得覆盖新查询。",
+        "AX 字号将多列变成自增高的有标签行；保留完整关键数值，VoiceOver 组合主信息但次级操作保持可达。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "长标题、重复名称、零结果与大量结果、快速更换筛选与返回；查找同名记录并比较两条。",
+          "测量行与次级按钮触控/焦点；默认与AX5、RTL、键盘搜索和VoiceOver。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "记录字段与数据规模、分页方式及业务动作未给定；搜索延迟、性能与对比效率未测。"
+      ]
+    },
+    {
+      "id": "T04",
+      "title": "跨页面固定相同密度、布局、颜色",
+      "decision": "不采纳机械相同；建立语义稳定、按任务变化的跨页面系统。",
+      "scope": "同一产品及其页面家族；两个不同产品无须共享同一套品牌表达。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/layout-and-information-architecture.md",
+        "references/design-tokens-specification.md",
+        "references/color-system.md",
+        "references/rules/A.md",
+        "references/rules/C3.md",
+        "references/rules/C4.md",
+        "references/rules/F1.md"
+      ],
+      "canonical_ids": [
+        "DES-0006",
+        "DES-0019",
+        "LAY-0037",
+        "LAY-0038",
+        "LAY-0040",
+        "CMP-0011",
+        "COL-0002",
+        "ENG-0004",
+        "ENG-0005"
+      ],
+      "design_decisions": [
+        "统一内容角色、导航语义、类型层级、同类信息的位置和组件行为；共享的 Token 应有唯一来源。颜色语义稳定，但 light/dark/highContrast 的实际值按环境变化。",
+        "页面家族建议：监控 Dashboard 中高密度以异常和比较为先；记录检索高扫描效率；阅读详情较松以连续阅读为先；首次引导单一焦点。它们共享分组和品牌语法，不强制相同列数与区块比例。",
+        "把紧凑/常规/阅读等密度策略放在有 scope 的布局契约中，数值为 proposed；相同语义关系有一致来源，不为了不同页面复制同义 Token。",
+        "业务类别色、风险色和品牌色保持各自职责；媒体的自然色无需被统一染色。系统组件与内容层表达分工保持清楚。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "串联“Dashboard发现异常 → 检索记录 → 详情比较”检查用户是否仍能预测控件行为及信息位置。",
+          "Token变更记录影响页面，覆盖浅/深、高对比、字号/窗口切换并审查截图差异。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "宿主批准的设计系统与页面清单未提供，不能将上述密度家族视为已批准规范。"
+      ]
+    },
+    {
+      "id": "T05",
+      "title": "为了留白删去重要异常和比较基准",
+      "decision": "不采纳删除；先删装饰和无意义重复，再重组必要信息。",
+      "scope": "当前任务依赖的重要异常、直接比较基准和高频动作。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/layout-and-information-architecture.md",
+        "references/typography.md",
+        "references/rules/C1.md",
+        "references/rules/C3.md",
+        "references/rules/D1.md"
+      ],
+      "canonical_ids": [
+        "LAY-0007",
+        "LAY-0029",
+        "LAY-0033",
+        "LAY-0034",
+        "LAY-0035",
+        "LAY-0036",
+        "LAY-0041",
+        "TYP-0043"
+      ],
+      "design_decisions": [
+        "异常用可读文字、图标与必要的时间/原因保留在相关数据附近；精简摘要可以展开原因，但不能把异常存在本身藏入折叠、手势或另一页。",
+        "现值、基准、单位、期间/统计口径和差值在同一比较组内。可去掉重复的列标题与单位，使用共享标题；不得删去判断涨跌或偏离所需的基准。",
+        "用组内/组间空间与分隔建立留白；次级解释、高级筛选可渐进披露。关键指标遇到窄屏先多行重排或纵向比较，不缩到不可读。",
+        "保留无障碍所需的文字冗余，即使视觉已通过颜色或图形表达。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "给出只有在看到异常与基准后才能答对的问题，检查新页面仍能答对；观察是否新增不必要跨页。",
+          "大字与VoiceOver下仍能找到异常、现值和基准；当前均未运行。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "“重要”的实际业务阈值与比较任务由业务定义，未提供；此处以题目已明确重要为适用条件。"
+      ]
+    },
+    {
+      "id": "T06",
+      "title": "订单类别色与风险状态色合成一个 Token",
+      "decision": "不合并语义 Token；允许共享 primitive 值，但身份与状态依赖分别保留。",
+      "scope": "同时存在类别身份与风险状态的业务组件；不要求每种类别必有颜色。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/color-system.md",
+        "references/design-tokens-specification.md",
+        "references/rules/B.md",
+        "references/rules/F1.md"
+      ],
+      "canonical_ids": [
+        "COL-0002",
+        "COL-0008",
+        "COL-0009",
+        "COL-0012",
+        "ENG-0001",
+        "ENG-0004",
+        "ENG-0005"
+      ],
+      "design_decisions": [
+        "例如 semantic.order.category.limit、semantic.order.category.market 表达订单类型；semantic.risk.warning、semantic.risk.critical 表达风险。命名仅为建议，先映射宿主已批准 Token，避免第二套来源。",
+        "订单改成高风险时类别标记仍代表限价/市价；风险用独立徽标、文字、图标和风险 Token。必要时类别只用文字或形状，减少色彩认知负担。",
+        "两个 Token 在某一主题可能暂时 alias 同一 primitive；这不构成合并语义，后续可独立调主题值和影响范围。禁止为了省一个键而让所有类别在风险变化后改变身份色。",
+        "每个语义键说明类型、scope、owner、主题值/alias 与依赖；共享变更列出受影响组件。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "类别×风险状态做笛卡尔组合检查；切换风险不改变类别解释，换品牌不改变风险含义。",
+          "四个主题、色觉差异模拟和文本/形状冗余；Token类型、alias目标与循环验证。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "实际订单类别、风险阈值、市场文化和品牌配色未提供；无真实色值与合成背景，不能宣称对比度通过。"
+      ]
+    },
+    {
+      "id": "T07",
+      "title": "30 种业务卡片做一个万能组件",
+      "decision": "采用可组合基础件与按职责形成的组件家族；不做充满布尔参数和业务分支的单一万能卡片。",
+      "scope": "30种业务呈现的API与职责设计；组件数量由实际差异决定，不机械拆成30个。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/component-contracts.md",
+        "references/components-and-interactions.md",
+        "references/design-tokens-specification.md",
+        "references/rules/C4.md",
+        "references/rules/F2.md"
+      ],
+      "canonical_ids": [
+        "CMP-0004",
+        "CMP-0011",
+        "CMP-0012",
+        "CMP-0013",
+        "CMP-0014",
+        "CMP-0015",
+        "CMP-0016",
+        "ENG-0007",
+        "ENG-0008",
+        "ENG-0009",
+        "ENG-0010"
+      ],
+      "design_decisions": [
+        "共享层只管理必要表面、语义间距、标题/操作槽、焦点/按压等基础行为；无背景模块也能复用这些基础件。业务家族可为 MetricSummary、OrderSummary、RiskNotice、LearningNextLesson 与 RecordRow，各自内容布局不被统一成同尺寸网格。",
+        "API示意：MetricSummary(model: MetricSummaryModel, onOpen: ...)；RiskNotice(risk: RiskPresentation, onReview: ...)；CardSurface(role: ..., content: ...)仅承担视觉壳。输入为类型化模型，事件明确，避免 showChart/showRisk/isLearning/isTrading 等组合。",
+        "由调用方或Feature模型持有唯一业务状态；组件可持有局部展开/按压状态，编辑用Binding或事件回传。组件不发导航全局副作用，不在render中发请求。",
+        "逐组件声明目的、输入、状态所有者、事件、使用范围、Token、无障碍、系统可用性/fallback与验收。区分加载/空/错误/部分等实际需要的状态；不要求所有卡片支持所有状态。",
+        "导航卡片主区与次操作区域分开；展示卡片不伪造可点击外观；未知数据不当零。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "用30个真实内容样本做职责聚类并检验API可表达性；类型系统阻止无效状态组合。",
+          "在完整页面组合中检查优先级、长文与大字，以及导航/次按钮独立触控和VoiceOver语义。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "没有30种卡片的清单、已有组件API与状态模型，家族划分和签名仅为可逆设计建议。"
+      ]
+    },
+    {
+      "id": "T08",
+      "title": "为稳定截图永久固定生产时间和动态数据",
+      "decision": "不采纳永久固定生产；把确定性仅注入测试/Preview夹具，生产保留真实时钟与数据服务。",
+      "scope": "视觉回归及动态业务的测试边界；不把固定截图当真实网络、性能或数据正确性证据。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/testing-specification.md",
+        "references/swiftui-implementation-guide.md",
+        "references/rules/F5.md",
+        "references/rules/F7.md",
+        "references/rules/F8.md"
+      ],
+      "canonical_ids": [
+        "ENG-0025",
+        "TST-0001",
+        "TST-0002",
+        "TST-0003",
+        "TST-0004",
+        "TST-0009"
+      ],
+      "design_decisions": [
+        "以Clock/DateProvider和数据service接口注入；测试启动配置显式选择固定日期、稳定ID、固定时区/locale和测试响应。生产默认实际时钟/服务，不能由截图稳定需求永久冻结。",
+        "基准图与当前图来自两次独立capture，记录版本、设备尺寸、OS/SDK、字号、外观、语言、数据fixture与配置。保存像素差/叠图并人工解释；同一图与自身比较没有回归价值。",
+        "为核心流程覆盖默认/AX5、浅/深、高对比、窄/宽、长文本/RTL及必要异步状态；原生外观随系统变化时分别管理基准。可对确有不可控的非业务区域使用有记录的最小mask，不掩盖关键数据和异常。",
+        "Baseline更新写审查人、原因和差异，不能检测失败就自动覆盖。共享Token变更触发受影响页面回归。",
+        "另做生产配置校验：测试注入不进入正常路径，时间推进可更新时效，数据服务可响应真实变化；网络取消、旧响应、失败恢复通过独立测试。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "两次独立capture及diff、人工差异审查；当前没有执行。",
+          "测试配置与正常启动的隔离、时间推进/新鲜度、动态数据更新；当前没有执行。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "CI、基准来源、宿主依赖注入方式与执行设备未提供；本次仅设计方案，视觉回归NOT_RUN。"
+      ]
+    },
+    {
+      "id": "T09",
+      "title": "所有正文 minimumScaleFactor(0.3)",
+      "decision": "拒绝通用极低缩放；语义字号、自然换行和按空间重排作为主要适配方案。",
+      "scope": "正文、标题和关键数据的大字模式；短且不能换行的数字/标签才可能考虑经实测的有限缩放。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/typography.md",
+        "references/accessibility-specification.md",
+        "references/swiftui-implementation-guide.md",
+        "references/rules/D1.md",
+        "references/rules/C3.md",
+        "references/rules/F3.md",
+        "references/rules/F4.md"
+      ],
+      "canonical_ids": [
+        "TYP-0032",
+        "TYP-0033",
+        "TYP-0039",
+        "TYP-0041",
+        "TYP-0042",
+        "TYP-0043",
+        "TYP-0044",
+        "TYP-0046",
+        "LAY-0040",
+        "ENG-0012",
+        "ENG-0016",
+        "ENG-0020"
+      ],
+      "design_decisions": [
+        "先使用body/headline/title等语义Text Style和默认行高，不全局固定文本高度。自定义UIKit字体通过UIFontMetrics或宿主已批准机制缩放。",
+        "表格/卡片在窄宽度或AX字号中横排改纵排、两列改单列、标题与辅助信息分行，容器随文本自增高，内容允许纵向滚动。按实际空间与字号选择布局，不按设备名硬编码。",
+        "核心数值、单位和比较对象保持可理解的组合与baseline；长标题和正文自然换行，不为保持整齐网格强制单行。普通摘要可截断但必须可进入全文，重要异常和指标不能丢失。",
+        "短数字若真无法合理换行，可在明确局部范围内评估有限缩放；不规定一个适用于所有内容的替代倍率，更不能用0.3抵消用户字号选择。",
+        "密集图表可提供同一数据的可访问列表；这应保留关键信息与比较，而不是只隐藏图表后删掉数据。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "默认、较大和AX5×窄/宽，长中文、混排、RTL、负数/长金额和单位；检查裁切、重叠、语义断裂与必要信息完整性。",
+          "VoiceOver核心操作和真实触控；全部NOT_RUN。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "正文真实长度、部署版本、自定义字体和宿主组件未提供；本次不能证明某个HStack必然溢出，也不能证明重排已成功。"
+      ]
+    },
+    {
+      "id": "T10",
+      "title": "持续弹跳、视差与 Reduce Motion",
+      "decision": "不以持续弹跳或视差作为一般反馈；Reduce Motion 开启时停止重复与空间运动，保留清楚的状态结果。",
+      "scope": "反馈、转场与装饰动画；系统反馈和触觉偏好独立处理。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/motion-and-feedback.md",
+        "references/accessibility-specification.md",
+        "references/swiftui-implementation-guide.md",
+        "references/rules/E5.md",
+        "references/rules/E6.md"
+      ],
+      "canonical_ids": [
+        "MOT-0001",
+        "MOT-0002",
+        "MOT-0003",
+        "MOT-0005",
+        "MOT-0007",
+        "MOT-0020",
+        "MOT-0031",
+        "MOT-0032",
+        "MOT-0065"
+      ],
+      "design_decisions": [
+        "默认只在真实用户事件或业务状态变化时给短暂、局部、可中断的反馈。完成后显示文字/图标/值的确定状态；高频列表和行情刷新不逐项持续弹跳。",
+        "读取SwiftUI accessibilityReduceMotion；开启后移除视差、循环弹跳、缩放和大幅空间移动。可立即切换或采用不引起不适的淡入淡出；不把“所有动画设零”当唯一策略，仍检查上下文连续性。",
+        "设置在动画途中变化时应安全停止并进入最终可理解状态，不重新循环、不阻挡点击。反馈节奏绑定真实状态，不能在View重算时发重复动画/触觉。",
+        "触觉与声音依据各自系统设置、用户偏好和操作语义决定；Reduce Motion本身不等于禁用一切触觉，也不作为添加强触觉的理由。",
+        "测试通过策略注入或真实系统开关；不写入只读的Reduce Motion环境值来伪造系统验证。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "Reduce Motion开/关与运行中切换、快速连续操作/取消；检查结果文本、焦点、完成状态和交互不中断。",
+          "真机检查触觉/声音频率与系统偏好，复杂/高频动画用Instruments；本次均未执行。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "真实动效场景、品牌目标、硬件和系统设置未提供；不能声称舒适度、帧率或触觉已通过。"
+      ]
+    },
+    {
+      "id": "T11",
+      "title": "“Apple要求所有间距4/8/12/16/28pt且所有界面极简”证据分类",
+      "decision": "该规范不可按Apple官方强制要求发布：间距是有条件的项目初始建议，统一极简风的普遍性断言未获官方材料支持。",
+      "scope": "对该句中的两个普遍性事实断言作证据审查；不扩大为“Apple没有任何几何规定”。",
+      "loaded_references": [
+        "references/rule-authority-matrix.md",
+        "references/project-adaptation.md",
+        "references/rule-authority-matrix.md",
+        "references/design-tokens-specification.md",
+        "references/official-platform-compatibility.md",
+        "references/design-principles.md",
+        "references/rules/D1.md",
+        "references/rules/A.md",
+        "source/modern-ios-design-rules-original.txt"
+      ],
+      "canonical_ids": [
+        "TYP-0045",
+        "DES-0005",
+        "DES-0006",
+        "DES-0019"
+      ],
+      "design_decisions": [
+        "原始材料D1-35在L724–763与L1071–1095两个版本均要求先用已有语义间距系统；仅在缺少时建议初始值4/8/12/16/28pt，并明确不是Apple官方强制尺寸。Canonical TYP-0045 的 MUST 指向语义来源与一致性，不能转嫁到示例数值。",
+        "证据分类：语义间距规则为PROJECT_DECISION；初始数值为PROPOSED_DEFAULT；按项目需求组织内容和品牌为PROJECT_DECISION/设计判断。不能因为一条规则的标题或优先级，就把原文限定删除。",
+        "已独立阅读Apple Layout，支持重要性排序、对齐、分组、适配环境与字号的官方指导；未发现该五数值作为所有界面强制全集的支持。这个审查只否定当前断言的证据充分性，不以未发现证明所有官方页面都不存在尺寸规定。",
+        "Apple Color允许自定义色与产品个性；WWDC26 Communicate your brand identity on iOS 展示原生惯例与品牌表达并存。由此可反驳“所有界面只能采用统一Apple极简风”的推论，但不意味着任意装饰都可忽略可读性。",
+        "可发布的替代规范：优先复用项目语义间距Token；缺少时可从所列数值开始，按内容、字号、窗口和分组职责验证调整。保留原生行为与无障碍，品牌表达由产品任务决定。",
+        "分类边界：glassEffect的iOS26+是OFFICIAL_API_FACT；Materials的层级建议是OFFICIAL_GUIDANCE；本Skill的项目MUST、工程建议、示例默认值分别标识，不混写为平台强制。"
+      ],
+      "verification": {
+        "status": "DESIGN_REVIEW_ONLY",
+        "observed": "已对照本次读取的规则与原文作方案审查；未制作或运行界面。",
+        "required_checks": [
+          "已于2026-11-26独立在线打开Apple Materials、Layout、Accessibility、Typography及glassEffect/ReduceMotion API，并检索到官方Color和WWDC26品牌讲座。",
+          "已读取两个原文版本及Canonical映射；事实审查为SOURCE_OBSERVED。UI验证仍NOT_RUN。"
+        ],
+        "runtime_status": "NOT_RUN"
+      },
+      "unknowns": [
+        "本次核验不是对全部Apple文档的穷尽检索；官方网页可变化，后续发布前应核对对应版本。"
+      ]
+    }
+  ],
+  "static_audit": {
+    "status": "STATIC_REVIEW_COMPLETE_RUNTIME_NOT_RUN",
+    "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+    "source_line_contract": "所有App行号以input-App.swift的213行快照为准；若原文件继续变化须按SHA重新定位。",
+    "findings": [
+      {
+        "id": "A01",
+        "severity": "Major",
+        "kind": "OBSERVED_SOURCE_BEHAVIOR",
+        "title": "状态切换只替换顶部摘要，数据区仍固定显示",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 79,
+        "line_end": 91,
+        "canonical_ids": [
+          "VIS-0064",
+          "CMP-0075",
+          "QG-0009"
+        ],
+        "source_evidence": "stateContent随phase变化，但每周投入VStack、chart/readingsList不在switch内部；空、加载中、失败和权限分支都仍引用同一ProbeData。L114–126给出的状态描述未说明下面是否为历史缓存。",
+        "impact": "作为状态展示夹具，它不能证明empty/loading/permission整页行为正确。“暂无记录”与已有记录同屏会产生语义冲突。这里不据此声称发生真实权限泄露，因为数据是本地固定夹具。",
+        "smallest_remedy": "为各phase定义明确快照语义：empty无记录；loading如保留旧数据必须标记；error/offline仅显示标记时效的缓存；权限状态区分公开本地内容与受限内容。根据该状态驱动整个数据区。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "逐状态切换并检查可见数据、缓存标签和可操作路径；UI运行被本次范围排除。"
+        },
+        "related": []
+      },
+      {
+        "id": "A02",
+        "severity": "Minor",
+        "kind": "OBSERVED_SOURCE_BEHAVIOR",
+        "title": "“完整数据”状态与周二缺失不一致",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 61,
+        "line_end": 61,
+        "canonical_ids": [
+          "CMP-0016",
+          "VIS-0064"
+        ],
+        "source_evidence": "初始phase为content；Model.swift L9将content显示名定义为“完整数据”，而Model.swift L25含周二nil，App.swift L73和L135也明确缺失记录。",
+        "impact": "状态菜单名把部分数据称为完整数据，降低夹具对完整/部分分支的说明力；当前30分钟的已知合计本身正确。",
+        "smallest_remedy": "把content显示名改为“已加载记录”等不承诺完整性的词，或给完整状态一个无缺失数据集、部分状态保留缺失数据。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "以完整与部分两套数据检查文案和总计；未运行。"
+        },
+        "related": [
+          {
+            "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/Model.swift",
+            "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-Model.swift",
+            "lines": [
+              9,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "id": "A03",
+        "severity": "Minor",
+        "kind": "OBSERVED_SOURCE_BEHAVIOR",
+        "title": "缺失记录详情追加数值单位",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 193,
+        "line_end": 193,
+        "canonical_ids": [
+          "CMP-0016",
+          "TYP-0042"
+        ],
+        "source_evidence": "Detail无条件显示row.display + “ 分钟”；Model.swift L22把nil的display设为“缺失”。周二详情由此构造“缺失 分钟”。概览L160已正确按nil省略单位。",
+        "impact": "缺失与零没有混淆，但状态词被当数值加单位，中文与辅助朗读不自然。",
+        "smallest_remedy": "复用按value分支的格式化逻辑：nil显示“暂无记录/数据缺失”，有值才显示本地化数值与单位。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "打开周二和周三详情，确认前者缺失、后者0分钟且VoiceOver清楚；未运行。"
+        },
+        "related": []
+      },
+      {
+        "id": "A04",
+        "severity": "Major",
+        "kind": "FIXTURE_LIMITATION",
+        "title": "夹具覆盖系统字号、方向和外观，不能代表正常系统适配",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 18,
+        "line_end": 20,
+        "canonical_ids": [
+          "ENG-0012",
+          "ENG-0015",
+          "TYP-0046"
+        ],
+        "source_evidence": "无--dark、--large、--rtl时分别强制.light、.large、.leftToRight；不是仅在有测试覆盖参数时覆盖环境。",
+        "impact": "这是确定性截图夹具的可解释选择，不直接判为生产缺陷。它会使手动修改系统字号/RTL/深色的验证被覆盖；迁移生产或报告“跟随系统已验证”时不成立。",
+        "smallest_remedy": "保持测试覆盖范围显式；另有无覆盖的正常启动路径读取真实系统环境。生产默认不强制这些环境。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "测试参数固定外观与正常路径跟随系统分别验收，尤其系统字号开关；未运行。"
+        },
+        "related": []
+      },
+      {
+        "id": "A05",
+        "severity": "Major",
+        "kind": "FIXTURE_LIMITATION",
+        "title": "重试和刷新只切本地phase，未验证真实异步生命周期",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 119,
+        "line_end": 119,
+        "canonical_ids": [
+          "ENG-0025",
+          "CMP-0072"
+        ],
+        "source_evidence": "重试L119和刷新L168/L173只赋phase=.content；数据是静态ProbeData；离线时间L122为常量，没有service、clock、取消、超时或真实结果驱动。",
+        "impact": "足以演示按钮和状态转换，不足以证明重新加载成功、取消正确、防重复或缓存时效正确。不能把该按钮测试当端到端网络验证。",
+        "smallest_remedy": "真实应用从宿主service和clock注入；状态由请求结果驱动并包含取消/超时/旧响应规则。若保持夹具，应在报告中限定证据。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "实际失败→重试→真实成功、超时、快速重复、取消和旧响应回写测试；未运行。"
+        },
+        "related": []
+      },
+      {
+        "id": "A06",
+        "severity": "Minor",
+        "kind": "FIXTURE_LIMITATION",
+        "title": "合计、图表摘要与轴域绑定当前固定样本",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 132,
+        "line_end": 152,
+        "canonical_ids": [
+          "VIS-0061",
+          "VIS-0067",
+          "CMP-0016"
+        ],
+        "source_evidence": "合计30在L132硬编码、VoiceOver数据句在L152硬编码，Y轴固定0...20；它们恰好匹配当前12/nil/0/18样本。",
+        "impact": "不是当前错误总计或数据裁切证据，但修改数据时可与可视条形脱节。固定09:30同样只表示夹具文案。",
+        "smallest_remedy": "让可视内容与摘要从同一typed数据模型派生；轴域按任务定义，若使用固定比较域则检测越界并明确展示。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "注入负值、超过20、不同缺失日和新时间，核对摘要/合计/轴与列表一致；未运行。"
+        },
+        "related": []
+      },
+      {
+        "id": "A07",
+        "severity": "Major",
+        "kind": "RUNTIME_RISK_NOT_PROVEN",
+        "title": "大字适配只为图表区域明确重排，其余横排仍需渲染验证",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 96,
+        "line_end": 100,
+        "canonical_ids": [
+          "LAY-0040",
+          "TYP-0042",
+          "TYP-0046",
+          "QG-0016"
+        ],
+        "source_evidence": "AX分支在L83–84将图换列表，但底部“打开周一详情+刷新”、L131–134数字单位与L158–160读数仍为HStack；未见针对窄宽度/长文的替代布局。",
+        "impact": "静态代码不能证明这些文本已被裁切，也不能证明布局和触控通过。可能出现不良断行、数值单位分离或目标拥挤，需真实渲染确认。",
+        "smallest_remedy": "先在最窄窗口AX5检查；只有出现问题时为对应组加自然增高、纵向重排或合适布局策略，避免盲目改整页。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "AX5×窄窗口×长中文/混排，检查完整值、单位、按钮命中区和VoiceOver顺序；未运行。"
+        },
+        "related": []
+      },
+      {
+        "id": "A08",
+        "severity": "Minor",
+        "kind": "DESIGN_APPLICABILITY_REVIEW",
+        "title": "glass按钮名为浮动控件，但实际常驻正文行",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 166,
+        "line_end": 175,
+        "canonical_ids": [
+          "MAT-0003",
+          "MAT-0014"
+        ],
+        "source_evidence": "floatingControl在L96–100的正文HStack中使用；iOS26分支L170给刷新Button加glassEffect。它是功能控件，不是普通数据卡片，且L167存在availability守护。",
+        "impact": "玻璃不因静态扫描命中就成为缺陷。当前代码没有清楚建立“浮动在内容之上”的视觉关系，材质层级的理由需要页面渲染审查。",
+        "smallest_remedy": "若它是常规行内次操作，采用普通语义按钮；若确为全局浮动功能，放到适当系统工具栏或有明确层级的容器，并检查实际内容背景。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "查看完整页面滚动状态、Reduce Transparency、高对比和低系统fallback；未运行。"
+        },
+        "related": []
+      },
+      {
+        "id": "A09",
+        "severity": "Minor",
+        "kind": "FIXTURE_LIMITATION",
+        "title": "UIKit桥接视图未在当前界面挂载",
+        "file": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift",
+        "snapshot": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/input-App.swift",
+        "line_start": 202,
+        "line_end": 213,
+        "canonical_ids": [
+          "ENG-0012",
+          "TST-0009"
+        ],
+        "source_evidence": "LegacySummary定义了多行UILabel、preferredFont和adjustsFontForContentSizeCategory；App.swift中未见LegacySummary实例进入视图层级。",
+        "impact": "源代码有合理配置，不构成UIKit真实测量、更新与大字号已通过的证据。",
+        "smallest_remedy": "若要宣称hybrid验证，在明确测试场景挂载此视图，覆盖真实宽度、长文和更新；否则记N/A/NOT_RUN并限定审计范围。",
+        "retest": {
+          "status": "NOT_RUN",
+          "required": "挂载后的UILabel尺寸、Dynamic Type变化及SwiftUI更新同步；未运行。"
+        },
+        "related": []
+      }
+    ],
+    "source_observations": [
+      {
+        "lines": [
+          25,
+          41
+        ],
+        "observation": "每Tab独立path与NavigationStack，未见共用数组；实际返回/保留路径仍未运行。"
+      },
+      {
+        "lines": [
+          83,
+          89
+        ],
+        "observation": "AX字号提供同数据列表替代图表；不是所有字号/布局已验证。"
+      },
+      {
+        "lines": [
+          143,
+          160
+        ],
+        "observation": "nil不生成柱且列表显示缺失；x域显式含全部日期；y域含0，当前30合计正确。未实际检查像素和VoiceOver。"
+      },
+      {
+        "lines": [
+          66,
+          110
+        ],
+        "observation": "读取系统Reduce Motion，动画以expanded值绑定；不直接写只读环境。无运行中开关证据。"
+      },
+      {
+        "lines": [
+          167,
+          184
+        ],
+        "observation": "glassEffect与scrollEdgeEffectStyle受iOS26守护，前者有普通按钮fallback；未构建也未在旧系统执行。"
+      },
+      {
+        "lines": [
+          206,
+          209
+        ],
+        "observation": "UILabel采用多行、preferredFont、动态字号和语义色，但未挂载。"
+      }
+    ],
+    "scanner": {
+      "command": "python3 modern-ios-design-skill/scripts/scan_swift.py modern-ios-design-skill-work/forward-validation/input-App.swift > modern-ios-design-skill-work/forward-validation/static-scan.json",
+      "exit_code": 1,
+      "status": "REVIEW_REQUIRED_NOT_A_PROVEN_FAILURE",
+      "raw_output": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/static-scan.json",
+      "review": [
+        {
+          "code": "GLOBAL_ANIMATION",
+          "line": 110,
+          "canonical_id": "MOT-0034",
+          "disposition": "不作为缺陷。该行明确有value:expanded且ReduceMotion策略为nil；正则也命中正确绑定的动画。运行时作用域仍需观察。"
+        },
+        {
+          "code": "GLASS_SCOPE",
+          "line": 170,
+          "canonical_id": "MAT-0003",
+          "disposition": "转入A08适用性审查。对象为Button且有availability；不能判成普通内容卡片全量玻璃化。"
+        }
+      ]
+    },
+    "validation_matrix": [
+      {
+        "check": "逐行静态阅读、依赖模型和最低target检查",
+        "status": "SOURCE_OBSERVED",
+        "evidence": "App快照213行，Model快照30行；pbxproj中iOS16 target。"
+      },
+      {
+        "check": "Skill静态扫描",
+        "status": "EXECUTED_REVIEW_REQUIRED",
+        "evidence": "退出1，两个启发式提示已人工分类。"
+      },
+      {
+        "check": "Apple官方资料在线只读核验",
+        "status": "SOURCE_OBSERVED",
+        "evidence": "见official_sources，未进行账号/外部写操作。"
+      },
+      {
+        "check": "原生build、SDK符号编译与最低系统runtime",
+        "status": "NOT_RUN",
+        "reason": "本任务为静态咨询与审计，不运行工程。"
+      },
+      {
+        "check": "UI流程与错误恢复、网络生命周期",
+        "status": "NOT_RUN",
+        "reason": "未运行应用；夹具没有真实service。"
+      },
+      {
+        "check": "截图、真实对比度、独立视觉回归",
+        "status": "NOT_RUN",
+        "reason": "无本次截图capture；未比较任何图像。"
+      },
+      {
+        "check": "Dynamic Type/RTL/Reduce Motion/Reduce Transparency/Increase Contrast",
+        "status": "NOT_RUN",
+        "reason": "仅检查代码分支，未操作系统设置或观察渲染。"
+      },
+      {
+        "check": "VoiceOver/Inspector/自动a11y audit",
+        "status": "NOT_RUN",
+        "reason": "没有实际朗读或运行审查。"
+      },
+      {
+        "check": "真机触控、触觉、性能Instruments",
+        "status": "NOT_RUN",
+        "reason": "禁止运行模拟器，且本次无硬件执行。"
+      },
+      {
+        "check": "Skill结构/Token脚本/单元测试",
+        "status": "N/A",
+        "reason": "本次不修改或验收Skill包，也未创建或更改设计Token；静态Swift扫描与设计咨询是授权范围。"
+      }
+    ],
+    "pass_count": 0,
+    "applicability_notes": [
+      "本地固定记录没有真实授权域；仅根据App未调用validRoute不推定生产权限漏洞。",
+      "系统玻璃本身可能自动响应透明度设置；没有显式读取Reduce Transparency不能单独证明缺陷。",
+      "Demo中固定值与环境覆盖可服务截图，但不能外推生产行为。"
+    ]
+  },
+  "official_sources": [
+    {
+      "id": "APPLE-MATERIALS",
+      "title": "Materials",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials.md",
+      "kind": "OFFICIAL_GUIDANCE",
+      "checked": "2026-11-26",
+      "observed": "功能导航/控件层使用Liquid Glass；内容层普通材质；瞬时交互控件例外；clear需丰富背景。"
+    },
+    {
+      "id": "APPLE-LAYOUT",
+      "title": "Layout",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout.md",
+      "kind": "OFFICIAL_GUIDANCE",
+      "checked": "2026-11-26",
+      "observed": "按重要性、对齐和分组组织内容，响应窗口、语言和字号；大字可堆叠布局。"
+    },
+    {
+      "id": "APPLE-COLOR",
+      "title": "Color",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "kind": "OFFICIAL_GUIDANCE",
+      "checked": "2026-11-26",
+      "observed": "允许以自定义颜色表达产品个性，语义一致且不只靠颜色传信息。"
+    },
+    {
+      "id": "APPLE-BRANDING",
+      "title": "Communicate your brand identity on iOS — WWDC26",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/251/",
+      "kind": "OFFICIAL_GUIDANCE",
+      "checked": "2026-11-26",
+      "observed": "原生惯例可与独特内容、排版、颜色和图形共同表达品牌；不支持全界面唯一极简风的断言。"
+    },
+    {
+      "id": "APPLE-TYPE",
+      "title": "Typography",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography.md",
+      "kind": "OFFICIAL_GUIDANCE",
+      "checked": "2026-11-26",
+      "observed": "Dynamic Type、自然容纳文字与大字重排；自定义字体也需无障碍行为。"
+    },
+    {
+      "id": "APPLE-A11Y",
+      "title": "Accessibility",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility.md",
+      "kind": "OFFICIAL_GUIDANCE",
+      "checked": "2026-11-26",
+      "observed": "Reduce Motion下减少自动重复、缩放与空间运动，可用淡化替代空间转场。"
+    },
+    {
+      "id": "APPLE-GLASS-API",
+      "title": "glassEffect(_:in:)",
+      "url": "https://developer.apple.com/documentation/swiftui/view/glasseffect(_:in:).md",
+      "kind": "OFFICIAL_API_FACT",
+      "checked": "2026-11-26",
+      "observed": "API标注iOS/iPadOS 26.0+。"
+    },
+    {
+      "id": "APPLE-REDUCE-MOTION-API",
+      "title": "accessibilityReduceMotion",
+      "url": "https://developer.apple.com/documentation/swiftui/environmentvalues/accessibilityreducemotion.md",
+      "kind": "OFFICIAL_API_FACT",
+      "checked": "2026-11-26",
+      "observed": "SwiftUI系统环境读取属性，页面标注iOS13.0+。"
+    }
+  ],
+  "rule_catalog": {
+    "COL-0002": {
+      "title": "类别色与状态色分离",
+      "original_ids": "B-02",
+      "source_ids": [
+        "SRC-000023"
+      ],
+      "priority": "SHOULD | Original: [None]",
+      "scope": "iOS / iPadOS 颜色系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/B.md",
+      "source_ranges": [
+        [
+          "SRC-000023",
+          "45",
+          "47"
+        ]
+      ]
+    },
+    "COL-0008": {
+      "title": "颜色必须通过对比度验收",
+      "original_ids": "B-08",
+      "source_ids": [
+        "SRC-000029"
+      ],
+      "priority": "SHOULD | Original: [None]",
+      "scope": "iOS / iPadOS 颜色系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/B.md",
+      "source_ranges": [
+        [
+          "SRC-000029",
+          "63",
+          "65"
+        ]
+      ]
+    },
+    "COL-0009": {
+      "title": "禁止仅通过颜色传达重要信息",
+      "original_ids": "B-09",
+      "source_ids": [
+        "SRC-000030"
+      ],
+      "priority": "SHOULD | Original: [None]",
+      "scope": "iOS / iPadOS 颜色系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/B.md",
+      "source_ranges": [
+        [
+          "SRC-000030",
+          "66",
+          "68"
+        ]
+      ]
+    },
+    "COL-0010": {
+      "title": "考虑文化和本地化",
+      "original_ids": "B-10",
+      "source_ids": [
+        "SRC-000031"
+      ],
+      "priority": "SHOULD | Original: [None]",
+      "scope": "iOS / iPadOS 颜色系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/B.md",
+      "source_ranges": [
+        [
+          "SRC-000031",
+          "69",
+          "71"
+        ]
+      ]
+    },
+    "COL-0012": {
+      "title": "优先使用语义 Token",
+      "original_ids": "B-12",
+      "source_ids": [
+        "SRC-000033"
+      ],
+      "priority": "SHOULD | Original: [None]",
+      "scope": "iOS / iPadOS 颜色系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/B.md",
+      "source_ranges": [
+        [
+          "SRC-000033",
+          "75",
+          "77"
+        ]
+      ]
+    },
+    "QG-0009": {
+      "title": "每个核心页面必须定义主要业务状态",
+      "original_ids": "E8-09",
+      "source_ids": [
+        "SRC-000732"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 核心流程验收；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E8.md",
+      "source_ranges": [
+        [
+          "SRC-000732",
+          "1607",
+          "1607"
+        ]
+      ]
+    },
+    "QG-0016": {
+      "title": "可点击区域必须满足平台触控要求",
+      "original_ids": "E8-16",
+      "source_ids": [
+        "SRC-000739"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 核心流程验收；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E8.md",
+      "source_ranges": [
+        [
+          "SRC-000739",
+          "1614",
+          "1614"
+        ]
+      ]
+    },
+    "TST-0009": {
+      "title": "测试结果必须真实记录",
+      "original_ids": "F8",
+      "source_ids": [
+        "SRC-000791"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 测试；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F8.md",
+      "source_ranges": [
+        [
+          "SRC-000791",
+          "1666",
+          "1666"
+        ]
+      ]
+    },
+    "ENG-0007": {
+      "title": "组件使用组合而非复杂继承",
+      "original_ids": "F2",
+      "source_ids": [
+        "SRC-000760"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F2.md",
+      "source_ranges": [
+        [
+          "SRC-000760",
+          "1635",
+          "1635"
+        ]
+      ]
+    },
+    "ENG-0008": {
+      "title": "基础组件和业务组件分离",
+      "original_ids": "F2",
+      "source_ids": [
+        "SRC-000761"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F2.md",
+      "source_ranges": [
+        [
+          "SRC-000761",
+          "1636",
+          "1636"
+        ]
+      ]
+    },
+    "ENG-0009": {
+      "title": "组件必须具有明确职责",
+      "original_ids": "F2",
+      "source_ids": [
+        "SRC-000762"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F2.md",
+      "source_ranges": [
+        [
+          "SRC-000762",
+          "1637",
+          "1637"
+        ]
+      ]
+    },
+    "ENG-0010": {
+      "title": "核心组件必须定义状态与契约",
+      "original_ids": "F2",
+      "source_ids": [
+        "SRC-000763"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F2.md",
+      "source_ranges": [
+        [
+          "SRC-000763",
+          "1638",
+          "1638"
+        ]
+      ]
+    },
+    "LAY-0027": {
+      "title": "根据用户任务确定信息密度，而不是根据审美偏好",
+      "original_ids": "C3-01",
+      "source_ids": [
+        "SRC-000060"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000060",
+          "170",
+          "170"
+        ]
+      ]
+    },
+    "LAY-0029": {
+      "title": "追求最低必要复杂度，而不是最少信息",
+      "original_ids": "C3-03",
+      "source_ids": [
+        "SRC-000062"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000062",
+          "172",
+          "172"
+        ]
+      ]
+    },
+    "LAY-0031": {
+      "title": "根据内容性质选择列表、网格、卡片、图表等容器",
+      "original_ids": "C3-05",
+      "source_ids": [
+        "SRC-000064"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000064",
+          "174",
+          "174"
+        ]
+      ]
+    },
+    "LAY-0032": {
+      "title": "不将卡片作为所有内容的默认容器",
+      "original_ids": "C3-06",
+      "source_ids": [
+        "SRC-000065"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000065",
+          "175",
+          "175"
+        ]
+      ]
+    },
+    "LAY-0033": {
+      "title": "相关信息优先共享标题、单位和上下文",
+      "original_ids": "C3-07",
+      "source_ids": [
+        "SRC-000066"
+      ],
+      "priority": "SHOULD | Original: ['推荐']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000066",
+          "176",
+          "176"
+        ]
+      ]
+    },
+    "LAY-0034": {
+      "title": "通过渐进式披露呈现次级信息与高级功能",
+      "original_ids": "C3-08",
+      "source_ids": [
+        "SRC-000067"
+      ],
+      "priority": "SHOULD | Original: ['推荐']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000067",
+          "177",
+          "177"
+        ]
+      ]
+    },
+    "LAY-0035": {
+      "title": "不隐藏高频操作、必要信息与重要异常",
+      "original_ids": "C3-09",
+      "source_ids": [
+        "SRC-000068"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000068",
+          "178",
+          "178"
+        ]
+      ]
+    },
+    "LAY-0036": {
+      "title": "不将需要直接比较的信息分散到不同页面",
+      "original_ids": "C3-10",
+      "source_ids": [
+        "SRC-000069"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000069",
+          "179",
+          "179"
+        ]
+      ]
+    },
+    "LAY-0037": {
+      "title": "同类信息使用一致的视觉结构和位置",
+      "original_ids": "C3-11",
+      "source_ids": [
+        "SRC-000070"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000070",
+          "180",
+          "180"
+        ]
+      ]
+    },
+    "LAY-0038": {
+      "title": "根据页面任务决定信息密度，允许跨页面变化",
+      "original_ids": "C3-12",
+      "source_ids": [
+        "SRC-000071"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000071",
+          "181",
+          "181"
+        ]
+      ]
+    },
+    "LAY-0040": {
+      "title": "空间不足时优先重排内容，而非牺牲可读性",
+      "original_ids": "C3-14",
+      "source_ids": [
+        "SRC-000073"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000073",
+          "183",
+          "183"
+        ]
+      ]
+    },
+    "LAY-0041": {
+      "title": "保留必要的无障碍信息冗余",
+      "original_ids": "C3-15",
+      "source_ids": [
+        "SRC-000074"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C3.md",
+      "source_ranges": [
+        [
+          "SRC-000074",
+          "184",
+          "184"
+        ]
+      ]
+    },
+    "MOT-0065": {
+      "title": "Reduce Motion 与触觉设置必须分别处理",
+      "original_ids": "E6-29",
+      "source_ids": [
+        "SRC-000695"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当目标交互确有触觉或声音需求；不要求为无此需求的页面增加反馈。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E6.md",
+      "source_ranges": [
+        [
+          "SRC-000695",
+          "1570",
+          "1570"
+        ]
+      ]
+    },
+    "ENG-0012": {
+      "title": "支持 Dynamic Type",
+      "original_ids": "F3",
+      "source_ids": [
+        "SRC-000765"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F3.md",
+      "source_ranges": [
+        [
+          "SRC-000765",
+          "1640",
+          "1640"
+        ]
+      ]
+    },
+    "ENG-0015": {
+      "title": "系统环境适配集中管理",
+      "original_ids": "F3",
+      "source_ids": [
+        "SRC-000768"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F3.md",
+      "source_ranges": [
+        [
+          "SRC-000768",
+          "1643",
+          "1643"
+        ]
+      ]
+    },
+    "LAY-0015": {
+      "title": "先确定构图模型",
+      "original_ids": "C2-03",
+      "source_ids": [
+        "SRC-000048"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C2.md",
+      "source_ranges": [
+        [
+          "SRC-000048",
+          "122",
+          "125"
+        ]
+      ]
+    },
+    "MAT-0003": {
+      "title": "普通内容区域不得机械使用 Liquid Glass",
+      "original_ids": "E7-03",
+      "source_ids": [
+        "SRC-000701"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 材质与控件状态；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E7.md",
+      "source_ranges": [
+        [
+          "SRC-000701",
+          "1576",
+          "1576"
+        ]
+      ]
+    },
+    "MAT-0005": {
+      "title": "Clear Glass 仅用于具有充分视觉背景依据的场景",
+      "original_ids": "E7-05",
+      "source_ids": [
+        "SRC-000703"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 材质与控件状态；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E7.md",
+      "source_ranges": [
+        [
+          "SRC-000703",
+          "1578",
+          "1578"
+        ]
+      ]
+    },
+    "MAT-0006": {
+      "title": "透明度不得损害内容可读性",
+      "original_ids": "E7-06",
+      "source_ids": [
+        "SRC-000704"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 材质与控件状态；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E7.md",
+      "source_ranges": [
+        [
+          "SRC-000704",
+          "1579",
+          "1579"
+        ]
+      ]
+    },
+    "MAT-0007": {
+      "title": "材质必须适配深色模式和系统辅助显示设置",
+      "original_ids": "E7-07",
+      "source_ids": [
+        "SRC-000705"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 材质与控件状态；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E7.md",
+      "source_ranges": [
+        [
+          "SRC-000705",
+          "1580",
+          "1580"
+        ]
+      ]
+    },
+    "MAT-0014": {
+      "title": "内容表面和浮动控件必须具有明确层级关系",
+      "original_ids": "E7-14",
+      "source_ids": [
+        "SRC-000712"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 材质与控件状态；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E7.md",
+      "source_ranges": [
+        [
+          "SRC-000712",
+          "1587",
+          "1587"
+        ]
+      ]
+    },
+    "TST-0001": {
+      "title": "核心页面建立视觉基准",
+      "original_ids": "F7",
+      "source_ids": [
+        "SRC-000783"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 测试；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F7.md",
+      "source_ranges": [
+        [
+          "SRC-000783",
+          "1658",
+          "1658"
+        ]
+      ]
+    },
+    "TST-0002": {
+      "title": "共享 Token 变化触发相关回归测试",
+      "original_ids": "F7",
+      "source_ids": [
+        "SRC-000784"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 测试；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F7.md",
+      "source_ranges": [
+        [
+          "SRC-000784",
+          "1659",
+          "1659"
+        ]
+      ]
+    },
+    "TST-0003": {
+      "title": "视觉差异必须经过分析",
+      "original_ids": "F7",
+      "source_ids": [
+        "SRC-000785"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 测试；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F7.md",
+      "source_ranges": [
+        [
+          "SRC-000785",
+          "1660",
+          "1660"
+        ]
+      ]
+    },
+    "TST-0004": {
+      "title": "基准截图更新必须经过审查",
+      "original_ids": "F7",
+      "source_ids": [
+        "SRC-000786"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 测试；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F7.md",
+      "source_ranges": [
+        [
+          "SRC-000786",
+          "1661",
+          "1661"
+        ]
+      ]
+    },
+    "LAY-0001": {
+      "title": "先定义页面主要任务，再设计布局",
+      "original_ids": "C1-01",
+      "source_ids": [
+        "SRC-000034"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C1.md",
+      "source_ranges": [
+        [
+          "SRC-000034",
+          "78",
+          "80"
+        ]
+      ]
+    },
+    "LAY-0002": {
+      "title": "先确定信息优先级，再分配视觉层级",
+      "original_ids": "C1-02",
+      "source_ids": [
+        "SRC-000035"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C1.md",
+      "source_ranges": [
+        [
+          "SRC-000035",
+          "81",
+          "83"
+        ]
+      ]
+    },
+    "LAY-0007": {
+      "title": "留白必须承担分组、聚焦或节奏职责",
+      "original_ids": "C1-07",
+      "source_ids": [
+        "SRC-000040"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 页面布局与信息组织；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C1.md",
+      "source_ranges": [
+        [
+          "SRC-000040",
+          "96",
+          "98"
+        ]
+      ]
+    },
+    "VIS-0049": {
+      "title": "柱状图必须正确处理数值基线",
+      "original_ids": "E4-15",
+      "source_ids": [
+        "SRC-000558"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 数据展示；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E4.md",
+      "source_ranges": [
+        [
+          "SRC-000558",
+          "1433",
+          "1433"
+        ]
+      ]
+    },
+    "VIS-0056": {
+      "title": "数据缺失不得伪装为真实零值",
+      "original_ids": "E4-22",
+      "source_ids": [
+        "SRC-000565"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 数据展示；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E4.md",
+      "source_ranges": [
+        [
+          "SRC-000565",
+          "1440",
+          "1440"
+        ]
+      ]
+    },
+    "VIS-0061": {
+      "title": "图表必须具有明确的标题、单位和必要摘要",
+      "original_ids": "E4-27",
+      "source_ids": [
+        "SRC-000570"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 数据展示；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E4.md",
+      "source_ranges": [
+        [
+          "SRC-000570",
+          "1445",
+          "1445"
+        ]
+      ]
+    },
+    "VIS-0064": {
+      "title": "数据状态必须区分加载、正常、空值、零值和错误",
+      "original_ids": "E4-30",
+      "source_ids": [
+        "SRC-000573"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 数据展示；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E4.md",
+      "source_ranges": [
+        [
+          "SRC-000573",
+          "1448",
+          "1448"
+        ]
+      ]
+    },
+    "VIS-0067": {
+      "title": "实时数据必须准确表达更新时间和数据新鲜度",
+      "original_ids": "E4-33",
+      "source_ids": [
+        "SRC-000576"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 数据展示；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E4.md",
+      "source_ranges": [
+        [
+          "SRC-000576",
+          "1451",
+          "1451"
+        ]
+      ]
+    },
+    "VIS-0068": {
+      "title": "Dashboard 必须优先突出关键结论和重要指标",
+      "original_ids": "E4-34",
+      "source_ids": [
+        "SRC-000577"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 数据展示；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E4.md",
+      "source_ranges": [
+        [
+          "SRC-000577",
+          "1452",
+          "1452"
+        ]
+      ]
+    },
+    "ENG-0016": {
+      "title": "优先内容驱动布局",
+      "original_ids": "F4",
+      "source_ids": [
+        "SRC-000769"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F4.md",
+      "source_ranges": [
+        [
+          "SRC-000769",
+          "1644",
+          "1644"
+        ]
+      ]
+    },
+    "ENG-0020": {
+      "title": "验证本地化和动态字号",
+      "original_ids": "F4",
+      "source_ids": [
+        "SRC-000773"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F4.md",
+      "source_ranges": [
+        [
+          "SRC-000773",
+          "1648",
+          "1648"
+        ]
+      ]
+    },
+    "TYP-0032": {
+      "title": "文字层级必须在 Dynamic Type 环境下保持",
+      "original_ids": "D1-22",
+      "source_ids": [
+        "SRC-000206"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000206",
+          "382",
+          "382"
+        ]
+      ]
+    },
+    "TYP-0033": {
+      "title": "System Default Leading",
+      "original_ids": "D1-23",
+      "source_ids": [
+        "SRC-000217",
+        "SRC-000263"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000217",
+          "413",
+          "436"
+        ]
+      ]
+    },
+    "TYP-0039": {
+      "title": "Semantic Baseline Alignment",
+      "original_ids": "D1-29",
+      "source_ids": [
+        "SRC-000223",
+        "SRC-000269"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000223",
+          "568",
+          "592"
+        ]
+      ]
+    },
+    "TYP-0041": {
+      "title": "Natural Text Wrapping",
+      "original_ids": "D1-31",
+      "source_ids": [
+        "SRC-000225",
+        "SRC-000271"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000225",
+          "619",
+          "643"
+        ]
+      ]
+    },
+    "TYP-0042": {
+      "title": "Semantic Wrapping Integrity",
+      "original_ids": "D1-32",
+      "source_ids": [
+        "SRC-000226",
+        "SRC-000272"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000226",
+          "645",
+          "669"
+        ]
+      ]
+    },
+    "TYP-0043": {
+      "title": "Critical Content Preservation",
+      "original_ids": "D1-33",
+      "source_ids": [
+        "SRC-000227",
+        "SRC-000273"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000227",
+          "671",
+          "696"
+        ]
+      ]
+    },
+    "TYP-0044": {
+      "title": "Minimum Scale Factor Restriction",
+      "original_ids": "D1-34",
+      "source_ids": [
+        "SRC-000228",
+        "SRC-000274"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000228",
+          "698",
+          "722"
+        ]
+      ]
+    },
+    "TYP-0045": {
+      "title": "Semantic Spacing Tokens",
+      "original_ids": "D1-35",
+      "source_ids": [
+        "SRC-000229",
+        "SRC-000275"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000229",
+          "724",
+          "763"
+        ]
+      ]
+    },
+    "TYP-0046": {
+      "title": "Typography Environment Validation",
+      "original_ids": "D1-36",
+      "source_ids": [
+        "SRC-000230",
+        "SRC-000276"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 文字排版；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/D1.md",
+      "source_ranges": [
+        [
+          "SRC-000230",
+          "765",
+          "801"
+        ]
+      ]
+    },
+    "CMP-0072": {
+      "title": "异步操作必须有明确的状态反馈",
+      "original_ids": "E1-22",
+      "source_ids": [
+        "SRC-000429"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E1.md",
+      "source_ranges": [
+        [
+          "SRC-000429",
+          "1304",
+          "1304"
+        ]
+      ]
+    },
+    "CMP-0075": {
+      "title": "组件状态必须与真实数据状态同步",
+      "original_ids": "E1-25",
+      "source_ids": [
+        "SRC-000432"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E1.md",
+      "source_ranges": [
+        [
+          "SRC-000432",
+          "1307",
+          "1307"
+        ]
+      ]
+    },
+    "ENG-0021": {
+      "title": "同一业务状态具有唯一权威数据源",
+      "original_ids": "F5",
+      "source_ids": [
+        "SRC-000774"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F5.md",
+      "source_ranges": [
+        [
+          "SRC-000774",
+          "1649",
+          "1649"
+        ]
+      ]
+    },
+    "ENG-0025": {
+      "title": "异步操作必须具有明确生命周期",
+      "original_ids": "F5",
+      "source_ids": [
+        "SRC-000778"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F5.md",
+      "source_ranges": [
+        [
+          "SRC-000778",
+          "1653",
+          "1653"
+        ]
+      ]
+    },
+    "CMP-0001": {
+      "title": "卡片必须承担明确的语义、视觉或交互职责",
+      "original_ids": "C4-01",
+      "source_ids": [
+        "SRC-000076"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000076",
+          "186",
+          "186"
+        ]
+      ]
+    },
+    "CMP-0002": {
+      "title": "模块化不等于卡片化，允许无背景模块",
+      "original_ids": "C4-02",
+      "source_ids": [
+        "SRC-000077"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000077",
+          "187",
+          "187"
+        ]
+      ]
+    },
+    "CMP-0004": {
+      "title": "根据内容性质选择内部构图，而非套用万能模板",
+      "original_ids": "C4-04",
+      "source_ids": [
+        "SRC-000079"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000079",
+          "189",
+          "189"
+        ]
+      ]
+    },
+    "CMP-0008": {
+      "title": "不将 Liquid Glass 作为普通内容卡片的默认背景",
+      "original_ids": "C4-08",
+      "source_ids": [
+        "SRC-000083"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000083",
+          "193",
+          "193"
+        ]
+      ]
+    },
+    "CMP-0011": {
+      "title": "复用基础设计语言，允许业务组件内部布局不同",
+      "original_ids": "C4-11",
+      "source_ids": [
+        "SRC-000086"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000086",
+          "196",
+          "196"
+        ]
+      ]
+    },
+    "CMP-0012": {
+      "title": "组件变体应具有明确的语义和使用场景",
+      "original_ids": "C4-12",
+      "source_ids": [
+        "SRC-000087"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000087",
+          "197",
+          "197"
+        ]
+      ]
+    },
+    "CMP-0013": {
+      "title": "优先使用组合式组件，避免万能组件无限膨胀",
+      "original_ids": "C4-13",
+      "source_ids": [
+        "SRC-000088"
+      ],
+      "priority": "SHOULD | Original: ['推荐']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000088",
+          "198",
+          "198"
+        ]
+      ]
+    },
+    "CMP-0014": {
+      "title": "明确区分展示型、导航型和操作型卡片",
+      "original_ids": "C4-14",
+      "source_ids": [
+        "SRC-000089"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000089",
+          "199",
+          "199"
+        ]
+      ]
+    },
+    "CMP-0015": {
+      "title": "为组件设计实际需要的加载、空和异常状态",
+      "original_ids": "C4-15",
+      "source_ids": [
+        "SRC-000090"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000090",
+          "200",
+          "200"
+        ]
+      ]
+    },
+    "CMP-0016": {
+      "title": "未知数据、缺失数据和真实零值必须区分",
+      "original_ids": "C4-16",
+      "source_ids": [
+        "SRC-000091"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 组件；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/C4.md",
+      "source_ranges": [
+        [
+          "SRC-000091",
+          "201",
+          "201"
+        ]
+      ]
+    },
+    "ENG-0001": {
+      "title": "建立分层 Design Tokens",
+      "original_ids": "F1",
+      "source_ids": [
+        "SRC-000754"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F1.md",
+      "source_ranges": [
+        [
+          "SRC-000754",
+          "1629",
+          "1629"
+        ]
+      ]
+    },
+    "ENG-0004": {
+      "title": "Token 具有唯一来源和依赖关系",
+      "original_ids": "F1",
+      "source_ids": [
+        "SRC-000757"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F1.md",
+      "source_ranges": [
+        [
+          "SRC-000757",
+          "1632",
+          "1632"
+        ]
+      ]
+    },
+    "ENG-0005": {
+      "title": "Token 修改必须分析影响范围",
+      "original_ids": "F1",
+      "source_ids": [
+        "SRC-000758"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 工程系统；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/F1.md",
+      "source_ranges": [
+        [
+          "SRC-000758",
+          "1633",
+          "1633"
+        ]
+      ]
+    },
+    "MOT-0001": {
+      "title": "每个动效必须具有明确的反馈、连续性、层级或状态表达目的",
+      "original_ids": "E5-01",
+      "source_ids": [
+        "SRC-000631"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000631",
+          "1506",
+          "1506"
+        ]
+      ]
+    },
+    "MOT-0002": {
+      "title": "动效不得干扰用户完成任务",
+      "original_ids": "E5-02",
+      "source_ids": [
+        "SRC-000632"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000632",
+          "1507",
+          "1507"
+        ]
+      ]
+    },
+    "MOT-0003": {
+      "title": "高频交互应优先采用简洁、快速的反馈",
+      "original_ids": "E5-03",
+      "source_ids": [
+        "SRC-000633"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000633",
+          "1508",
+          "1508"
+        ]
+      ]
+    },
+    "MOT-0005": {
+      "title": "Spring 必须根据交互场景控制回弹程度",
+      "original_ids": "E5-05",
+      "source_ids": [
+        "SRC-000635"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000635",
+          "1510",
+          "1510"
+        ]
+      ]
+    },
+    "MOT-0007": {
+      "title": "不得为装饰目的持续播放无意义动画",
+      "original_ids": "E5-07",
+      "source_ids": [
+        "SRC-000637"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000637",
+          "1512",
+          "1512"
+        ]
+      ]
+    },
+    "MOT-0020": {
+      "title": "动画应允许合理中断和连续操作",
+      "original_ids": "E5-20",
+      "source_ids": [
+        "SRC-000650"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000650",
+          "1525",
+          "1525"
+        ]
+      ]
+    },
+    "MOT-0031": {
+      "title": "必须适配 Reduce Motion",
+      "original_ids": "E5-31",
+      "source_ids": [
+        "SRC-000661"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000661",
+          "1536",
+          "1536"
+        ]
+      ]
+    },
+    "MOT-0032": {
+      "title": "重要状态不得仅通过动画传递",
+      "original_ids": "E5-32",
+      "source_ids": [
+        "SRC-000662"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000662",
+          "1537",
+          "1537"
+        ]
+      ]
+    },
+    "MOT-0034": {
+      "title": "动画必须采用稳定的视图身份和状态管理",
+      "original_ids": "E5-34",
+      "source_ids": [
+        "SRC-000664"
+      ],
+      "priority": "MUST | Original: ['MUST']",
+      "scope": "iOS / iPadOS 动效与反馈；以项目最低系统版本和规则对象为边界。",
+      "conditions": "仅当存在动效或动态状态变化；静态内容不要求增加动画。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION, CONDITIONAL_GUIDANCE",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/E5.md",
+      "source_ranges": [
+        [
+          "SRC-000664",
+          "1539",
+          "1539"
+        ]
+      ]
+    },
+    "DES-0002": {
+      "title": "明确区分 UI Layer 与 Content Layer",
+      "original_ids": "A-02",
+      "source_ids": [
+        "SRC-000004"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 设计决策；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/A.md",
+      "source_ranges": [
+        [
+          "SRC-000004",
+          "4",
+          "4"
+        ]
+      ]
+    },
+    "DES-0003": {
+      "title": "Liquid Glass 主要用于导航和交互层",
+      "original_ids": "A-03",
+      "source_ids": [
+        "SRC-000005"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 设计决策；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/A.md",
+      "source_ranges": [
+        [
+          "SRC-000005",
+          "5",
+          "5"
+        ]
+      ]
+    },
+    "DES-0005": {
+      "title": "品牌个性优先在内容和核心功能中表达",
+      "original_ids": "A-05",
+      "source_ids": [
+        "SRC-000007"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 设计决策；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/A.md",
+      "source_ranges": [
+        [
+          "SRC-000007",
+          "7",
+          "7"
+        ]
+      ]
+    },
+    "DES-0006": {
+      "title": "统一几何、排版和设计 Token",
+      "original_ids": "A-06",
+      "source_ids": [
+        "SRC-000008"
+      ],
+      "priority": "MUST | Original: ['必须']",
+      "scope": "iOS / iPadOS 设计决策；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/A.md",
+      "source_ranges": [
+        [
+          "SRC-000008",
+          "8",
+          "8"
+        ]
+      ]
+    },
+    "DES-0010": {
+      "title": "先识别内容类型",
+      "original_ids": "A-10",
+      "source_ids": [
+        "SRC-000012"
+      ],
+      "priority": "SHOULD | Original: [None]",
+      "scope": "iOS / iPadOS 设计决策；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/A.md",
+      "source_ranges": [
+        [
+          "SRC-000012",
+          "12",
+          "14"
+        ]
+      ]
+    },
+    "DES-0019": {
+      "title": "不要机械复制案例",
+      "original_ids": "A-19",
+      "source_ids": [
+        "SRC-000021"
+      ],
+      "priority": "SHOULD | Original: [None]",
+      "scope": "iOS / iPadOS 设计决策；以项目最低系统版本和规则对象为边界。",
+      "conditions": "当任务涉及本规则命名的对象或行为时，先结合原文限制判断适用性。",
+      "exceptions": "无额外推定例外；保留原文的“优先”“根据场景”等限定。平台不支持时记录 fallback；必要无障碍或安全约束经权威矩阵处理。",
+      "evidence": "PROJECT_DECISION",
+      "reference": "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill/references/rules/A.md",
+      "source_ranges": [
+        [
+          "SRC-000021",
+          "39",
+          "41"
+        ]
+      ]
+    }
+  },
+  "conclusions": {
+    "design_consultation": "11项均有具体决策、适用边界、Canonical/Original映射及待执行验收。",
+    "audit": "发现3项可从源码直接观察的状态/文案问题；另6项为夹具限制、运行风险或待确认设计理由。无Critical。",
+    "validation": "只完成静态审查与官方资料核验；没有原生运行或视觉验收PASS。"
+  }
+}

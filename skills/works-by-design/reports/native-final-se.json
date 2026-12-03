@@ -1,0 +1,46 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "REDACTED_LOCAL_DEVICE",
+        "deviceName": "SkillProbe-20261126-SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 1,
+      "passedTests": 10,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "DesignProbe · Built with macOS 27.2.1",
+  "expectedFailures": 0,
+  "failedTests": 1,
+  "finishTime": 1795705856.364,
+  "passedTests": 10,
+  "result": "Failed",
+  "runtimeWarnings": [],
+  "skippedTests": 0,
+  "startTime": 1795705745.936,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "Contrast failed",
+      "targetName": "ProbeUITests",
+      "testIdentifier": 4,
+      "testIdentifierString": "ProbeUITests/testAccessibilityAudit()",
+      "testIdentifierURL": "test://com.apple.xcode/DesignProbe/ProbeUITests/ProbeUITests/testAccessibilityAudit",
+      "testName": "testAccessibilityAudit()"
+    }
+  ],
+  "title": "Test - DesignProbe",
+  "topInsights": [],
+  "totalTestCount": 11
+}

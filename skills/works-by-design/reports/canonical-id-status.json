@@ -1,0 +1,7 @@
+{
+  "CMP-0050": {
+    "status": "RESERVED_UNRESOLVED",
+    "reason": "Initial registry retains this allocated ID, but the current Canonical and runtime have no matching rule. Allocation cause has not been established. Reserve the ID without creating a rule or reusing it.",
+    "reviewed_date": "2026-11-30"
+  }
+}

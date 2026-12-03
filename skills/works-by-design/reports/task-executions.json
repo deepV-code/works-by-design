@@ -1,0 +1,388 @@
+[
+  {
+    "task_id": "P01",
+    "category": "dashboard",
+    "input_task": "新建Dashboard",
+    "design_decision": "根据工作投入任务先结论后证据，原生导航、无背景分组与必要摘要卡片混用",
+    "original_ids": [
+      "C1-01",
+      "C3-06",
+      "E4-34"
+    ],
+    "canonical_ids": [
+      "LAY-0001",
+      "LAY-0032",
+      "VIS-0068"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/layout-and-information-architecture.md",
+      "references/data-visualization.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/C1.md",
+      "references/rules/C2.md",
+      "references/rules/C3.md",
+      "references/rules/C6.md",
+      "references/rules/E4.md"
+    ],
+    "artifact": "Dashboard; testDashboardAndNavigation",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "独立Dashboard原生构建与导航入口已运行。"
+  },
+  {
+    "task_id": "P02",
+    "category": "card",
+    "input_task": "复杂信息卡片",
+    "design_decision": "指标名称/值/单位/上下文，折叠详情、关注状态和独立导航；避免控件嵌套",
+    "original_ids": [
+      "C4-14",
+      "C4-15",
+      "E3-06"
+    ],
+    "canonical_ids": [
+      "CMP-0014",
+      "CMP-0015",
+      "CMP-0106"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/components-and-interactions.md",
+      "references/component-contracts.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/C4.md",
+      "references/rules/E3.md",
+      "references/rules/E7.md"
+    ],
+    "artifact": "Dashboard.stateContent; DisclosureGroup; Toggle",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PARTIAL",
+    "result_scope": "指标信息、折叠/关注/导航组合存在；未覆盖所有复杂卡片内容边界。"
+  },
+  {
+    "task_id": "P03",
+    "category": "brand",
+    "input_task": "修改品牌色",
+    "design_decision": "仅切交互Brand/BrandAlt；图表系列使用独立中性语义，不随品牌变",
+    "original_ids": [
+      "B-02",
+      "B-12",
+      "F1"
+    ],
+    "canonical_ids": [
+      "COL-0002",
+      "COL-0012",
+      "ENG-0001",
+      "ENG-0002",
+      "ENG-0003",
+      "ENG-0004",
+      "ENG-0005"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/color-system.md",
+      "references/design-tokens-specification.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/A.md",
+      "references/rules/B.md",
+      "references/rules/D4.md",
+      "references/rules/F1.md"
+    ],
+    "artifact": "testBrandChange; Assets.xcassets",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "实际开关value、标签与UIKit挂载检查通过；浅深色语义资产另有模型测试。"
+  },
+  {
+    "task_id": "P04",
+    "category": "dark",
+    "input_task": "实现深色模式",
+    "design_decision": "动态Asset主题和系统语义色，不固化CGColor",
+    "original_ids": [
+      "B-07",
+      "F3"
+    ],
+    "canonical_ids": [
+      "COL-0007",
+      "ENG-0011",
+      "ENG-0012",
+      "ENG-0013",
+      "ENG-0014",
+      "ENG-0015"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/color-system.md",
+      "references/accessibility-specification.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/B.md",
+      "references/rules/F3.md",
+      "references/rules/E7.md"
+    ],
+    "artifact": "testDarkAppearance",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "最终iPad深色测试与蓝色身份测试通过；不等同所有增强对比环境。"
+  },
+  {
+    "task_id": "P05",
+    "category": "responsive",
+    "input_task": "响应式布局",
+    "design_decision": "窄/宽与辅助字号重排，保持自然换行",
+    "original_ids": [
+      "C2-12",
+      "F4"
+    ],
+    "canonical_ids": [
+      "LAY-0024",
+      "ENG-0016",
+      "ENG-0017",
+      "ENG-0018",
+      "ENG-0019",
+      "ENG-0020"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/responsive-and-platform-compatibility.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/C2.md",
+      "references/rules/F4.md"
+    ],
+    "artifact": "iPhone SE / iPad mini; testRTLAndLandscape",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "SE与iPad、横屏/RTL和AX5有证据；任意窗口尺寸未穷尽。"
+  },
+  {
+    "task_id": "P06",
+    "category": "navigation",
+    "input_task": "复杂导航",
+    "design_decision": "两Tab独立路径与sheet；route存在/权限验证模型，不宣称完整deep-link运行",
+    "original_ids": [
+      "E2-13",
+      "E2-29"
+    ],
+    "canonical_ids": [
+      "INT-0013",
+      "INT-0029"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/components-and-interactions.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/E2.md",
+      "references/rules/F5.md"
+    ],
+    "artifact": "testDashboardAndNavigation; testRoutesRequireExistenceAndPermission",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PARTIAL",
+    "result_scope": "Tab路径和sheet运行；deep-link/授权仅模型验证，无完整恢复持久化集成。"
+  },
+  {
+    "task_id": "P07",
+    "category": "chart",
+    "input_task": "数据图表",
+    "design_decision": "缺失不补零、零基线、稳定日期域、单位/时间/可访问列表",
+    "original_ids": [
+      "C6-06",
+      "C6-09",
+      "C6-20"
+    ],
+    "canonical_ids": [
+      "VIS-0006",
+      "VIS-0009",
+      "VIS-0020"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/data-visualization.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/C6.md",
+      "references/rules/E4.md"
+    ],
+    "artifact": "Chart; testMissingIsDifferentFromZero; chartXScale",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "真实fixture图表、零/缺失模型、摘要与列表审查；不是所有图表类型。"
+  },
+  {
+    "task_id": "P08",
+    "category": "glass",
+    "input_task": "优化Liquid Glass",
+    "design_decision": "独立审计后将常驻正文glass控件移到原生Toolbar，移除重复自定义材质",
+    "original_ids": [
+      "A-02",
+      "E7-03"
+    ],
+    "canonical_ids": [
+      "DES-0002",
+      "MAT-0003"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/visual-language-and-materials.md",
+      "references/official-platform-compatibility.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/A.md",
+      "references/rules/E7.md"
+    ],
+    "artifact": "Dashboard.toolbar; forward A08",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "正文自定义glass移除，系统Toolbar承担功能层；旧runtime未跑。"
+  },
+  {
+    "task_id": "P09",
+    "category": "dynamic-type",
+    "input_task": "支持Dynamic Type",
+    "design_decision": "系统环境默认继承；测试注入AX5；图表改数据列表",
+    "original_ids": [
+      "D1-34",
+      "D1-36"
+    ],
+    "canonical_ids": [
+      "TYP-0044",
+      "TYP-0046"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/typography.md",
+      "references/accessibility-specification.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/D1.md",
+      "references/rules/F3.md",
+      "references/rules/F4.md"
+    ],
+    "artifact": "testLargestTypeAndReducedMotion; ProbeLaunchConfiguration",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "最大辅助字号可滚动到末尾，图表换数据列表；真实系统开关/所有本地化未跑。"
+  },
+  {
+    "task_id": "P10",
+    "category": "audit",
+    "input_task": "审查已有页面",
+    "design_decision": "独立agent静态审计固定SHA快照；分清可观察问题、夹具边界与待实测风险",
+    "original_ids": [
+      "E8-29",
+      "F6"
+    ],
+    "canonical_ids": [
+      "QG-0029",
+      "ENG-0026",
+      "ENG-0027",
+      "ENG-0028",
+      "ENG-0029"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/testing-specification.md",
+      "references/rules/E8.md",
+      "references/rules/F6.md",
+      "references/rules/F7.md",
+      "references/rules/F8.md"
+    ],
+    "artifact": "forward-validation/REPORT.md; 9 findings",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_STATIC_AUDIT",
+    "result_scope": "独立快照审计9项完成，3处源码缺陷已修复并复测；不是视觉准确率统计。"
+  },
+  {
+    "task_id": "P11",
+    "category": "state",
+    "input_task": "复杂交互状态",
+    "design_decision": "加载/空/失败/部分/离线/权限控制数据展示；真实数据缺失≠零，错误有恢复",
+    "original_ids": [
+      "E4-30",
+      "F5"
+    ],
+    "canonical_ids": [
+      "VIS-0064",
+      "ENG-0021",
+      "ENG-0022",
+      "ENG-0023",
+      "ENG-0024",
+      "ENG-0025"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/component-contracts.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/E1.md",
+      "references/rules/E3.md",
+      "references/rules/E4.md",
+      "references/rules/F5.md"
+    ],
+    "artifact": "testRequiredDataStates; testErrorRecovery; testMissingValueDetail",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PARTIAL",
+    "result_scope": "必要数据状态与恢复实际运行；网络取消/超时/旧响应是fixture未实现边界。"
+  },
+  {
+    "task_id": "P12",
+    "category": "accessibility",
+    "input_task": "检查无障碍",
+    "design_decision": "自动contrast/hit/traits审查与大字体；未运行VoiceOver和Inspector单独保留",
+    "original_ids": [
+      "E8-20",
+      "E8-28",
+      "E8-30"
+    ],
+    "canonical_ids": [
+      "QG-0020",
+      "QG-0028",
+      "QG-0030"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/accessibility-specification.md",
+      "references/testing-specification.md",
+      "references/rules/D1.md",
+      "references/rules/D2.md",
+      "references/rules/E8.md"
+    ],
+    "artifact": "testAccessibilityAudit; screenshots; NOT RUN device checks",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "FAIL_OPEN",
+    "result_scope": "自动audit仍1个contrast失败；未过滤。VoiceOver/Inspector/真机NOT RUN。"
+  },
+  {
+    "task_id": "P13",
+    "category": "visual-regression",
+    "input_task": "执行视觉回归",
+    "design_decision": "两次独立启动固定测试时间，独立图像比较；生产默认不固定",
+    "original_ids": [
+      "F7"
+    ],
+    "canonical_ids": [
+      "TST-0001",
+      "TST-0002",
+      "TST-0003",
+      "TST-0004"
+    ],
+    "loaded_references": [
+      "references/rule-authority-matrix.md",
+      "references/project-adaptation.md",
+      "references/testing-specification.md",
+      "references/swiftui-implementation-guide.md",
+      "references/rules/F7.md",
+      "references/rules/F8.md"
+    ],
+    "artifact": "capture-regression.json; visual-regression.json",
+    "execution_record": "Exact commands/logs in logs/xcode-*.log and native xcresult summaries; route test is separate from runtime proof.",
+    "result": "PASS_SCOPED",
+    "result_scope": "两次独立最终capture逐像素一致；有意的版本差异独立保留并审查。"
+  }
+]

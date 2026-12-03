@@ -1,0 +1,56 @@
+[
+  {
+    "attachments": [
+      {
+        "configurationName": "Test Scheme Action",
+        "deviceId": "REDACTED_LOCAL_DEVICE",
+        "deviceName": "SkillProbe-20261126-iPad",
+        "exportedFileName": "C53F7710-0FBA-46A1-9B63-BF52B864D280.png",
+        "isAssociatedWithFailure": false,
+        "suggestedHumanReadableName": "dark-dashboard_0_0C0DC47C-3CCB-4854-BFDC-28EE12A6EE69.png",
+        "timestamp": 1795706229.358
+      }
+    ],
+    "testIdentifier": "ProbeUITests/testDarkAppearance()",
+    "testIdentifierURL": "test://com.apple.xcode/DesignProbe/ProbeUITests/ProbeUITests/testDarkAppearance"
+  },
+  {
+    "attachments": [
+      {
+        "configurationName": "Test Scheme Action",
+        "deviceId": "REDACTED_LOCAL_DEVICE",
+        "deviceName": "SkillProbe-20261126-iPad",
+        "exportedFileName": "B773B4EF-380C-4E40-99E8-1D13013F1451.png",
+        "isAssociatedWithFailure": false,
+        "suggestedHumanReadableName": "largest-type-bottom_0_6F375597-5B9D-4025-A4FF-4B3141DC9A86.png",
+        "timestamp": 1795706241.911
+      },
+      {
+        "configurationName": "Test Scheme Action",
+        "deviceId": "REDACTED_LOCAL_DEVICE",
+        "deviceName": "SkillProbe-20261126-iPad",
+        "exportedFileName": "9739E2F1-3EFA-4DE3-B579-4C25B24EFDAE.png",
+        "isAssociatedWithFailure": false,
+        "suggestedHumanReadableName": "largest-type-top_0_BECF13E3-A0B3-48AB-A463-4DE2CBA13E22.png",
+        "timestamp": 1795706234.498
+      }
+    ],
+    "testIdentifier": "ProbeUITests/testLargestTypeAndReducedMotion()",
+    "testIdentifierURL": "test://com.apple.xcode/DesignProbe/ProbeUITests/ProbeUITests/testLargestTypeAndReducedMotion"
+  },
+  {
+    "attachments": [
+      {
+        "configurationName": "Test Scheme Action",
+        "deviceId": "REDACTED_LOCAL_DEVICE",
+        "deviceName": "SkillProbe-20261126-iPad",
+        "exportedFileName": "69F3E604-B5CF-4116-85C5-33A723F11203.png",
+        "isAssociatedWithFailure": false,
+        "suggestedHumanReadableName": "rtl-landscape_0_CF142A15-C941-4F17-A963-83A040510736.png",
+        "timestamp": 1795706247.084
+      }
+    ],
+    "testIdentifier": "ProbeUITests/testRTLAndLandscape()",
+    "testIdentifierURL": "test://com.apple.xcode/DesignProbe/ProbeUITests/ProbeUITests/testRTLAndLandscape"
+  }
+]

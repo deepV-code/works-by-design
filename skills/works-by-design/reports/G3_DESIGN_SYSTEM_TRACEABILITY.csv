@@ -1,0 +1,110 @@
+system,canonical_id,original_ids,specification,implementation,acceptance
+Design Tokens,ENG-0001,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0002,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0003,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0004,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0005,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0026,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0027,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0028,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,ENG-0029,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Design Tokens,DES-0006,F1;F6;A-06,references/design-system-specification.md#design-tokens,assets/examples/DesignProbe/App.swift;Model.swift,Schema、alias循环、浅深色与高对比四组合、变更影响回归。
+Color,COL-0001,B-01;B-02;B-07;B-08;B-11;B-12,references/design-system-specification.md#color,assets/examples/DesignProbe/App.swift;Model.swift,对比计算+真实渲染、P3→sRGB输出和截图色彩空间审查。
+Color,COL-0002,B-01;B-02;B-07;B-08;B-11;B-12,references/design-system-specification.md#color,assets/examples/DesignProbe/App.swift;Model.swift,对比计算+真实渲染、P3→sRGB输出和截图色彩空间审查。
+Color,COL-0007,B-01;B-02;B-07;B-08;B-11;B-12,references/design-system-specification.md#color,assets/examples/DesignProbe/App.swift;Model.swift,对比计算+真实渲染、P3→sRGB输出和截图色彩空间审查。
+Color,COL-0008,B-01;B-02;B-07;B-08;B-11;B-12,references/design-system-specification.md#color,assets/examples/DesignProbe/App.swift;Model.swift,对比计算+真实渲染、P3→sRGB输出和截图色彩空间审查。
+Color,COL-0011,B-01;B-02;B-07;B-08;B-11;B-12,references/design-system-specification.md#color,assets/examples/DesignProbe/App.swift;Model.swift,对比计算+真实渲染、P3→sRGB输出和截图色彩空间审查。
+Color,COL-0012,B-01;B-02;B-07;B-08;B-11;B-12,references/design-system-specification.md#color,assets/examples/DesignProbe/App.swift;Model.swift,对比计算+真实渲染、P3→sRGB输出和截图色彩空间审查。
+Typography,TYP-0002,D1-02;D1-23;D1-29;D1-33;D1-34;D1-35;D1-36,references/design-system-specification.md#typography,assets/examples/DesignProbe/App.swift;Model.swift,默认/大/AX5、中文/混排、长标题、浅深色、baseline截图。
+Typography,TYP-0033,D1-02;D1-23;D1-29;D1-33;D1-34;D1-35;D1-36,references/design-system-specification.md#typography,assets/examples/DesignProbe/App.swift;Model.swift,默认/大/AX5、中文/混排、长标题、浅深色、baseline截图。
+Typography,TYP-0039,D1-02;D1-23;D1-29;D1-33;D1-34;D1-35;D1-36,references/design-system-specification.md#typography,assets/examples/DesignProbe/App.swift;Model.swift,默认/大/AX5、中文/混排、长标题、浅深色、baseline截图。
+Typography,TYP-0043,D1-02;D1-23;D1-29;D1-33;D1-34;D1-35;D1-36,references/design-system-specification.md#typography,assets/examples/DesignProbe/App.swift;Model.swift,默认/大/AX5、中文/混排、长标题、浅深色、baseline截图。
+Typography,TYP-0044,D1-02;D1-23;D1-29;D1-33;D1-34;D1-35;D1-36,references/design-system-specification.md#typography,assets/examples/DesignProbe/App.swift;Model.swift,默认/大/AX5、中文/混排、长标题、浅深色、baseline截图。
+Typography,TYP-0045,D1-02;D1-23;D1-29;D1-33;D1-34;D1-35;D1-36,references/design-system-specification.md#typography,assets/examples/DesignProbe/App.swift;Model.swift,默认/大/AX5、中文/混排、长标题、浅深色、baseline截图。
+Typography,TYP-0046,D1-02;D1-23;D1-29;D1-33;D1-34;D1-35;D1-36,references/design-system-specification.md#typography,assets/examples/DesignProbe/App.swift;Model.swift,默认/大/AX5、中文/混排、长标题、浅深色、baseline截图。
+Geometry,LAY-0018,C2-06;C2-07;C2-08;C4-07;D3-06,references/design-system-specification.md#geometry,assets/examples/DesignProbe/App.swift;Model.swift,窄屏/宽屏/横屏/AX5、RTL和长不可断文本检查。
+Geometry,LAY-0019,C2-06;C2-07;C2-08;C4-07;D3-06,references/design-system-specification.md#geometry,assets/examples/DesignProbe/App.swift;Model.swift,窄屏/宽屏/横屏/AX5、RTL和长不可断文本检查。
+Geometry,LAY-0020,C2-06;C2-07;C2-08;C4-07;D3-06,references/design-system-specification.md#geometry,assets/examples/DesignProbe/App.swift;Model.swift,窄屏/宽屏/横屏/AX5、RTL和长不可断文本检查。
+Geometry,CMP-0007,C2-06;C2-07;C2-08;C4-07;D3-06,references/design-system-specification.md#geometry,assets/examples/DesignProbe/App.swift;Model.swift,窄屏/宽屏/横屏/AX5、RTL和长不可断文本检查。
+Geometry,ICO-0048,C2-06;C2-07;C2-08;C4-07;D3-06,references/design-system-specification.md#geometry,assets/examples/DesignProbe/App.swift;Model.swift,窄屏/宽屏/横屏/AX5、RTL和长不可断文本检查。
+Materials,DES-0002,A-02;A-03;E7-01;E7-05;E7-07,references/design-system-specification.md#materials,assets/examples/DesignProbe/App.swift;Model.swift,深浅背景、内容滚动、减少透明度、旧版本fallback截图。
+Materials,DES-0003,A-02;A-03;E7-01;E7-05;E7-07,references/design-system-specification.md#materials,assets/examples/DesignProbe/App.swift;Model.swift,深浅背景、内容滚动、减少透明度、旧版本fallback截图。
+Materials,MAT-0001,A-02;A-03;E7-01;E7-05;E7-07,references/design-system-specification.md#materials,assets/examples/DesignProbe/App.swift;Model.swift,深浅背景、内容滚动、减少透明度、旧版本fallback截图。
+Materials,MAT-0005,A-02;A-03;E7-01;E7-05;E7-07,references/design-system-specification.md#materials,assets/examples/DesignProbe/App.swift;Model.swift,深浅背景、内容滚动、减少透明度、旧版本fallback截图。
+Materials,MAT-0007,A-02;A-03;E7-01;E7-05;E7-07,references/design-system-specification.md#materials,assets/examples/DesignProbe/App.swift;Model.swift,深浅背景、内容滚动、减少透明度、旧版本fallback截图。
+Motion,MOT-0001,E5-01;E5-20;E5-31;E5-34;E5-36,references/design-system-specification.md#motion,assets/examples/DesignProbe/App.swift;Model.swift,快速反向操作、后台前台、Reduce Motion；复杂动效真机Instruments。
+Motion,MOT-0020,E5-01;E5-20;E5-31;E5-34;E5-36,references/design-system-specification.md#motion,assets/examples/DesignProbe/App.swift;Model.swift,快速反向操作、后台前台、Reduce Motion；复杂动效真机Instruments。
+Motion,MOT-0031,E5-01;E5-20;E5-31;E5-34;E5-36,references/design-system-specification.md#motion,assets/examples/DesignProbe/App.swift;Model.swift,快速反向操作、后台前台、Reduce Motion；复杂动效真机Instruments。
+Motion,MOT-0034,E5-01;E5-20;E5-31;E5-34;E5-36,references/design-system-specification.md#motion,assets/examples/DesignProbe/App.swift;Model.swift,快速反向操作、后台前台、Reduce Motion；复杂动效真机Instruments。
+Motion,MOT-0036,E5-01;E5-20;E5-31;E5-34;E5-36,references/design-system-specification.md#motion,assets/examples/DesignProbe/App.swift;Model.swift,快速反向操作、后台前台、Reduce Motion；复杂动效真机Instruments。
+Haptics,MOT-0039,E6-03;E6-09;E6-13;E6-14;E6-29;E6-32,references/design-system-specification.md#haptics,reference contract only; runtime NOT RUN,注入spy核对事件次数；强度、静音、硬件差异与能耗真机验收。
+Haptics,MOT-0045,E6-03;E6-09;E6-13;E6-14;E6-29;E6-32,references/design-system-specification.md#haptics,reference contract only; runtime NOT RUN,注入spy核对事件次数；强度、静音、硬件差异与能耗真机验收。
+Haptics,MOT-0049,E6-03;E6-09;E6-13;E6-14;E6-29;E6-32,references/design-system-specification.md#haptics,reference contract only; runtime NOT RUN,注入spy核对事件次数；强度、静音、硬件差异与能耗真机验收。
+Haptics,MOT-0050,E6-03;E6-09;E6-13;E6-14;E6-29;E6-32,references/design-system-specification.md#haptics,reference contract only; runtime NOT RUN,注入spy核对事件次数；强度、静音、硬件差异与能耗真机验收。
+Haptics,MOT-0065,E6-03;E6-09;E6-13;E6-14;E6-29;E6-32,references/design-system-specification.md#haptics,reference contract only; runtime NOT RUN,注入spy核对事件次数；强度、静音、硬件差异与能耗真机验收。
+Haptics,MOT-0068,E6-03;E6-09;E6-13;E6-14;E6-29;E6-32,references/design-system-specification.md#haptics,reference contract only; runtime NOT RUN,注入spy核对事件次数；强度、静音、硬件差异与能耗真机验收。
+Native Components,DES-0001,A-01;E1-03;E1-05;E1-20;E1-31,references/design-system-specification.md#native-components,assets/examples/DesignProbe/App.swift;Model.swift,操作预期、可发现性、VoiceOver、键盘与disabled真实不可操作。
+Native Components,CMP-0053,A-01;E1-03;E1-05;E1-20;E1-31,references/design-system-specification.md#native-components,assets/examples/DesignProbe/App.swift;Model.swift,操作预期、可发现性、VoiceOver、键盘与disabled真实不可操作。
+Native Components,CMP-0055,A-01;E1-03;E1-05;E1-20;E1-31,references/design-system-specification.md#native-components,assets/examples/DesignProbe/App.swift;Model.swift,操作预期、可发现性、VoiceOver、键盘与disabled真实不可操作。
+Native Components,CMP-0070,A-01;E1-03;E1-05;E1-20;E1-31,references/design-system-specification.md#native-components,assets/examples/DesignProbe/App.swift;Model.swift,操作预期、可发现性、VoiceOver、键盘与disabled真实不可操作。
+Native Components,CMP-0081,A-01;E1-03;E1-05;E1-20;E1-31,references/design-system-specification.md#native-components,assets/examples/DesignProbe/App.swift;Model.swift,操作预期、可发现性、VoiceOver、键盘与disabled真实不可操作。
+Custom Components,CMP-0012,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,CMP-0013,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,CMP-0106,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,CMP-0110,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,MAT-0019,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,ENG-0006,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,ENG-0007,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,ENG-0008,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,ENG-0009,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Custom Components,ENG-0010,C4-12;C4-13;E3-06;E3-10;E7-19;F2,references/design-system-specification.md#custom-components,assets/examples/DesignProbe/App.swift;Model.swift,按内容契约和支持变体验证；必要数据状态、主/次交互命中与状态连续性、实际容器几何/适配和完整页面组合分别检查，未运行不靠清单判通过。
+Page Layout,LAY-0001,C1-01;C1-03;C3-01;C3-06;C3-10,references/design-system-specification.md#page-layout,assets/examples/DesignProbe/App.swift;Model.swift,按任务核验密度/披露/直接比较；代表性内容、实际窄宽/AX重排及所需路径；截图、Agent走查与用户实测分开，不从步骤数推断认知负担。
+Page Layout,LAY-0003,C1-01;C1-03;C3-01;C3-06;C3-10,references/design-system-specification.md#page-layout,assets/examples/DesignProbe/App.swift;Model.swift,按任务核验密度/披露/直接比较；代表性内容、实际窄宽/AX重排及所需路径；截图、Agent走查与用户实测分开，不从步骤数推断认知负担。
+Page Layout,LAY-0027,C1-01;C1-03;C3-01;C3-06;C3-10,references/design-system-specification.md#page-layout,assets/examples/DesignProbe/App.swift;Model.swift,按任务核验密度/披露/直接比较；代表性内容、实际窄宽/AX重排及所需路径；截图、Agent走查与用户实测分开，不从步骤数推断认知负担。
+Page Layout,LAY-0032,C1-01;C1-03;C3-01;C3-06;C3-10,references/design-system-specification.md#page-layout,assets/examples/DesignProbe/App.swift;Model.swift,按任务核验密度/披露/直接比较；代表性内容、实际窄宽/AX重排及所需路径；截图、Agent走查与用户实测分开，不从步骤数推断认知负担。
+Page Layout,LAY-0036,C1-01;C1-03;C3-01;C3-06;C3-10,references/design-system-specification.md#page-layout,assets/examples/DesignProbe/App.swift;Model.swift,按任务核验密度/披露/直接比较；代表性内容、实际窄宽/AX重排及所需路径；截图、Agent走查与用户实测分开，不从步骤数推断认知负担。
+Responsive,DES-0009,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+Responsive,LAY-0024,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+Responsive,ENG-0016,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+Responsive,ENG-0017,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+Responsive,ENG-0018,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+Responsive,ENG-0019,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+Responsive,ENG-0020,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+Responsive,INT-0016,A-09;C2-12;F4;E2-16,references/design-system-specification.md#responsive,assets/examples/DesignProbe/App.swift;Model.swift,iPhone窄屏、iPad、旋转、窗口变化、最大字号与长本地化。
+State & Data Flow,ENG-0021,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,ENG-0022,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,ENG-0023,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,ENG-0024,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,ENG-0025,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,CMP-0072,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,INT-0026,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,INT-0029,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+State & Data Flow,VIS-0064,F5;E1-22;E2-26;E2-29;E4-30,references/design-system-specification.md#state-&-data-flow,assets/examples/DesignProbe/App.swift;Model.swift,纯模型单测、延迟/取消测试、每Tab回退与恢复UI测试。
+Accessibility,DES-0007,A-07;B-09;E8-16;E8-20;E8-22;E8-28,references/design-system-specification.md#accessibility,assets/examples/DesignProbe/App.swift;Model.swift,自动审查+Inspector+VoiceOver核心流程；键盘/指针与真机分别留证。
+Accessibility,COL-0009,A-07;B-09;E8-16;E8-20;E8-22;E8-28,references/design-system-specification.md#accessibility,assets/examples/DesignProbe/App.swift;Model.swift,自动审查+Inspector+VoiceOver核心流程；键盘/指针与真机分别留证。
+Accessibility,QG-0016,A-07;B-09;E8-16;E8-20;E8-22;E8-28,references/design-system-specification.md#accessibility,assets/examples/DesignProbe/App.swift;Model.swift,自动审查+Inspector+VoiceOver核心流程；键盘/指针与真机分别留证。
+Accessibility,QG-0020,A-07;B-09;E8-16;E8-20;E8-22;E8-28,references/design-system-specification.md#accessibility,assets/examples/DesignProbe/App.swift;Model.swift,自动审查+Inspector+VoiceOver核心流程；键盘/指针与真机分别留证。
+Accessibility,QG-0022,A-07;B-09;E8-16;E8-20;E8-22;E8-28,references/design-system-specification.md#accessibility,assets/examples/DesignProbe/App.swift;Model.swift,自动审查+Inspector+VoiceOver核心流程；键盘/指针与真机分别留证。
+Accessibility,QG-0028,A-07;B-09;E8-16;E8-20;E8-22;E8-28,references/design-system-specification.md#accessibility,assets/examples/DesignProbe/App.swift;Model.swift,自动审查+Inspector+VoiceOver核心流程；键盘/指针与真机分别留证。
+Widgets & Live Activities,CMP-0034,C5-06;C5-13;C5-17;C5-19,references/design-system-specification.md#widgets-&-live-activities,reference contract only; runtime NOT RUN,区分App网格与系统family/presentation；实际外观/背景/边距、供应与业务状态、Intent/deep link、时效/过期及真机分别取证；27+受限岛宽度分版本，preview不补真机PASS。
+Widgets & Live Activities,CMP-0041,C5-06;C5-13;C5-17;C5-19,references/design-system-specification.md#widgets-&-live-activities,reference contract only; runtime NOT RUN,区分App网格与系统family/presentation；实际外观/背景/边距、供应与业务状态、Intent/deep link、时效/过期及真机分别取证；27+受限岛宽度分版本，preview不补真机PASS。
+Widgets & Live Activities,CMP-0045,C5-06;C5-13;C5-17;C5-19,references/design-system-specification.md#widgets-&-live-activities,reference contract only; runtime NOT RUN,区分App网格与系统family/presentation；实际外观/背景/边距、供应与业务状态、Intent/deep link、时效/过期及真机分别取证；27+受限岛宽度分版本，preview不补真机PASS。
+Widgets & Live Activities,CMP-0047,C5-06;C5-13;C5-17;C5-19,references/design-system-specification.md#widgets-&-live-activities,reference contract only; runtime NOT RUN,区分App网格与系统family/presentation；实际外观/背景/边距、供应与业务状态、Intent/deep link、时效/过期及真机分别取证；27+受限岛宽度分版本，preview不补真机PASS。
+Data Visualization,VIS-0003,C6-03;C6-06;C6-09;C6-20;E4-23;E4-36,references/design-system-specification.md#data-visualization,assets/examples/DesignProbe/App.swift;Model.swift,真实数据边界、相同scale比较、缺失断点、数字与可访问表一致。
+Data Visualization,VIS-0006,C6-03;C6-06;C6-09;C6-20;E4-23;E4-36,references/design-system-specification.md#data-visualization,assets/examples/DesignProbe/App.swift;Model.swift,真实数据边界、相同scale比较、缺失断点、数字与可访问表一致。
+Data Visualization,VIS-0009,C6-03;C6-06;C6-09;C6-20;E4-23;E4-36,references/design-system-specification.md#data-visualization,assets/examples/DesignProbe/App.swift;Model.swift,真实数据边界、相同scale比较、缺失断点、数字与可访问表一致。
+Data Visualization,VIS-0020,C6-03;C6-06;C6-09;C6-20;E4-23;E4-36,references/design-system-specification.md#data-visualization,assets/examples/DesignProbe/App.swift;Model.swift,真实数据边界、相同scale比较、缺失断点、数字与可访问表一致。
+Data Visualization,VIS-0057,C6-03;C6-06;C6-09;C6-20;E4-23;E4-36,references/design-system-specification.md#data-visualization,assets/examples/DesignProbe/App.swift;Model.swift,真实数据边界、相同scale比较、缺失断点、数字与可访问表一致。
+Data Visualization,VIS-0070,C6-03;C6-06;C6-09;C6-20;E4-23;E4-36,references/design-system-specification.md#data-visualization,assets/examples/DesignProbe/App.swift;Model.swift,真实数据边界、相同scale比较、缺失断点、数字与可访问表一致。
+Testing,TST-0001,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0002,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0003,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0004,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0005,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0006,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0007,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0008,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,TST-0009,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,QG-0024,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,QG-0029,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。
+Testing,QG-0030,F7;F8;E8-24;E8-29;E8-30,references/design-system-specification.md#testing,assets/examples/DesignProbe/App.swift;Model.swift,自动脚本单测、UI任务矩阵、独立前后截图、人工视觉审查；失败→修复→回归。

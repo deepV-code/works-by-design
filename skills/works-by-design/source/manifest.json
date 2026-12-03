@@ -1,0 +1,11 @@
+{
+  "source_path": "source/modern-ios-design-rules-original.txt",
+  "bytes": 72400,
+  "encoding": "UTF-8",
+  "lines": 1672,
+  "sha256": "11f89b2888ad3ccb8669bcf81977aff7c956b23feebffcc593fc11952eef41f2",
+  "verified_date": "2026-11-26",
+  "protection": "Original read-only by workflow; immutable snapshot chmod 0444",
+  "line_number_convention": "1-based LF physical lines; U+2028 preserved within line; final unterminated line counted.",
+  "public_export_note": "Original rule bytes and hash preserved. Original absolute source location is withheld in the public export."
+}

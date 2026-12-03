@@ -1,0 +1,29 @@
+name: Validate skill
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Check package structure and references
+        run: python3 skills/works-by-design/scripts/validate_skill.py
+      - name: Check package manifest
+        run: python3 skills/works-by-design/scripts/skill_identity.py --verify-manifest
+      - name: Run helper regression tests
+        run: python3 -m unittest discover -s skills/works-by-design/tests -v

@@ -1,0 +1,53 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "REDACTED_LOCAL_DEVICE",
+        "deviceName": "SkillProbe-20261126-iPad",
+        "modelName": "iPad mini (A17 Pro)",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "passedTests": 3,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "DesignProbe · Built with macOS 27.2.1",
+  "expectedFailures": 0,
+  "failedTests": 0,
+  "finishTime": 1795705983.067,
+  "passedTests": 3,
+  "result": "Passed",
+  "runtimeWarnings": [
+    {
+      "issueType": "Runtime Warning",
+      "message": "Update the Info.plist: Support for all orientations will soon be required.",
+      "sourceURL": "file://[LOCAL_PROJECTS]/desgin%20skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift"
+    },
+    {
+      "issueType": "Runtime Warning",
+      "message": "Update the Info.plist: Support for all orientations will soon be required.",
+      "sourceURL": "file://[LOCAL_PROJECTS]/desgin%20skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift"
+    },
+    {
+      "issueType": "Runtime Warning",
+      "message": "Update the Info.plist: Support for all orientations will soon be required.",
+      "sourceURL": "file://[LOCAL_PROJECTS]/desgin%20skill/modern-ios-design-skill-work/validation/DesignProbe/App.swift"
+    }
+  ],
+  "skippedTests": 0,
+  "startTime": 1795705887.563,
+  "statistics": [],
+  "testFailures": [],
+  "title": "Test - DesignProbe",
+  "topInsights": [],
+  "totalTestCount": 3
+}

@@ -1,0 +1,18 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "tools": {
+    "swift": "/usr/bin/swift",
+    "xcodebuild": "/usr/bin/xcodebuild",
+    "xcrun": "/usr/bin/xcrun",
+    "swiftlint": null,
+    "swiftformat": null,
+    "python3": "/opt/homebrew/bin/python3",
+    "codex": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+  },
+  "developer_dir": true,
+  "runtime_dirs": [
+    "/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime"
+  ],
+  "public_export_note": "Unrelated installed-application inventory omitted. Historical test platform and tool versions are preserved."
+}

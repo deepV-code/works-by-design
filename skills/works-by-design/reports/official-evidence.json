@@ -1,0 +1,474 @@
+[
+  {
+    "evidence_id": "OAI-SKILLS",
+    "url": "https://learn.chatgpt.com/docs/build-skills.md",
+    "title": "Build skills",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "Required name/description; progressive disclosure; .agents/skills discovery; openai.yaml metadata and invocation policy.",
+    "status": "VERIFIED",
+    "sha256": "95b5ef4d0581d9eeeee342ef4718e77ed7574fe9c61ae28e1c2bffa4c6bdb411",
+    "snapshot": "official/OAI-SKILLS.md"
+  },
+  {
+    "evidence_id": "OAI-AGENTS",
+    "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md.md",
+    "title": "Custom instructions with AGENTS.md",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "AGENTS guidance discovery and scoped instructions; skill does not replace instruction precedence.",
+    "status": "VERIFIED",
+    "sha256": "9d1f87a2d1cb55b4782b95abe710692b35b9659789c2db31a22c7074a3383e8e",
+    "snapshot": "official/OAI-AGENTS.md"
+  },
+  {
+    "evidence_id": "APL-MATERIAL",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/materials.md",
+    "title": "Materials",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "Liquid Glass for functional navigation/control layer; standard materials in content layer, with transient-control exceptions.",
+    "status": "VERIFIED",
+    "sha256": "9af86a1221fe73906516edfc28d51d7290b39c03bd9275b9acac4783c0c8eb55",
+    "snapshot": "official/APL-MATERIAL.md"
+  },
+  {
+    "evidence_id": "APL-GLASS",
+    "url": "https://developer.apple.com/documentation/swiftui/view/glasseffect(_:in:).md",
+    "title": "glassEffect(_:in:)",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 26.0.0 -",
+      "iPadOS: 26.0.0 -",
+      "macCatalyst: 26.0.0 -",
+      "macOS: 26.0.0 -",
+      "tvOS: 26.0.0 -",
+      "watchOS: 26.0.0 -"
+    ],
+    "conclusion": "glassEffect iOS/iPadOS 26+; use availability guards and older-OS fallback.",
+    "status": "VERIFIED",
+    "sha256": "e53fc845cb726ffb5b83273c263a68ac14aba8ef6486310eb54e3007ebc24ce1",
+    "snapshot": "official/APL-GLASS.md"
+  },
+  {
+    "evidence_id": "APL-GLASS-GUIDE",
+    "url": "https://developer.apple.com/documentation/swiftui/applying-liquid-glass-to-custom-views.md",
+    "title": "Applying Liquid Glass to custom views",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "GlassEffectContainer groups effects; scope custom effects to meaningful controls.",
+    "status": "VERIFIED",
+    "sha256": "c9e4fd31899afa116273cac502c150e96d9bd2e59fc9ea9c5ad50e4f7217669b",
+    "snapshot": "official/APL-GLASS-GUIDE.md"
+  },
+  {
+    "evidence_id": "APL-A11Y",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility.md",
+    "title": "Accessibility",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "Multiple information channels, scalable text, contrast and Accessibility Inspector guidance.",
+    "status": "VERIFIED",
+    "sha256": "f8c005133f7904491aa785510232389c77fed493fb1b3ae0fb00411a1005c873",
+    "snapshot": "official/APL-A11Y.md"
+  },
+  {
+    "evidence_id": "APL-TYPE",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/typography.md",
+    "title": "Typography",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "Semantic text roles and Dynamic Type.",
+    "status": "VERIFIED",
+    "sha256": "53e5383e159a513660aaee4ff9bd79a8da502f8ba50bb4f5d9c190e5d0a66a43",
+    "snapshot": "official/APL-TYPE.md"
+  },
+  {
+    "evidence_id": "APL-SYMBOLS",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/sf-symbols.md",
+    "title": "SF Symbols",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "Per-symbol OS availability and symbol use restrictions; SF Symbols are not logos.",
+    "status": "VERIFIED",
+    "sha256": "66dc5c6b9f440aa72ecf64216a3169e795d4d4037eb87f188e3726124bc5db74",
+    "snapshot": "official/APL-SYMBOLS.md"
+  },
+  {
+    "evidence_id": "APL-NAV",
+    "url": "https://developer.apple.com/documentation/swiftui/navigationstack.md",
+    "title": "NavigationStack",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 16.0.0 -",
+      "iPadOS: 16.0.0 -",
+      "macCatalyst: 16.0.0 -",
+      "macOS: 13.0.0 -",
+      "tvOS: 16.0.0 -",
+      "visionOS: 1.0.0 -",
+      "watchOS: 9.0.0 -"
+    ],
+    "conclusion": "NavigationStack availability: iOS 16+; native back behavior and typed destinations.",
+    "status": "VERIFIED",
+    "sha256": "8d9512d7b1c93e1153731e194a600d2eb56ad13beaa9e86b185089d56c12edc5",
+    "snapshot": "official/APL-NAV.md"
+  },
+  {
+    "evidence_id": "APL-CHART",
+    "url": "https://developer.apple.com/documentation/charts.md",
+    "title": "Swift Charts",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 16.0 -",
+      "iPadOS: 16.0 -",
+      "macCatalyst: 16.0 -",
+      "macOS: 13.0 -",
+      "tvOS: 16.0 -",
+      "visionOS: 1.0 -",
+      "watchOS: 9.0 -"
+    ],
+    "conclusion": "Swift Charts framework for data visualization; exact symbols still require SDK availability check.",
+    "status": "VERIFIED",
+    "sha256": "daa22f25d06929df96695e890c83afdc3e935cfbefd00249cbcd8c966ac0e510",
+    "snapshot": "official/APL-CHART.md"
+  },
+  {
+    "evidence_id": "APL-FONT",
+    "url": "https://developer.apple.com/documentation/uikit/uifontmetrics.md",
+    "title": "UIFontMetrics",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 11.0.0 -",
+      "iPadOS: 11.0.0 -",
+      "macCatalyst: 13.1.0 -",
+      "tvOS: 11.0.0 -",
+      "visionOS: 1.0.0 -",
+      "watchOS: 4.0.0 -"
+    ],
+    "conclusion": "UIFontMetrics scales custom fonts; iOS 11+.",
+    "status": "VERIFIED",
+    "sha256": "20ed36c7e24896851eceb5ce787fdf6aa458a95099ed1466da62ef51185aa36f",
+    "snapshot": "official/APL-FONT.md"
+  },
+  {
+    "evidence_id": "APL-WIDGET",
+    "url": "https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date.md",
+    "title": "Keeping a widget up to date",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "Widget extensions are not continuously active; reload budget is dynamic.",
+    "status": "VERIFIED",
+    "sha256": "d777ccbdc415547ebc57c83f8648ca8a6dde7f948e84b004c7b3df99f6dcb375",
+    "snapshot": "official/APL-WIDGET.md"
+  },
+  {
+    "evidence_id": "APL-WIDGET-RENDER",
+    "url": "https://developer.apple.com/documentation/widgetkit/widgetrenderingmode.md",
+    "title": "WidgetRenderingMode",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 16.0.0 -",
+      "iPadOS: 16.0.0 -",
+      "macCatalyst: -",
+      "macOS: 13.0.0 -",
+      "visionOS: 26.0.0 -",
+      "watchOS: 9.0.0 -"
+    ],
+    "conclusion": "Rendering modes require environment adaptation; inspect per-case availability.",
+    "status": "VERIFIED",
+    "sha256": "d0d7583b0bc5d15aa5a0d8eb738e73fc7f1ed83a31a4f1173db0fc7ac11f96ff",
+    "snapshot": "official/APL-WIDGET-RENDER.md"
+  },
+  {
+    "evidence_id": "APL-LIVE",
+    "url": "https://developer.apple.com/documentation/activitykit/displaying-live-data-with-live-activities.md",
+    "title": "Displaying live data with Live Activities",
+    "verified_date": "2026-11-26",
+    "availability": "Guidance / check exact API in SDK",
+    "conclusion": "Live Activities are a distinct ActivityKit workflow, separate from Widget timelines.",
+    "status": "VERIFIED",
+    "sha256": "fbfb15ec16adf5e369022729aaf41fb9fcffea1e3fe9e52955b10f19d61c855b",
+    "snapshot": "official/APL-LIVE.md"
+  },
+  {
+    "evidence_id": "APL-HAPTIC",
+    "url": "https://developer.apple.com/documentation/swiftui/view/sensoryfeedback(_:trigger:).md",
+    "title": "sensoryFeedback(_:trigger:)",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 17.0.0 -",
+      "iPadOS: 17.0.0 -",
+      "macCatalyst: 17.0.0 -",
+      "macOS: 14.0.0 -",
+      "tvOS: 17.0.0 -",
+      "visionOS: 26.0.0 -",
+      "watchOS: 10.0.0 -"
+    ],
+    "conclusion": "sensoryFeedback semantic trigger modifier; iOS 17+.",
+    "status": "VERIFIED",
+    "sha256": "325f3d86f481d742833bd5ba00e548b32be3b3196dc6c88583817938c7378e61",
+    "snapshot": "official/APL-HAPTIC.md"
+  },
+  {
+    "evidence_id": "APL-OBS",
+    "url": "https://developer.apple.com/documentation/swiftui/migrating-from-the-observable-object-protocol-to-the-observable-macro.md",
+    "title": "Migrating from the Observable Object protocol to the Observable macro",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 17.0.0 -",
+      "iPadOS: 17.0.0 -",
+      "macOS: 14.0.0 -",
+      "Xcode: 15.0.0 -"
+    ],
+    "conclusion": "Observation migration is optional and version-dependent; retain host architecture.",
+    "status": "VERIFIED",
+    "sha256": "5fc323a37d01ed3e04ac9a60bd0917739acd6cbfcdb9856ed0e72ff4026bc851",
+    "snapshot": "official/APL-OBS.md"
+  },
+  {
+    "evidence_id": "APL-UIKIT-GLASS",
+    "url": "https://developer.apple.com/documentation/uikit/uiglasseffect.md",
+    "title": "UIGlassEffect",
+    "verified_date": "2026-11-26",
+    "availability": [
+      "iOS: 26.0.0 -",
+      "iPadOS: 26.0.0 -",
+      "macCatalyst: 26.0.0 -",
+      "tvOS: 26.0.0 -"
+    ],
+    "conclusion": "UIKit UIGlassEffect availability is version-specific; older system uses semantic UIBlurEffect or opaque surfaces.",
+    "status": "VERIFIED",
+    "sha256": "535e8a1057fa93956832618f0bcba3b09bd3e1abf09e411c034134542d79208f",
+    "snapshot": "official/APL-UIKIT-GLASS.md"
+  },
+  {
+    "evidence_id": "APL-COLOR",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+    "title": "Color",
+    "verified_date": "2026-11-27",
+    "availability": "Guidance",
+    "conclusion": "Purposeful/system semantic colors and culturally dependent meanings; no mandated six-palette architecture.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-DARK",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/dark-mode",
+    "title": "Dark Mode",
+    "verified_date": "2026-11-27",
+    "availability": "Guidance",
+    "conclusion": "Base/elevated system backgrounds and adaptive appearances; not a rule that every nested card must brighten.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-CONTRAST-GUIDANCE",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+    "title": "Accessibility — contrast guidance",
+    "verified_date": "2026-11-27",
+    "availability": "Inspector guidance, not an identical WCAG text-size definition",
+    "conclusion": "Apple table includes 3:1 for bold; distinguish this tool guidance from strict WCAG large-text conditions.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "W3C-WCAG22",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "title": "WCAG 2.2",
+    "verified_date": "2026-11-27",
+    "availability": "W3C Recommendation; referenced measurement baseline",
+    "conclusion": "Text 1.4.3, large-scale text definition, non-text 1.4.11 and linearized sRGB relative luminance; scope/exceptions must be identified.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "W3C-COLOR4",
+    "url": "https://www.w3.org/TR/css-color-4/",
+    "title": "CSS Color Module Level 4",
+    "verified_date": "2026-11-27",
+    "availability": "Candidate Recommendation Draft read 2026-11-27; not a SwiftUI API",
+    "conclusion": "Color-model distinctions, OKLCH and destination-gamut mapping; perceptual coordinates do not guarantee contrast or in-gamut output.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "BREWER-SCHEMES",
+    "url": "https://colorbrewer2.org/learnmore/schemes.html",
+    "title": "ColorBrewer — Color Scheme Types",
+    "verified_date": "2026-11-27",
+    "availability": "Visualization guidance",
+    "conclusion": "Qualitative nominal categories, sequential ordered values, diverging meaningful mid-range; not every time series needs a color gradient.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-COLOR-API",
+    "url": "https://developer.apple.com/documentation/swiftui/color",
+    "title": "Color",
+    "verified_date": "2026-11-27",
+    "availability": "iOS/iPadOS 13+; specific API availability still checked separately",
+    "conclusion": "System and named Asset colors resolve in context; red/blue are not simply fixed HEX or automatically business status semantics.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-DISPLAY-P3",
+    "url": "https://developer.apple.com/documentation/swiftui/color/rgbcolorspace/displayp3",
+    "title": "Color.RGBColorSpace.displayP3",
+    "verified_date": "2026-11-27",
+    "availability": "iOS/iPadOS 13+",
+    "conclusion": "Display P3 uses P3 primaries, D65 white and sRGB transfer function; color-space tags are material information.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-COLOR-ASSETS",
+    "url": "https://developer.apple.com/documentation/xcode/specifying-your-apps-color-scheme",
+    "title": "Specifying your app’s color scheme",
+    "verified_date": "2026-11-27",
+    "availability": "Xcode guidance",
+    "conclusion": "Asset colors may have appearance/high-contrast variants; named accent may be scoped or overridden, and Any provides default/older-system behavior.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source using web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-LAYOUT",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/layout",
+    "title": "Layout",
+    "verified_date": "2026-11-27",
+    "availability": "Official guidance",
+    "conclusion": "Supports relative importance, reading direction, alignment, indentation, grouping, adaptability and safe areas; no mandatory Hero or geometric-center rule.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source via web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-DESIGN-SESSION26",
+    "url": "https://developer.apple.com/videos/play/wwdc2026/250/",
+    "title": "Principles of great design",
+    "verified_date": "2026-11-27",
+    "availability": "WWDC26 design guidance",
+    "conclusion": "Supports purpose and hierarchy through order, spacing and contrast; not an official four-level taxonomy or 14-point scoring instrument.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source via web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "NNG-VISUAL-PRINCIPLES",
+    "url": "https://www.nngroup.com/articles/principles-visual-design/",
+    "title": "5 Principles of Visual Design in UX",
+    "verified_date": "2026-11-27",
+    "availability": "Primary design guidance; not a validated universal attention metric",
+    "conclusion": "Supports scale, hierarchy, balance, contrast and Gestalt, including symmetric/asymmetric/radial balance; examples do not mandate a composition.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source via web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "NNG-HIERARCHY",
+    "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+    "title": "Visual Hierarchy in UX: Definition",
+    "verified_date": "2026-11-27",
+    "availability": "Primary design guidance; diagnostic technique",
+    "conclusion": "Supports relative visual signals, grouping, squint review and content-dependent hierarchy; blur radii are examples, not universal acceptance thresholds.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source via web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "NNG-PROXIMITY",
+    "url": "https://www.nngroup.com/articles/gestalt-proximity/",
+    "title": "Proximity Principle in Visual Design",
+    "verified_date": "2026-11-27",
+    "availability": "Primary design guidance",
+    "conclusion": "Supports grouping by proximity and checking relationships after responsive changes; not a requirement to remove all containers.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source via web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-WIDGET-FAMILY",
+    "url": "https://developer.apple.com/documentation/widgetkit/widgetfamily",
+    "title": "WidgetFamily",
+    "verified_date": "2026-11-27",
+    "availability": "iOS/iPadOS 14+ type; cases checked separately",
+    "conclusion": "Widget size/shape is expressed by actual families; informal 1x1/2x2 grid labels do not establish a family or point size.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source via web tool; no new local source snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-WIDGET-SPATIAL",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/widgets",
+    "title": "Widgets — margins and information",
+    "verified_date": "2026-11-27",
+    "availability": "HIG guidance; current presentation context applies",
+    "conclusion": "Most widgets: general 16pt margin, 11pt may suit compact graphic/control groups; other locations differ. Offer sizes only when valuable, retain primary purpose and coordinate content geometry.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-WIDGET-MARGINS-ENV",
+    "url": "https://developer.apple.com/documentation/swiftui/environmentvalues/widgetcontentmargins",
+    "title": "widgetContentMargins",
+    "verified_date": "2026-11-27",
+    "availability": "iOS/iPadOS 17+ property",
+    "conclusion": "Returns current presentation content margins; system applies defaults. Reading the property does not require adding the same outer padding again.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-WIDGET-MARGINS-CONFIG",
+    "url": "https://developer.apple.com/documentation/swiftui/widgetconfiguration/contentmarginsdisabled%28%29",
+    "title": "contentMarginsDisabled()",
+    "verified_date": "2026-11-27",
+    "availability": "WidgetConfiguration method; exact target/SDK availability must be checked for implementation",
+    "conclusion": "Disables automatic default content margins; implementation becomes responsible for context-appropriate margins. Not a View modifier or mandatory default.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-VIEW-THAT-FITS",
+    "url": "https://developer.apple.com/documentation/swiftui/viewthatfits",
+    "title": "ViewThatFits",
+    "verified_date": "2026-11-27",
+    "availability": "iOS/iPadOS 16+",
+    "conclusion": "Chooses the first supplied candidate whose ideal size fits the proposed size on constrained axes; does not design the best information structure.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-FIRST-TEXT-BASELINE",
+    "url": "https://developer.apple.com/documentation/swiftui/verticalalignment/firsttextbaseline",
+    "title": "firstTextBaseline",
+    "verified_date": "2026-11-27",
+    "availability": "iOS/iPadOS 13+ VerticalAlignment guide",
+    "conclusion": "Aligns the top-most text baseline in views; distinct from enforcing a page-wide fixed baseline grid or paragraph-spacing scale.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  },
+  {
+    "evidence_id": "NNG-COMMON-REGION",
+    "url": "https://www.nngroup.com/articles/common-region/",
+    "title": "The Principle of Common Region: Containers Create Groupings",
+    "verified_date": "2026-11-27",
+    "availability": "Primary design guidance",
+    "conclusion": "Common boundaries can clarify relationships and override proximity; unnecessary overuse may clutter. Supports contextual container choice, not a universal card ban.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  },
+  {
+    "evidence_id": "NNG-DESIGN-GLOSSARY",
+    "url": "https://www.nngroup.com/articles/visual-design-cheat-sheet/",
+    "title": "Visual Design: Glossary",
+    "verified_date": "2026-11-27",
+    "availability": "Primary design terminology",
+    "conclusion": "Explains visual weight, balance, whitespace and grids; does not establish a universal additive attention equation or Apple spacing scale.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  },
+  {
+    "evidence_id": "APL-FOUNDATIONS25",
+    "url": "https://developer.apple.com/videos/play/wwdc2025/359/",
+    "title": "Design foundations from idea to interface",
+    "verified_date": "2026-11-27",
+    "availability": "WWDC25 design guidance",
+    "conclusion": "Example changes grid to list to improve structured content and long-text handling; layout decisions follow content rather than a fixed composition catalog.",
+    "status": "VERIFIED",
+    "verification_method": "Read primary source through web tool; no native run or new local official snapshot claimed."
+  }
+]

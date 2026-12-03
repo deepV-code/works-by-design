@@ -1,0 +1,16 @@
+# G5 Failure and Fix Log
+
+| Round / evidence | Observed failure or finding | Root cause / minimal remedy | Actual retest |
+|---|---|---|---|
+| Source import | U+2028 inflated splitlines; C5 anti-pattern rows initially inside final rule | LF physical indexing; header boundary fixed; separate all10 C5 anti-pattern records, E5 motion anti-patterns attributed E5 | 1483/1483 nonblank lines unique; 797 SRC records; exact text/range checks |
+| Builder rerun | PermissionError writing read-only snapshot | Existing snapshot compare bytes; never reopen to overwrite | Governance generator reran; hash unchanged |
+| Initial.xcresult / xcode-initial.log | Read-only accessibilityReduceMotion environment key cannot be assigned | Read actual system environment; test policy injection via launch config and computed strategy | Subsequent native builds succeeded |
+| Regression1 / xcode-regression1.log | Brand-toggle test failed; six contrast reports | Toggle semantic frame tap hit wrong region; use switch hit coordinate and assert actual value | Regression2 and FinalAuditFix brand test PASS; labels and screenshot changed |
+| Regression1 → Regression2 | Date domain excluded missing/zero categories; data series inherited interaction tint | Explicit full day domain; neutral stable data series; primary axis labels | Model missing/zero tests and final screenshots; all4 dates visible on iPad |
+| Regression2 / AccessibilityFix | Contrast warnings persist for scroll-edge/partially visible text | Attempt bottom padding, then system hard edge after inspecting screenshot and SDK; no issue filter or warning suppression | Still FAIL; finalSE and FinalAuditFix each retain 1 contrast failure. Root cause not definitively proven; stop blind retries |
+| Forward A01/A02/A03 | Empty state still showed data; complete-data label included nil; detail appended unit to missing | Entire data section conditioned by phase; label now loaded-data; units only for real values | RequiredDataStates, ErrorRecovery, MissingValueDetail PASS in FinalAuditFix |
+| Forward A04/A08/A09 | Fixture overrode system defaults; inline custom glass applicability; unmounted UIKit bridge | Opt-in test launch config inherits real system settings by default; refresh moved to native Toolbar without nested glass; LegacySummary mounted in settings | FinalAuditFix BrandChange validates mounted UIKit label; navigation/state tests pass; default system manual tests remain NOT RUN |
+| Visual review / FinalTheme | iPad dark screenshot brand hue drifted toward green | Integer-looking color component string normalized to decimal component representation; add semantic blue-identity test | FinalTheme 4/4 model +3/3 UI PASS; final dark screenshot blue. Prior screenshot preserved; no claim about an unrun pre-fix assertion |
+| Snapshot review | Pre/post-audit baseline diff 16022/1000500 pixels | Expected toolbar relocation + loaded-data label; root visually reviewed old/new light and final dark | Before/after comparison intentionally FAIL at0.1% threshold; reviewed expected change recorded, two fresh final launches compare 0 changed pixels |
+
+Forward A05真实异步、A06统计摘要动态派生保留为夹具边界；A07只在所测SE/iPad最大字号场景获得渲染证据，不能外推所有内容。9条审计结果按snapshot SHA固定，主线程修复记录独立保留。

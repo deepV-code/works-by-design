@@ -1,0 +1,139 @@
+{
+  "version": "1.0.0",
+  "tokens": {
+    "semantic.text.inline": {
+      "type": "dimension",
+      "tier": "semantic",
+      "scope": "typography",
+      "evidence": "PROPOSED_DEFAULT",
+      "rationale": "D1-35 project suggested initial spacing; adjustable after host validation",
+      "source_rule_ids": [
+        "TYP-0045"
+      ],
+      "values": {
+        "light": 4,
+        "dark": 4,
+        "lightHighContrast": 4,
+        "darkHighContrast": 4
+      }
+    },
+    "semantic.text.related": {
+      "type": "dimension",
+      "tier": "semantic",
+      "scope": "typography",
+      "evidence": "PROPOSED_DEFAULT",
+      "rationale": "D1-35 project suggested initial spacing; adjustable after host validation",
+      "source_rule_ids": [
+        "TYP-0045"
+      ],
+      "values": {
+        "light": 8,
+        "dark": 8,
+        "lightHighContrast": 8,
+        "darkHighContrast": 8
+      }
+    },
+    "semantic.text.paragraph": {
+      "type": "dimension",
+      "tier": "semantic",
+      "scope": "typography",
+      "evidence": "PROPOSED_DEFAULT",
+      "rationale": "D1-35 project suggested initial spacing; adjustable after host validation",
+      "source_rule_ids": [
+        "TYP-0045"
+      ],
+      "values": {
+        "light": 12,
+        "dark": 12,
+        "lightHighContrast": 12,
+        "darkHighContrast": 12
+      }
+    },
+    "semantic.text.group": {
+      "type": "dimension",
+      "tier": "semantic",
+      "scope": "typography",
+      "evidence": "PROPOSED_DEFAULT",
+      "rationale": "D1-35 project suggested initial spacing; adjustable after host validation",
+      "source_rule_ids": [
+        "TYP-0045"
+      ],
+      "values": {
+        "light": 16,
+        "dark": 16,
+        "lightHighContrast": 16,
+        "darkHighContrast": 16
+      }
+    },
+    "semantic.text.section": {
+      "type": "dimension",
+      "tier": "semantic",
+      "scope": "typography",
+      "evidence": "PROPOSED_DEFAULT",
+      "rationale": "D1-35 project suggested initial spacing; adjustable after host validation",
+      "source_rule_ids": [
+        "TYP-0045"
+      ],
+      "values": {
+        "light": 28,
+        "dark": 28,
+        "lightHighContrast": 28,
+        "darkHighContrast": 28
+      }
+    },
+    "primitive.ink": {
+      "type": "color",
+      "tier": "primitive",
+      "scope": "reference example only",
+      "evidence": "PROPOSED_DEFAULT",
+      "rationale": "sRGB contrast fixture; adopt host palette",
+      "source_rule_ids": [
+        "COL-0008"
+      ],
+      "values": {
+        "light": "#111111",
+        "dark": "#F5F5F5",
+        "lightHighContrast": "#000000",
+        "darkHighContrast": "#FFFFFF"
+      }
+    },
+    "primitive.paper": {
+      "type": "color",
+      "tier": "primitive",
+      "scope": "reference example only",
+      "evidence": "PROPOSED_DEFAULT",
+      "rationale": "sRGB contrast fixture; adopt host palette",
+      "source_rule_ids": [
+        "COL-0008"
+      ],
+      "values": {
+        "light": "#FFFFFF",
+        "dark": "#121212",
+        "lightHighContrast": "#FFFFFF",
+        "darkHighContrast": "#000000"
+      }
+    },
+    "semantic.text.primary": {
+      "type": "color",
+      "tier": "semantic",
+      "scope": "reference example only",
+      "evidence": "ENGINEERING_RECOMMENDATION",
+      "rationale": "Stable semantic identity across themes",
+      "source_rule_ids": [
+        "COL-0012"
+      ],
+      "alias": "primitive.ink"
+    },
+    "semantic.surface.base": {
+      "type": "color",
+      "tier": "semantic",
+      "scope": "reference example only",
+      "evidence": "ENGINEERING_RECOMMENDATION",
+      "rationale": "Stable semantic identity across themes",
+      "source_rule_ids": [
+        "COL-0012"
+      ],
+      "alias": "primitive.paper"
+    }
+  }
+}

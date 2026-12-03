@@ -1,0 +1,18 @@
+{
+  "status": "EXECUTED_COMPLETED",
+  "scope": "artifact integrity only; not native/UI/visual validation",
+  "checks": [
+    "JSON parse",
+    "11 task IDs and required content",
+    "9 findings",
+    "89 referenced Canonical IDs with existing topic paths",
+    "input snapshot SHA-256",
+    "selected App line anchors",
+    "static scan results and manual dispositions",
+    "runtime PASS count is zero"
+  ],
+  "outputs": [
+    "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/results.json",
+    "[LOCAL_PROJECTS]/desgin skill/modern-ios-design-skill-work/forward-validation/REPORT.md"
+  ]
+}

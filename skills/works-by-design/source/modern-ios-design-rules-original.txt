@@ -1,0 +1,1672 @@
+desgin skill
+编号	规则	优先级
+A-01	通用交互优先采用原生组件	必须
+A-02	明确区分 UI Layer 与 Content Layer	必须
+A-03	Liquid Glass 主要用于导航和交互层	必须
+A-04	颜色必须具有明确的表达目的	必须
+A-05	品牌个性优先在内容和核心功能中表达	必须
+A-06	统一几何、排版和设计 Token	必须
+A-07	适配深色模式与无障碍设置	必须
+A-08	动效服务于反馈、层级和连续性	推荐
+A-09	设计必须适应不同屏幕和使用环境	必须
+A-10
+先识别内容类型
+在选择配色前判断页面是数据驱动、内容驱动还是流程驱动。
+A-11
+分离颜色语义
+类别色、状态色、交互色不能随意混用。
+A-12
+建立主视觉锚点
+每个主要视口应有明确的视觉焦点。
+A-13
+控制框架与内容
+让内容承担主要视觉表达，控件保持克制。
+A-14
+优先解释信息
+数据页面优先展示结论，再展示证据和细节。
+A-15
+尊重内容原生色彩
+媒体内容不应被强行套上统一品牌色。
+A-16
+避免颜色单独编码
+用文字、图标、形状辅助颜色传达信息。
+A-17
+根据功能组织组件
+组件风格可以不同，但必须遵循统一设计系统。
+A-18
+确保内容可读性
+复杂图片背景需要适当的遮罩或渐隐处理。
+A-19
+不要机械复制案例
+根据产品目标、内容和使用场景选择设计策略。
+B-01
+颜色必须具有明确职责
+建立基础色、品牌色、语义色、类别色和数据色等角色。
+B-02
+类别色与状态色分离
+同一个类别不能因为状态变化而随意改变身份色。
+B-03
+优先使用感知均匀的色彩方法
+设计阶段可使用 OKLCH 建立色阶，最终进行色域转换与验证。
+B-04
+不使用固定色彩面积比例
+根据视觉注意力、内容重要性和对比关系分配颜色。
+B-05
+先建立中性色体系
+先确定页面环境、背景和表面，再建立品牌色。
+B-06
+颜色必须符合数据类型
+分类、连续数值和正负偏差使用不同的数据配色逻辑。
+B-07
+深色模式必须重新设计色阶
+保持语义身份，调整明度、色度和层次。
+B-08
+颜色必须通过对比度验收
+检查浅色、深色和增强对比度环境。
+B-09
+禁止仅通过颜色传达重要信息
+使用文字、图标、形状等提供冗余信息。
+B-10
+考虑文化和本地化
+颜色语义应根据语言、地区和业务场景确定。
+B-11
+合理管理色彩空间
+根据显示设备和内容需求选择 sRGB 或 Display P3。
+B-12
+优先使用语义 Token
+组件不应直接依赖随意编写的 HEX 色值。
+C1-01
+先定义页面主要任务，再设计布局
+必须
+C1-02
+先确定信息优先级，再分配视觉层级
+必须
+C1-03
+每个主要视口应有明确的主视觉锚点
+必须
+C1-04
+视觉焦点不必位于几何中心
+必须
+C1-05
+通过尺寸、对比、位置和间距建立层级
+必须
+C1-06
+根据视觉重量而不是组件数量建立平衡
+必须
+C1-07
+留白必须承担分组、聚焦或节奏职责
+必须
+C1-08
+优先使用对齐和邻近关系组织内容
+必须
+C1-09
+避免多个元素同时争夺最高视觉优先级
+必须
+C1-10
+使用实际内容进行截图审查和迭代
+必须
+C1-11
+动态字体下必须保持层级关系
+必须
+C1-12
+视觉层级应符合页面任务和自然阅读顺序
+必须
+C2-01
+视觉重量决定空间平衡
+布局应考虑尺寸、对比、密度、位置和留白带来的感知重量。
+级别：必须
+C2-02
+不以对称作为唯一平衡标准
+允许合理的非对称构图，但必须具有清晰的空间关系。
+级别：必须
+C2-03
+先确定构图模型
+根据页面任务选择 Hero、Editorial、Modular 或 Focal 构图。
+级别：必须
+C2-04
+留白必须具有明确职责
+留白应服务于聚焦、分组、层级或节奏。
+级别：必须
+C2-05
+优先使用空间关系分组
+邻近关系足够清楚时，不额外堆叠卡片和边框。
+级别：必须
+C2-06
+组内与组间间距应有层次
+通过语义化间距建立内容关联和区域分隔。
+级别：必须
+C2-07
+统一空间 Token
+优先使用项目级间距体系，避免随意编写间距。
+级别：必须
+C2-08
+布局遵循统一网格
+保持主要边缘、对齐线和模块节奏的一致性。
+级别：必须
+C2-09
+允许模块拥有不同尺寸
+根据内容重要性安排空间，不强制所有卡片等大。
+级别：必须
+C2-10
+小空间优先单一目的
+小组件首先表达一个核心信息，不为填充空间增加内容。
+级别：必须
+C2-11
+大空间增加信息层级
+增加相关上下文和细节，而不是机械放大或重复小组件。
+级别：必须
+C2-12
+响应式布局重新组织内容
+根据 Size Classes 和实际空间调整布局，而不是简单缩放。
+级别：必须
+C2-13
+尊重系统安全区域与边距
+合理使用 Safe Area、Layout Guides 和系统提供的空间规范。
+级别：必须
+C2-14
+实际内容必须参与构图验收
+使用真实长度的标题、数据和图片测试布局。
+级别：必须
+C3-01	根据用户任务确定信息密度，而不是根据审美偏好	必须
+C3-02	区分信息密度、视觉密度、交互密度与认知负担	必须
+C3-03	追求最低必要复杂度，而不是最少信息	必须
+C3-04	优先消除无意义的视觉与信息冗余	必须
+C3-05	根据内容性质选择列表、网格、卡片、图表等容器	必须
+C3-06	不将卡片作为所有内容的默认容器	必须
+C3-07	相关信息优先共享标题、单位和上下文	推荐
+C3-08	通过渐进式披露呈现次级信息与高级功能	推荐
+C3-09	不隐藏高频操作、必要信息与重要异常	必须
+C3-10	不将需要直接比较的信息分散到不同页面	必须
+C3-11	同类信息使用一致的视觉结构和位置	必须
+C3-12	根据页面任务决定信息密度，允许跨页面变化	必须
+C3-13	图表必须服务于信息理解或比较	必须
+C3-14	空间不足时优先重排内容，而非牺牲可读性	必须
+C3-15	保留必要的无障碍信息冗余	必须
+C3-16	使用真实内容和典型用户任务验收信息组织效率	必须
+C4-01	卡片必须承担明确的语义、视觉或交互职责	必须
+C4-02	模块化不等于卡片化，允许无背景模块	必须
+C4-03	每个卡片应围绕一个主要信息目的组织	必须
+C4-04	根据内容性质选择内部构图，而非套用万能模板	必须
+C4-05	背景、边框、阴影和渐变必须具有明确职责	必须
+C4-06	根据视觉优先级选择中性、淡彩或强色表面	必须
+C4-07	嵌套组件应保持合理的圆角几何关系	必须
+C4-08	不将 Liquid Glass 作为普通内容卡片的默认背景	必须
+C4-09	模块尺寸应反映信息重要性和内容需求	必须
+C4-10	Bento 等网格布局必须由内容驱动	必须
+C4-11	复用基础设计语言，允许业务组件内部布局不同	必须
+C4-12	组件变体应具有明确的语义和使用场景	必须
+C4-13	优先使用组合式组件，避免万能组件无限膨胀	推荐
+C4-14	明确区分展示型、导航型和操作型卡片	必须
+C4-15	为组件设计实际需要的加载、空和异常状态	必须
+C4-16	未知数据、缺失数据和真实零值必须区分	必须
+C4-17	卡片应适配内容变化、动态字体和可用空间	必须
+C4-18	卡片必须在完整页面中进行组合与视觉验收	必须
+反模式编号	问题	修复方向
+AP-C4-01	Card Soup：所有内容都是卡片	重新选择列表、分组和无容器内容
+AP-C4-02	Rainbow Cards：每张卡片使用不同颜色	恢复明确的颜色角色
+AP-C4-03	Equal Everything：所有卡片等尺寸、等权重	根据内容优先级重新分配空间
+AP-C4-04	Nested Containers：无意义的卡片嵌套	简化容器层级
+AP-C4-05	Decoration Stack：阴影、边框、渐变堆叠	保留必要的视觉效果
+AP-C4-06	Glass Everywhere：所有卡片都玻璃化	恢复 UI 层与 Content 层的分工
+AP-C4-07	Universal Card：万能卡片模板	拆分为具有内容语义的组件
+AP-C4-08	Fake Affordance：看起来能点却不能点	明确组件交互属性
+AP-C4-09	Empty Center：主要内容与空间结构脱节	重新构建视觉锚点
+AP-C4-10	Grid First：先拼网格再填内容	先分析内容再进行构图
+C5-01
+小组件必须具有独立的信息价值
+必须
+C5-02
+每个小组件必须有一个明确的核心使用场景
+必须
+C5-03
+小尺寸优先呈现一个核心信息
+必须
+C5-04
+大尺寸通过增加相关信息深化内容，而非机械填充
+必须
+C5-05
+不同尺寸必须根据内容重新组织布局
+必须
+C5-06
+明确区分 WidgetKit Family 与自定义网格尺寸
+必须
+C5-07
+小组件必须建立明确的信息重心
+必须
+C5-08
+不允许为了填充空间添加无意义元素
+必须
+C5-09
+不允许通过盲目居中解决视觉失衡
+必须
+C5-10
+字体优先保证关键内容的可读性
+必须
+C5-11
+图标必须具有语义或组织价值
+推荐
+C5-12
+边距必须适应当前 Widget 展示环境
+必须
+C5-13
+Widget 必须支持适当的系统渲染模式
+必须
+C5-14
+背景必须支持系统的自适应处理
+必须
+C5-15
+设计必须考虑浅色、深色、着色和透明环境
+必须
+C5-16
+小组件必须设计占位、预览和无数据状态
+必须
+C5-17
+Widget 的刷新策略必须符合内容时效性
+必须
+C5-18
+交互必须通过适当的系统机制实现
+必须
+C5-19
+Live Activity 必须针对不同展示形态分别设计
+必须
+C5-20
+Live Activity 与普通 Widget 必须具有明确职责边界
+必须
+C5-21
+必须针对动态字体和不同设备进行适配
+必须
+C5-22
+视觉验收必须覆盖真实设备和系统展示环境
+必须
+C5 反模式库
+反模式	主要问题
+Widget Shrinking	将普通 App 页面缩小
+Empty Center	核心空间没有有效信息关系
+Icon Decoration	使用大量图标填充空白
+Mini Dashboard	在小尺寸内放入多个无关指标
+Family Scaling	不同尺寸仅按比例放大缩小
+Fixed Background	假定背景永远不会被系统移除
+Color Dependency	只在完整色彩模式下看起来正常
+Fake Real-time	把普通 Widget 当作实时更新组件
+Island Overload	在 Dynamic Island 中放入过多文字和信息
+Text Shrinking	不断缩小字体以容纳更多内容
+C6-01	先识别用户需要理解的问题，再选择图表	必须
+C6-02	不是所有数据都应该使用图表表达	必须
+C6-03	必须识别数据类型及其维度	必须
+C6-04	图表类型必须符合数据的表达目的	必须
+C6-05	优先使用容易准确感知的视觉编码	必须
+C6-06	柱状图必须合理处理零基线	必须
+C6-07	坐标轴范围必须符合数据语义	必须
+C6-08	可比较图表必须保持尺度一致性	必须
+C6-09	缺失数据不能默认转换为零	必须
+C6-10	图表必须提供必要的数据上下文	必须
+C6-11	数据系列必须具有稳定的颜色身份	必须
+C6-12	不能仅通过颜色传达重要数据差异	必须
+C6-13	图表必须建立明确的视觉层级	必须
+C6-14	注释必须服务于数据理解	推荐
+C6-15	必须区分数据事实与 AI 推断	必须
+C6-16	多图布局必须保持视觉和数据语义连续性	必须
+C6-17	小型趋势图必须保留必要的数值和上下文	推荐
+C6-18	图表复杂度必须适应实际展示空间	必须
+C6-19	交互必须帮助用户发现细节，而不是隐藏关键信息	必须
+C6-20	图表必须具有完整的无障碍数据表达	必须
+C6-21	图表组件必须遵循统一的原生设计系统	必须
+C6-22	图表必须经过真实数据和展示环境验收	必须
+编号	反模式	修复方向
+AP-C6-01	图表装饰化	删除没有分析价值的图表
+AP-C6-02	饼图滥用	改用柱状图等更容易比较的表达
+AP-C6-03	彩虹色数据系列	建立稳定类别色
+AP-C6-04	坐标轴误导	恢复合理尺度和基线
+AP-C6-05	双轴制造虚假相关	分离图表或改用散点图
+AP-C6-06	缺失值当作零	保留缺失状态
+AP-C6-07	图表缺乏上下文	添加标题、单位和时间范围
+AP-C6-08	数据点严重重叠	聚合、分箱或调整展示
+AP-C6-09	Dashboard 图表堆积	重新建立页面信息层级
+AP-C6-10	无上下文的 Sparkline	添加关键数值和时间范围
+AP-C6-11	仅通过颜色区分数据	增加其他视觉编码
+AP-C6-12	AI 编造数据结论	验证数据来源和计算过程
+D1-01	原生界面默认优先使用系统字体	必须
+D1-02	优先使用语义化 Text Style	必须
+D1-03	字体层级必须对应信息层级	必须
+D1-04	尽量减少字体家族数量	必须
+D1-05	不得将固定字号当作所有设备的统一标准	必须
+D1-06	字重必须服务于视觉层级和可读性	必须
+D1-07	避免在小字号中滥用 Light、Thin 等细字重	必须
+D1-08	必须考虑 SF Pro 的动态光学尺寸特性	必须
+D1-09	字体宽度变化必须具有明确表达目的	推荐
+D1-10	数字排版必须考虑动态变化时的稳定性	推荐
+D1-11	必须正确处理系统语言字体回退	必须
+D1-12	不得将下载的系统字体文件嵌入 App 替代系统字体 API	必须
+编号
+反模式
+解决方向
+AP-D1-01
+Bold Everywhere：所有文字都加粗
+建立字重层级
+AP-D1-02
+Oversized Typography：无意义放大字号
+通过层级和空间突出信息
+AP-D1-03
+Thin Body Text：小字号使用过细字重
+优先 Regular
+AP-D1-04
+Weight Inflation：每次强调都增加字重
+优先判断是否需要调整颜色或空间
+AP-D1-05
+Uniform Typography：所有文字使用同一字号
+建立语义化角色
+AP-D1-06
+Low Contrast Metadata：辅助文字难以辨认
+检查实际对比度
+AP-D1-07
+Number Jitter：动态数字宽度不断变化
+使用 Monospaced Digit
+AP-D1-08
+Unit Detachment：数字与单位关系混乱
+建立基线与间距规则
+AP-D1-09
+Dark Mode Weight Overload：深色模式文字过于突出
+重新检查对比度和字重
+AP-D1-10
+Static Typography：大字体下出现截断
+使用 Dynamic Type 和自适应布局
+D1-13	视觉层级必须综合字号、字重、颜色和空间建立	必须
+D1-14	字号与字重必须独立决策	必须
+D1-15	禁止无差别使用粗体	必须
+D1-16	大字号不默认使用 Bold	必须
+D1-17	小字号优先使用清晰、易读的字重	必须
+D1-18	优先通过空间分组建立层级，而非无限增加字号和字重	必须
+D1-19	主要数字与单位必须建立明确的视觉关系	必须
+D1-20	动态变化的数字应根据场景考虑等宽数字	推荐
+D1-21	深色模式必须重新验收文字视觉重量和对比度	必须
+D1-22	文字层级必须在 Dynamic Type 环境下保持	必须
+# D1.4 — Typography Spacing & Rhythm
+
+**Module:** Modern iOS Design Skill  
+**Category:** D — Typography, Icons & Graphic Language  
+**Version:** 1.0  
+**Status:** Formalized Rules  
+**Scope:** SwiftUI / Native iOS Interface Design
+
+---
+
+## 1. Purpose
+
+建立统一的文字空间与排版节奏规范，约束 AI Agent 在 iOS 原生界面设计和 SwiftUI 实现中的行高、段落间距、字符间距、基线对齐、换行及截断行为。
+
+核心目标：
+
+- 保证文字阅读舒适度。
+- 建立清晰的信息分组。
+- 保持不同文字元素之间的视觉协调。
+- 避免不必要的自定义排版参数。
+- 确保不同屏幕、Dynamic Type 和语言环境下的稳定性。
+
+## 2. Normative Language
+
+- **MUST**：必须遵守，不得无理由违反。
+- **SHOULD**：默认推荐，只有明确的设计理由才能偏离。
+- **MAY**：允许使用，但需要符合上下文要求。
+
+## 3. Formal Rules
+
+### D1-23 — System Default Leading
+
+**Priority:** MUST
+
+**Rule:**
+
+优先使用 Apple 系统字体和语义化 Text Style 提供的默认行高，不得无理由覆盖系统排版参数。
+
+**Agent Requirements:**
+
+1. 优先使用 `.body`、`.headline`、`.title` 等系统字体样式。
+2. 不得为所有 Text 全局设置相同的固定行高。
+3. 不得仅为了压缩页面而随意缩小行高。
+4. 只有在特定内容、空间或阅读场景确实需要时，才调整 Leading。
+
+**Acceptance Criteria:**
+
+- 普通正文使用合理的系统默认行高。
+- 同类文字具有一致的行高策略。
+- 不存在为了适配固定高度而导致的文字拥挤。
+
+**Related:** D1-01、D1-02、D1-08。
+
+---
+
+### D1-24 — Multi-line Readability
+
+**Priority:** MUST
+
+**Rule:**
+
+多行文本必须保持足够的行间空间，确保连续阅读时的清晰度，不得无差别使用紧凑行高。
+
+**Agent Requirements:**
+
+1. 对三行及以上正文重点检查行间距。
+2. 长文本优先保持系统默认行高，必要时适度增加。
+3. 不得将紧凑行高作为所有卡片和列表的默认方案。
+4. 必须检查不同字体尺寸下的实际行间表现。
+
+**Acceptance Criteria:**
+
+- 多行正文不存在明显的行间拥挤。
+- 相邻行不会因行高设置产生视觉混淆。
+- Dynamic Type 增大后依然保持可读性。
+
+**Exception:**
+
+紧凑型列表和空间受限组件可以采用更紧凑的行距，但必须通过真实内容验收。
+
+**Related:** D1-23、D1-36。
+
+---
+
+### D1-25 — Long-form Reading Spacing
+
+**Priority:** SHOULD
+
+**Rule:**
+
+长篇阅读内容应根据阅读场景考虑适度宽松的行高与段落间距。
+
+**Agent Requirements:**
+
+1. 区分普通 UI 文本与连续阅读内容。
+2. 对长篇文章、说明文档和阅读型页面进行独立排版评估。
+3. 优先考虑系统字体的 `.leading(.loose)`。
+4. 避免无目的地同时叠加 `.leading(.loose)` 和较大的 `.lineSpacing()`。
+
+**Acceptance Criteria:**
+
+- 长文本具有稳定的阅读节奏。
+- 行间距不会过紧或过松。
+- 增加行高不会破坏页面信息密度。
+
+**Related:** D1-23、D1-24。
+
+---
+
+### D1-26 — Paragraph Spacing Separation
+
+**Priority:** MUST
+
+**Rule:**
+
+段落间距与行间距必须独立管理，不得通过增加行高模拟段落分隔。
+
+**Agent Requirements:**
+
+1. 使用 `lineSpacing` 或 Leading 管理行间关系。
+2. 使用 VStack spacing 或段落样式管理段落关系。
+3. 标题与正文、段落与段落、内容组与内容组应使用不同的语义间距。
+4. 同一信息组内部的间距必须小于不同主题区块之间的间距，除非有明确的布局理由。
+
+**Acceptance Criteria:**
+
+- 用户能够识别不同段落和内容组。
+- 不存在所有文字间距机械统一的情况。
+- 修改段落间距不会意外改变文字本身的行高。
+
+**Related:** A-06、C1、C2、C3。
+
+---
+
+### D1-27 — System Dynamic Tracking
+
+**Priority:** MUST
+
+**Rule:**
+
+使用 Apple 系统字体时，必须优先保留系统字体的动态字距与光学尺寸处理，不得无理由覆盖默认 Tracking。
+
+**Agent Requirements:**
+
+1. 优先使用系统字体 API。
+2. 普通正文、标题和数据文字默认不设置自定义 Tracking。
+3. 不得对所有 Text 全局增加固定字符间距。
+4. 不得把英文标题的宽字距策略机械应用于中文。
+
+**Acceptance Criteria:**
+
+- 普通文字使用系统默认排版。
+- 不存在无意义的全局字距修改。
+- 不同字号下的字体表现自然。
+
+**Related:** D1-08、D1-09。
+
+---
+
+### D1-28 — Custom Tracking Validation
+
+**Priority:** MUST
+
+**Rule:**
+
+自定义字距必须具有明确的视觉或品牌表达目的，并经过不同字号及语言环境验证。
+
+**Agent Requirements:**
+
+1. 只有特殊品牌标题、展示标签等具有明确目的的文字才考虑自定义 Tracking。
+2. 必须检查调整后的整体宽度和视觉密度。
+3. 必须检查中英文混排。
+4. 必须检查 Dynamic Type 对布局的影响。
+5. 不得使用 Tracking 修补错误的字体层级或空间布局。
+
+**Acceptance Criteria:**
+
+- 每一处自定义字距都能说明设计目的。
+- 中文字符不会因为过度增加字距而产生松散感。
+- 英文标题不会出现不自然的字符分离。
+
+**Related:** B-12、D1-27、D1-36。
+
+---
+
+### D1-29 — Semantic Baseline Alignment
+
+**Priority:** MUST
+
+**Rule:**
+
+不同字号的文字必须根据语义关系选择正确的对齐方式，不能默认全部使用 Center Alignment。
+
+**Agent Requirements:**
+
+1. 数字与单位优先考虑 `firstTextBaseline`。
+2. 多行内容组优先考虑顶部对齐。
+3. 按钮和图标组合根据整体视觉中心决定。
+4. 标题与辅助信息根据阅读关系决定对齐方式。
+5. 不得因为容器对齐方便而忽略文字基线关系。
+
+**Acceptance Criteria:**
+
+- 数字和单位之间不存在明显的垂直错位。
+- 多行文本具有一致的顶部起点。
+- 混合字号的文字组合具有自然的视觉关系。
+
+**Related:** D1-19、C1、C2。
+
+---
+
+### D1-30 — Baseline Offset Restriction
+
+**Priority:** SHOULD
+
+**Rule:**
+
+`baselineOffset` 仅用于必要的局部光学微调，不得代替正确的布局对齐。
+
+**Agent Requirements:**
+
+1. 优先使用 HStack 的 Baseline Alignment。
+2. 只有真实渲染后仍存在光学偏差时才使用 `baselineOffset`。
+3. 不得通过大量偏移参数修复整体布局。
+4. 修改后必须检查字体缩放和多语言表现。
+
+**Acceptance Criteria:**
+
+- 基线偏移具有明确理由。
+- 不存在大量分散的硬编码偏移值。
+- Dynamic Type 下不会产生新的对齐错误。
+
+**Related:** D1-29。
+
+---
+
+### D1-31 — Natural Text Wrapping
+
+**Priority:** MUST
+
+**Rule:**
+
+内容型文字必须优先自然换行，不得为了维持固定布局而无理由强制单行显示。
+
+**Agent Requirements:**
+
+1. 页面标题允许合理换行。
+2. 正文优先完整展示。
+3. 卡片标题根据组件空间设置合理行数。
+4. 不得通过大量硬编码 `\n` 控制动态内容。
+5. 文字容器必须能够容纳实际换行所需的高度。
+
+**Acceptance Criteria:**
+
+- 不同屏幕宽度下文字可以自然适配。
+- 不存在重要内容被容器裁切。
+- 不存在通过强制单行造成的信息损失。
+
+**Related:** A-09、C3、C5、D1-22。
+
+---
+
+### D1-32 — Semantic Wrapping Integrity
+
+**Priority:** MUST
+
+**Rule:**
+
+换行不得破坏内容的语义关系、数字完整性和阅读连续性。
+
+**Agent Requirements:**
+
+1. 不得人为拆分数字与单位。
+2. 不得将关键数值和百分号随意分离。
+3. 不得破坏日期、金额、文件标识符等具有完整语义的内容。
+4. 中英文混排应遵循系统语言排版规则。
+5. 不得通过插入大量空格实现排版。
+
+**Acceptance Criteria:**
+
+- 关键数值和单位保持语义完整。
+- 标点符号不会出现明显不合理的行首或行尾。
+- 英文单词不会发生非预期的字符级断裂。
+
+**Related:** D1-11、D1-31、D1.5。
+
+---
+
+### D1-33 — Critical Content Preservation
+
+**Priority:** MUST
+
+**Rule:**
+
+重要内容不得在没有明确替代阅读路径的情况下被截断。
+
+**Agent Requirements:**
+
+1. 页面主要标题优先换行。
+2. 关键指标必须完整显示。
+3. 重要通知和说明应提供展开或详情入口。
+4. 普通列表摘要可以限制行数。
+5. 文件路径等具有明确末尾识别需求的内容可以采用 Middle Truncation。
+6. 截断后必须确保用户仍然能够访问完整信息。
+
+**Acceptance Criteria:**
+
+- 不存在无法恢复的关键内容截断。
+- 截断行为符合内容类型。
+- 必要时存在详情或展开入口。
+
+**Related:** A-14、C3、C5。
+
+---
+
+### D1-34 — Minimum Scale Factor Restriction
+
+**Priority:** MUST
+
+**Rule:**
+
+`minimumScaleFactor` 不得替代正常的响应式布局和文字换行设计。
+
+**Agent Requirements:**
+
+1. 优先调整布局宽度和内容结构。
+2. 其次考虑自然换行。
+3. 再考虑合理的组件重排。
+4. 只有对短数字、简短标签等确实无法换行的内容，才考虑有限缩放。
+5. 不得将极低的 `minimumScaleFactor` 作为通用适配策略。
+
+**Acceptance Criteria:**
+
+- 页面标题和正文不会被无理由缩小。
+- 大字体环境下不会通过持续缩小文字绕过 Dynamic Type。
+- 短标签的缩放不会破坏整体层级。
+
+**Related:** A-07、A-09、D1-22。
+
+---
+
+### D1-35 — Semantic Spacing Tokens
+
+**Priority:** MUST
+
+**Rule:**
+
+文字空间必须使用统一的语义化 Spacing Token，不得在组件中随意编写大量不一致的间距数值。
+
+**Agent Requirements:**
+
+优先使用项目已有的间距系统。
+
+如果项目尚未建立 Typography Spacing Token，建议采用以下初始值：
+
+| Token | Default | Purpose |
+|---|---:|---|
+| `text.inline` | 4pt | 数字与单位 |
+| `text.related` | 8pt | 标题与说明 |
+| `text.paragraph` | 12pt | 段落之间 |
+| `text.group` | 16pt | 信息组之间 |
+| `text.section` | 28pt | 页面主题区块 |
+
+以上为项目建议值，不是 Apple 官方强制尺寸。
+
+其他要求：
+
+1. 相同语义关系优先使用相同 Token。
+2. 不同组件可以根据空间需求调整，但必须保持语义一致。
+3. 不得为了机械统一而忽略信息分组。
+4. 不得重复创建功能相同的 Token。
+
+**Acceptance Criteria:**
+
+- 间距来源可追溯。
+- 相同语义关系具有一致的空间规则。
+- 页面具有清晰的组内和组间节奏。
+
+**Related:** A-06、C2、C3、F 系列 Design Tokens。
+
+---
+
+### D1-36 — Typography Environment Validation
+
+**Priority:** MUST
+
+**Rule:**
+
+文字系统必须经过 Dynamic Type、多语言和不同屏幕环境验收，不得仅凭默认字号下的单一截图判断排版质量。
+
+**Agent Requirements:**
+
+至少检查：
+
+1. 默认字体尺寸。
+2. 较大 Dynamic Type 尺寸。
+3. 最大辅助功能字体尺寸。
+4. 简体中文内容。
+5. 中英文混排内容。
+6. 较长标题和动态文本。
+7. 不同屏幕宽度。
+8. 深色和浅色模式。
+
+重点检查：
+
+- 是否出现文字裁切。
+- 是否出现不合理换行。
+- 是否出现基线错位。
+- 是否出现内容重叠。
+- 是否出现不必要的截断。
+- 是否破坏原有信息层级。
+
+**Acceptance Criteria:**
+
+所有重要信息在目标环境中均可理解、可访问，且没有严重布局错误。
+
+**Related:** A-07、A-09、D1-11、D1-22、F 系列验收规范。
+
+---
+
+## 4. Typography Decision Procedure
+
+Agent 在实现文字排版时必须遵循以下决策顺序：
+
+1. 确定文字语义角色。
+2. 选择系统字体样式。
+3. 使用默认行高和系统 Tracking。
+4. 判断内容长度及预期行数。
+5. 确定是否需要段落间距。
+6. 确定文字与相关元素的对齐关系。
+7. 选择自然换行或合理的截断策略。
+8. 应用语义化 Spacing Token。
+9. 检查 Dynamic Type 和本地化环境。
+10. 完成视觉验收。
+
+禁止在尚未判断内容语义和空间结构时，直接通过修改字号、行高、字距或缩放比例解决布局问题。
+
+## 5. Anti-pattern Library
+
+| ID | Anti-pattern | Required Correction |
+|---|---|---|
+| AP-D1-11 | Tight Leading Everywhere | 根据阅读场景调整行高 |
+| AP-D1-12 | Paragraph Spacing by Line Height | 独立管理段落间距 |
+| AP-D1-13 | Global Letter Spacing | 保留系统默认 Tracking |
+| AP-D1-14 | Chinese Letter Spacing Overload | 避免中文机械增加字距 |
+| AP-D1-15 | Baseline Misalignment | 使用语义化基线对齐 |
+| AP-D1-16 | Baseline Offset Hacking | 优先修复容器布局 |
+| AP-D1-17 | Forced Line Breaks | 优先自然换行 |
+| AP-D1-18 | Critical Content Truncation | 保留完整重要信息 |
+| AP-D1-19 | Minimum Scale Factor Abuse | 优先重新布局 |
+| AP-D1-20 | Fixed Height Text Container | 允许文字自适应高度 |
+| AP-D1-21 | Inconsistent Spacing Rhythm | 使用统一语义 Token |
+| AP-D1-22 | Dynamic Type Overflow | 重新组织布局 |
+
+## 6. Rule Conflict Resolution
+
+当 D1.4 规则发生冲突时，按照以下优先级处理：
+
+1. 信息完整性与正确性。
+2. 可读性与无障碍。
+3. 系统原生排版行为。
+4. 信息层级和语义分组。
+5. 空间效率。
+6. 装饰性视觉效果。
+
+不得为了节省空间或追求视觉风格而牺牲重要信息的可读性。
+
+## 7. Completion Criteria
+
+D1.4 只有满足以下条件才视为完成工程验收：
+
+- [ ] 14 条正式规则已进入规则库。
+- [ ] 12 条反模式已进入反模式库。
+- [ ] Agent 能按照决策流程选择排版策略。
+- [ ] Typography Spacing Token 已建立或关联项目已有 Token。
+- [ ] 至少完成一套 SwiftUI 排版示例。
+- [ ] 默认字体和大字体环境均通过检查。
+- [ ] 中文及中英文混排通过检查。
+- [ ] 没有严重的截断、裁切和基线问题。
+
+**最终状态：Formalized Rules — Ready for Skill Integration.**
+
+工程验证完成之前，不得将其标记为 Fully Validated。
+D1.4 — Typography Spacing & Rhythm
+Module: Modern iOS Design Skill Category: D — Typography, Icons & Graphic Language Version: 1.0 Status: Formalized Rules Scope: SwiftUI / Native iOS Interface Design
+
+1. Purpose
+建立统一的文字空间与排版节奏规范，约束 AI Agent 在 iOS 原生界面设计和 SwiftUI 实现中的行高、段落间距、字符间距、基线对齐、换行及截断行为。
+核心目标：
+* 保证文字阅读舒适度。
+* 建立清晰的信息分组。
+* 保持不同文字元素之间的视觉协调。
+* 避免不必要的自定义排版参数。
+* 确保不同屏幕、Dynamic Type 和语言环境下的稳定性。
+2. Normative Language
+* MUST：必须遵守，不得无理由违反。
+* SHOULD：默认推荐，只有明确的设计理由才能偏离。
+* MAY：允许使用，但需要符合上下文要求。
+3. Formal Rules
+D1-23 — System Default Leading
+Priority: MUST
+Rule:
+优先使用 Apple 系统字体和语义化 Text Style 提供的默认行高，不得无理由覆盖系统排版参数。
+Agent Requirements:
+1. 优先使用 .body、.headline、.title 等系统字体样式。
+2. 不得为所有 Text 全局设置相同的固定行高。
+3. 不得仅为了压缩页面而随意缩小行高。
+4. 只有在特定内容、空间或阅读场景确实需要时，才调整 Leading。
+Acceptance Criteria:
+* 普通正文使用合理的系统默认行高。
+* 同类文字具有一致的行高策略。
+* 不存在为了适配固定高度而导致的文字拥挤。
+Related: D1-01、D1-02、D1-08。
+
+D1-24 — Multi-line Readability
+Priority: MUST
+Rule:
+多行文本必须保持足够的行间空间，确保连续阅读时的清晰度，不得无差别使用紧凑行高。
+Agent Requirements:
+1. 对三行及以上正文重点检查行间距。
+2. 长文本优先保持系统默认行高，必要时适度增加。
+3. 不得将紧凑行高作为所有卡片和列表的默认方案。
+4. 必须检查不同字体尺寸下的实际行间表现。
+Acceptance Criteria:
+* 多行正文不存在明显的行间拥挤。
+* 相邻行不会因行高设置产生视觉混淆。
+* Dynamic Type 增大后依然保持可读性。
+Exception:
+紧凑型列表和空间受限组件可以采用更紧凑的行距，但必须通过真实内容验收。
+Related: D1-23、D1-36。
+
+D1-25 — Long-form Reading Spacing
+Priority: SHOULD
+Rule:
+长篇阅读内容应根据阅读场景考虑适度宽松的行高与段落间距。
+Agent Requirements:
+1. 区分普通 UI 文本与连续阅读内容。
+2. 对长篇文章、说明文档和阅读型页面进行独立排版评估。
+3. 优先考虑系统字体的 .leading(.loose)。
+4. 避免无目的地同时叠加 .leading(.loose) 和较大的 .lineSpacing()。
+Acceptance Criteria:
+* 长文本具有稳定的阅读节奏。
+* 行间距不会过紧或过松。
+* 增加行高不会破坏页面信息密度。
+Related: D1-23、D1-24。
+
+D1-26 — Paragraph Spacing Separation
+Priority: MUST
+Rule:
+段落间距与行间距必须独立管理，不得通过增加行高模拟段落分隔。
+Agent Requirements:
+1. 使用 lineSpacing 或 Leading 管理行间关系。
+2. 使用 VStack spacing 或段落样式管理段落关系。
+3. 标题与正文、段落与段落、内容组与内容组应使用不同的语义间距。
+4. 同一信息组内部的间距必须小于不同主题区块之间的间距，除非有明确的布局理由。
+Acceptance Criteria:
+* 用户能够识别不同段落和内容组。
+* 不存在所有文字间距机械统一的情况。
+* 修改段落间距不会意外改变文字本身的行高。
+Related: A-06、C1、C2、C3。
+
+D1-27 — System Dynamic Tracking
+Priority: MUST
+Rule:
+使用 Apple 系统字体时，必须优先保留系统字体的动态字距与光学尺寸处理，不得无理由覆盖默认 Tracking。
+Agent Requirements:
+1. 优先使用系统字体 API。
+2. 普通正文、标题和数据文字默认不设置自定义 Tracking。
+3. 不得对所有 Text 全局增加固定字符间距。
+4. 不得把英文标题的宽字距策略机械应用于中文。
+Acceptance Criteria:
+* 普通文字使用系统默认排版。
+* 不存在无意义的全局字距修改。
+* 不同字号下的字体表现自然。
+Related: D1-08、D1-09。
+
+D1-28 — Custom Tracking Validation
+Priority: MUST
+Rule:
+自定义字距必须具有明确的视觉或品牌表达目的，并经过不同字号及语言环境验证。
+Agent Requirements:
+1. 只有特殊品牌标题、展示标签等具有明确目的的文字才考虑自定义 Tracking。
+2. 必须检查调整后的整体宽度和视觉密度。
+3. 必须检查中英文混排。
+4. 必须检查 Dynamic Type 对布局的影响。
+5. 不得使用 Tracking 修补错误的字体层级或空间布局。
+Acceptance Criteria:
+* 每一处自定义字距都能说明设计目的。
+* 中文字符不会因为过度增加字距而产生松散感。
+* 英文标题不会出现不自然的字符分离。
+Related: B-12、D1-27、D1-36。
+
+D1-29 — Semantic Baseline Alignment
+Priority: MUST
+Rule:
+不同字号的文字必须根据语义关系选择正确的对齐方式，不能默认全部使用 Center Alignment。
+Agent Requirements:
+1. 数字与单位优先考虑 firstTextBaseline。
+2. 多行内容组优先考虑顶部对齐。
+3. 按钮和图标组合根据整体视觉中心决定。
+4. 标题与辅助信息根据阅读关系决定对齐方式。
+5. 不得因为容器对齐方便而忽略文字基线关系。
+Acceptance Criteria:
+* 数字和单位之间不存在明显的垂直错位。
+* 多行文本具有一致的顶部起点。
+* 混合字号的文字组合具有自然的视觉关系。
+Related: D1-19、C1、C2。
+
+D1-30 — Baseline Offset Restriction
+Priority: SHOULD
+Rule:
+baselineOffset 仅用于必要的局部光学微调，不得代替正确的布局对齐。
+Agent Requirements:
+1. 优先使用 HStack 的 Baseline Alignment。
+2. 只有真实渲染后仍存在光学偏差时才使用 baselineOffset。
+3. 不得通过大量偏移参数修复整体布局。
+4. 修改后必须检查字体缩放和多语言表现。
+Acceptance Criteria:
+* 基线偏移具有明确理由。
+* 不存在大量分散的硬编码偏移值。
+* Dynamic Type 下不会产生新的对齐错误。
+Related: D1-29。
+
+D1-31 — Natural Text Wrapping
+Priority: MUST
+Rule:
+内容型文字必须优先自然换行，不得为了维持固定布局而无理由强制单行显示。
+Agent Requirements:
+1. 页面标题允许合理换行。
+2. 正文优先完整展示。
+3. 卡片标题根据组件空间设置合理行数。
+4. 不得通过大量硬编码 \n 控制动态内容。
+5. 文字容器必须能够容纳实际换行所需的高度。
+Acceptance Criteria:
+* 不同屏幕宽度下文字可以自然适配。
+* 不存在重要内容被容器裁切。
+* 不存在通过强制单行造成的信息损失。
+Related: A-09、C3、C5、D1-22。
+
+D1-32 — Semantic Wrapping Integrity
+Priority: MUST
+Rule:
+换行不得破坏内容的语义关系、数字完整性和阅读连续性。
+Agent Requirements:
+1. 不得人为拆分数字与单位。
+2. 不得将关键数值和百分号随意分离。
+3. 不得破坏日期、金额、文件标识符等具有完整语义的内容。
+4. 中英文混排应遵循系统语言排版规则。
+5. 不得通过插入大量空格实现排版。
+Acceptance Criteria:
+* 关键数值和单位保持语义完整。
+* 标点符号不会出现明显不合理的行首或行尾。
+* 英文单词不会发生非预期的字符级断裂。
+Related: D1-11、D1-31、D1.5。
+
+D1-33 — Critical Content Preservation
+Priority: MUST
+Rule:
+重要内容不得在没有明确替代阅读路径的情况下被截断。
+Agent Requirements:
+1. 页面主要标题优先换行。
+2. 关键指标必须完整显示。
+3. 重要通知和说明应提供展开或详情入口。
+4. 普通列表摘要可以限制行数。
+5. 文件路径等具有明确末尾识别需求的内容可以采用 Middle Truncation。
+6. 截断后必须确保用户仍然能够访问完整信息。
+Acceptance Criteria:
+* 不存在无法恢复的关键内容截断。
+* 截断行为符合内容类型。
+* 必要时存在详情或展开入口。
+Related: A-14、C3、C5。
+
+D1-34 — Minimum Scale Factor Restriction
+Priority: MUST
+Rule:
+minimumScaleFactor 不得替代正常的响应式布局和文字换行设计。
+Agent Requirements:
+1. 优先调整布局宽度和内容结构。
+2. 其次考虑自然换行。
+3. 再考虑合理的组件重排。
+4. 只有对短数字、简短标签等确实无法换行的内容，才考虑有限缩放。
+5. 不得将极低的 minimumScaleFactor 作为通用适配策略。
+Acceptance Criteria:
+* 页面标题和正文不会被无理由缩小。
+* 大字体环境下不会通过持续缩小文字绕过 Dynamic Type。
+* 短标签的缩放不会破坏整体层级。
+Related: A-07、A-09、D1-22。
+
+D1-35 — Semantic Spacing Tokens
+Priority: MUST
+Rule:
+文字空间必须使用统一的语义化 Spacing Token，不得在组件中随意编写大量不一致的间距数值。
+Agent Requirements:
+优先使用项目已有的间距系统。
+如果项目尚未建立 Typography Spacing Token，建议采用以下初始值：
+Token	Default	Purpose
+text.inline	4pt	数字与单位
+text.related	8pt	标题与说明
+text.paragraph	12pt	段落之间
+text.group	16pt	信息组之间
+text.section	28pt	页面主题区块
+以上为项目建议值，不是 Apple 官方强制尺寸。
+其他要求：
+1. 相同语义关系优先使用相同 Token。
+2. 不同组件可以根据空间需求调整，但必须保持语义一致。
+3. 不得为了机械统一而忽略信息分组。
+4. 不得重复创建功能相同的 Token。
+Acceptance Criteria:
+* 间距来源可追溯。
+* 相同语义关系具有一致的空间规则。
+* 页面具有清晰的组内和组间节奏。
+Related: A-06、C2、C3、F 系列 Design Tokens。
+
+D1-36 — Typography Environment Validation
+Priority: MUST
+Rule:
+文字系统必须经过 Dynamic Type、多语言和不同屏幕环境验收，不得仅凭默认字号下的单一截图判断排版质量。
+Agent Requirements:
+至少检查：
+1. 默认字体尺寸。
+2. 较大 Dynamic Type 尺寸。
+3. 最大辅助功能字体尺寸。
+4. 简体中文内容。
+5. 中英文混排内容。
+6. 较长标题和动态文本。
+7. 不同屏幕宽度。
+8. 深色和浅色模式。
+重点检查：
+* 是否出现文字裁切。
+* 是否出现不合理换行。
+* 是否出现基线错位。
+* 是否出现内容重叠。
+* 是否出现不必要的截断。
+* 是否破坏原有信息层级。
+Acceptance Criteria:
+所有重要信息在目标环境中均可理解、可访问，且没有严重布局错误。
+Related: A-07、A-09、D1-11、D1-22、F 系列验收规范。
+
+4. Typography Decision Procedure
+Agent 在实现文字排版时必须遵循以下决策顺序：
+1. 确定文字语义角色。
+2. 选择系统字体样式。
+3. 使用默认行高和系统 Tracking。
+4. 判断内容长度及预期行数。
+5. 确定是否需要段落间距。
+6. 确定文字与相关元素的对齐关系。
+7. 选择自然换行或合理的截断策略。
+8. 应用语义化 Spacing Token。
+9. 检查 Dynamic Type 和本地化环境。
+10. 完成视觉验收。
+禁止在尚未判断内容语义和空间结构时，直接通过修改字号、行高、字距或缩放比例解决布局问题。
+5. Anti-pattern Library
+ID	Anti-pattern	Required Correction
+AP-D1-11	Tight Leading Everywhere	根据阅读场景调整行高
+AP-D1-12	Paragraph Spacing by Line Height	独立管理段落间距
+AP-D1-13	Global Letter Spacing	保留系统默认 Tracking
+AP-D1-14	Chinese Letter Spacing Overload	避免中文机械增加字距
+AP-D1-15	Baseline Misalignment	使用语义化基线对齐
+AP-D1-16	Baseline Offset Hacking	优先修复容器布局
+AP-D1-17	Forced Line Breaks	优先自然换行
+AP-D1-18	Critical Content Truncation	保留完整重要信息
+AP-D1-19	Minimum Scale Factor Abuse	优先重新布局
+AP-D1-20	Fixed Height Text Container	允许文字自适应高度
+AP-D1-21	Inconsistent Spacing Rhythm	使用统一语义 Token
+AP-D1-22	Dynamic Type Overflow	重新组织布局
+6. Rule Conflict Resolution
+当 D1.4 规则发生冲突时，按照以下优先级处理：
+1. 信息完整性与正确性。
+2. 可读性与无障碍。
+3. 系统原生排版行为。
+4. 信息层级和语义分组。
+5. 空间效率。
+6. 装饰性视觉效果。
+不得为了节省空间或追求视觉风格而牺牲重要信息的可读性。
+7. Completion Criteria
+D1.4 只有满足以下条件才视为完成工程验收：
+* 14 条正式规则已进入规则库。 
+* 12 条反模式已进入反模式库。 
+* Agent 能按照决策流程选择排版策略。 
+* Typography Spacing Token 已建立或关联项目已有 Token。 
+* 至少完成一套 SwiftUI 排版示例。 
+* 默认字体和大字体环境均通过检查。 
+* 中文及中英文混排通过检查。 
+* 没有严重的截断、裁切和基线问题。 
+最终状态：Formalized Rules — Ready for Skill Integration.
+工程验证完成之前，不得将其标记为 Fully Validated。
+D2-01	通用功能图标优先使用 SF Symbols	MUST
+D2-02	必须根据真实语义选择符号，不能仅凭外观相似选择	MUST
+D2-03	使用前必须检查符号名称、变体和系统可用性	MUST
+D2-04	不得将 SF Symbols 用作 App Logo 或 App Icon	MUST
+D2-05	图标必须与周围文字的视觉重量协调	MUST
+D2-06	必须合理使用九种 Weight 和三种 Scale	MUST
+D2-07	不得将 Bold 或 Semibold 作为所有图标的默认字重	MUST
+D2-08	优先使用原生符号变体表达选中和状态变化	SHOULD
+D2-09	Fill 必须具有明确的状态或强调目的	MUST
+D2-10	不得强制所有图标使用相同的 Fill 或 Outline 形态	MUST
+D2-11	普通功能图标优先使用 Monochrome	SHOULD
+D2-12	需要层次时优先考虑 Hierarchical	SHOULD
+D2-13	Palette 必须具有明确的多层语义或类别表达目的	MUST
+D2-14	Multicolor 应优先尊重符号原生颜色	SHOULD
+D2-15	Gradient 只能在有明确表达价值时使用	MUST
+D2-16	图标颜色必须遵循产品语义 Token	MUST
+D2-17	必须检查符号在不同背景和外观模式下的可读性	MUST
+D2-18	Variable Value 必须对应真实数据或状态	MUST
+D2-19	图标动画必须服务于反馈、状态或内容表达	MUST
+D2-20	不得对普通图标无意义地添加持续动画	MUST
+D2-21	符号状态变化优先考虑原生 Replace 效果	SHOULD
+D2-22	必须尊重 Reduce Motion	MUST
+D2-23	图标必须与 SF Pro 和 Dynamic Type 协调	MUST
+D2-24	纯图标交互必须提供无障碍标签	MUST
+D2-25	必须考虑系统自动提供的 RTL 方向适配	MUST
+D2-26	新版本专属符号必须提供必要的兼容性回退	MUST
+D2-27	必须优先使用原生 SwiftUI 组件承载常规图标交互	MUST
+D2-28	不得将 SF Symbols 作为复杂插画或品牌图形的替代品	MUST
+反模式	问题	正确方向
+Random Symbol Selection	根据外观随意选图标	先识别语义
+Excessive Fill	所有图标都使用实心	根据状态选择
+Excessive Bold	图标过重	匹配文字重量
+Color Everywhere	每个图标都使用不同颜色	使用语义 Token
+Palette Abuse	无意义多色渲染	只在复合语义中使用
+Gradient Abuse	所有图标使用渐变	克制使用
+Wrong Variant	选错 Fill、Slash 等变体	检查实际语义
+Wrong Scale	图标与文字不协调	使用 Scale 调整
+Fixed Pixel Icon	强行固定图标尺寸	配合字体体系
+Icon Animation Abuse	每个图标都动起来	动画服务于反馈
+Missing Accessibility	纯图标按钮没有描述	添加 Accessibility Label
+Version Blindness	使用不兼容的系统符号	检查最低系统版本
+Manual RTL Mirroring	对所有图标直接镜像	使用系统方向适配
+Symbol as Logo	用 SF Symbols 构建品牌 Logo	使用独立品牌资产
+D3-01	通用功能优先使用 SF Symbols	MUST
+D3-02	自定义图标必须具有明确的产品或语义价值	MUST
+D3-03	一个图标优先表达一个明确概念	MUST
+D3-04	整套图标必须保持一致的视觉语法	MUST
+D3-05	图标需要统一视觉重量、细节程度和透视风格	MUST
+D3-06	几何对齐不能替代光学对齐	MUST
+D3-07	必须建立统一的图标画布和参考网格	MUST
+D3-08	不得为了统一画布而牺牲图标的自然比例	MUST
+D3-09	小尺寸图标必须优先保证识别度	MUST
+D3-10	复杂图标应根据实际尺寸考虑光学简化	SHOULD
+D3-11	Outline、Filled 和多层风格必须具有明确的使用规则	MUST
+D3-12	图标颜色必须遵循产品语义色彩系统	MUST
+D3-13	必须检查浅色和深色模式下的显示效果	MUST
+D3-14	自定义界面图标优先采用矢量资源	MUST
+D3-15	纯图标交互必须具有明确的无障碍标签	MUST
+D3-16	必须考虑 RTL 环境下的方向和布局变化	MUST
+D3-17	需要文字的图标必须考虑本地化	MUST
+D3-18	自定义 SF Symbols 必须遵循 Apple 模板和验证流程	MUST
+D3-19	图标风格应与使用它的组件层级相匹配	MUST
+D3-20	App Icon、UI Icon 和插画必须分离管理	MUST
+SF Symbols Overriding	通用功能重复造图标	优先使用系统符号
+Mixed Icon Styles	线性、填充和三维混杂	统一视觉语法
+Equal Box Fallacy	所有图标强制相同视觉尺寸	光学调整
+Excessive Detail	图标细节过多	简化轮廓
+Arbitrary Stroke	描边粗细不一致	统一视觉重量
+Random Brand Colors	随意使用品牌色	使用语义 Token
+Decorative Icon Abuse	为了装饰增加图标	删除无意义元素
+Raster Scaling	小尺寸 PNG 放大模糊	使用矢量资源
+Blind RTL Mirroring	所有图标直接镜像	根据语义决定
+Icon-only Accessibility Failure	缺少无障碍描述	增加 Accessibility Label
+Fixed Geometry Alignment	只考虑数学中心	进行光学修正
+App Icon Confusion	将 App Icon 风格套入功能图标	分离设计体系
+D4-01	图形必须具有明确的内容、情绪或品牌表达目的	MUST
+D4-02	品牌表达必须服从内容与信息可读性	MUST
+D4-03	设计图形前必须识别内容类型和使用场景	MUST
+D4-04	插画、摄影、图标和装饰图形必须区分职责	MUST
+D4-05	同一视觉类别的插画必须保持一致的艺术指导风格	MUST
+D4-06	图形语言必须建立统一的几何与形状规则	MUST
+D4-07	图形母题必须与产品概念和品牌性格相关	SHOULD
+D4-08	图形母题必须能够适应不同尺寸和内容场景	MUST
+D4-09	不得为了填补空白而无意义地添加图形	MUST
+D4-10	渐变必须具有明确的视觉或语义职责	MUST
+D4-11	图形颜色必须遵循统一的语义色彩系统	MUST
+D4-12	不得强制改变内容媒体的原生色彩	MUST
+D4-13	纹理和材质不得降低内容可读性	MUST
+D4-14	图形叠加必须保证主要信息的视觉层级	MUST
+D4-15	图片与文字叠加必须经过对比度验收	MUST
+D4-16	图形细节必须适应实际展示尺寸	MUST
+D4-17	复杂图形必须提供必要的小尺寸简化策略	SHOULD
+D4-18	图形语言必须适配浅色和深色模式	MUST
+D4-19	图形不得阻碍 Dynamic Type 和响应式布局	MUST
+D4-20	Liquid Glass 不得被用作内容图形的通用装饰材质	MUST
+D4-21	图形动效必须服务于内容表达或交互反馈	MUST
+D4-22	装饰性图形不得成为重要信息的唯一表达方式	MUST
+D4-23	品牌图形必须在产品不同页面保持视觉连续性	MUST
+D4-24	图形资产必须具备统一的命名、分类和版本管理方式	MUST
+D4-25	品牌图形不得无意义地重复占用内容空间	MUST
+Decorative Overload	装饰图形过多	删除没有表达价值的元素
+Brand Wallpaper	所有页面都放品牌图案	将品牌图形用于必要位置
+Mixed Illustration Styles	不同插画风格混杂	建立统一 Art Direction
+Gradient Everywhere	所有卡片使用渐变	只在有意义的场景使用
+Forced Brand Tint	所有图片强制品牌色	尊重原生色彩
+Graphic Competition	多个视觉主体争夺焦点	明确主视觉锚点
+Texture Overuse	纹理过重	降低纹理强度
+Fake Depth	过度阴影和透明叠加	保留必要空间层次
+Graphic UI Duplication	用插画伪造按钮和控件	使用原生组件
+Oversized Artwork	插画占据过多内容空间	重新平衡内容与图形
+Fixed Artwork Layout	固定尺寸导致裁切	使用响应式构图
+Low Contrast Overlay	图片文字难以阅读	增加遮罩和稳定文字区域
+Inconsistent Brand Motifs	图形母题随页面变化	统一图形语言
+Unnecessary Motion	装饰图形不断运动	让动效服务于功能
+E1-01	优先使用系统原生组件实现通用交互	MUST
+E1-02	必须根据用户意图选择组件，而不是根据外观选择	MUST
+E1-03	必须区分操作、状态、选择和导航语义	MUST
+E1-04	Button 必须用于一次性操作，不得随意替代状态组件	MUST
+E1-05	Toggle 必须对应真实、持续的二元状态	MUST
+E1-06	iOS Switch 样式 Toggle 应遵循系统推荐的列表行使用场景	MUST
+E1-07	单选和多选必须使用正确的选择模型	MUST
+E1-08	Segmented Control 只用于紧密相关的选项	MUST
+E1-09	不得使用 Segmented Control 代替主导航	MUST
+E1-10	Slider 应用于合理的连续数值调整	MUST
+E1-11	Stepper 应用于合理的离散数值调整	SHOULD
+E1-12	短文本与长文本应选择适当输入组件	MUST
+E1-13	敏感文本必须使用安全输入组件	MUST
+E1-14	输入字段必须有清晰的语义标签	MUST
+E1-15	键盘类型必须与输入内容匹配	MUST
+E1-16	输入错误必须提供可理解的修复指导	MUST
+E1-17	菜单必须按照操作语义组织	MUST
+E1-18	重要操作不得全部隐藏在 Context Menu 中	MUST
+E1-19	Alert 只能用于真正需要打断用户的情况	MUST
+E1-20	Sheet 必须具有明确的任务边界和退出方式	MUST
+E1-21	不得无意义地叠加多个模态呈现	MUST
+E1-22	异步操作必须有明确的状态反馈	MUST
+E1-23	进度指示器必须对应真实的任务进度	MUST
+E1-24	不得将多个交互控件无规则地嵌套	MUST
+E1-25	组件状态必须与真实数据状态同步	MUST
+E1-26	自定义控件必须保留必要的交互反馈	MUST
+E1-27	组件必须支持合理的 Dynamic Type	MUST
+E1-28	交互组件必须提供必要的无障碍语义	MUST
+E1-29	必须考虑多种输入方式	MUST
+E1-30	系统能力优先使用原生 API	MUST
+E1-31	不得为了视觉个性破坏原生组件的行为预期	MUST
+E1-32	必须考虑目标系统版本的 API 兼容性	MUST
+反模式	典型表现	正确方向
+Custom Everything	所有控件全部自绘	优先原生组件
+Button Misuse	用按钮模拟开关	使用正确状态组件
+Toggle Misuse	用开关执行一次性操作	使用 Button
+Picker Overload	太多选项挤在分段控件中	使用 Picker
+Navigation Confusion	用 Segmented Control 代替 Tab	使用正确导航模式
+Alert Abuse	每个操作都弹窗	使用页面内反馈
+Modal Stacking	Sheet 上继续弹 Sheet	管理模态层级
+Hidden Actions	核心功能全部放在长按菜单	保留可发现入口
+Fake Progress	没有真实进度却显示百分比	使用准确状态
+Nested Interactions	按钮中嵌套按钮	分离交互区域
+Dead Button	按钮没有按压反馈	提供交互反馈
+Placeholder-only	只用占位文字作为标签	提供明确字段名称
+Color-only State	只靠颜色表达开关状态	增加形状、文字或图标
+Fixed Height Controls	大字体下文字被裁切	支持动态布局
+Glass Everywhere	所有控件都套玻璃	按交互职责选择材质
+Custom System Picker	重复开发系统选择器	优先调用系统 API
+Fake Disabled	看起来不可用，实际还能点击	真实禁用交互
+Infinite Loading	加载状态永远不结束	设置超时、错误和恢复机制
+E2-01	导航结构必须由用户任务和信息架构决定	MUST
+E2-02	必须区分顶层导航、层级导航和临时任务导航	MUST
+E2-03	Tab Bar 只负责顶层功能区域导航	MUST
+E2-04	不得将普通操作直接设计为 Tab	MUST
+E2-05	各 Tab 应具有明确且稳定的功能语义	MUST
+E2-06	Tab 切换应保留各自的导航上下文	MUST
+E2-07	应优先保持主导航的可发现性	MUST
+E2-08	NavigationStack 用于内容层级深入	MUST
+E2-09	Push 与 Modal 必须具有明确不同的任务语义	MUST
+E2-10	优先使用系统标准返回和关闭行为	MUST
+E2-11	导航标题必须能够表达当前页面位置	MUST
+E2-12	应保留系统交互式返回手势	MUST
+E2-13	多 Tab 应独立管理导航路径	MUST
+E2-14	NavigationSplitView 应根据内容关系和可用空间使用	MUST
+E2-15	多栏导航必须保持选中状态和内容关联	MUST
+E2-16	紧凑环境必须支持合理的单栏导航	MUST
+E2-17	Sidebar 必须具有清晰的分组与层级	MUST
+E2-18	Tab Bar 与 Sidebar 应根据平台和复杂度适配	SHOULD
+E2-19	Toolbar 只展示当前页面相关操作和导航辅助	MUST
+E2-20	Toolbar 项目必须按照重要性和关联性组织	MUST
+E2-21	不得用 Toolbar 替代顶层导航	MUST
+E2-22	搜索入口应根据搜索范围和使用频率选择	MUST
+E2-23	必须区分全局搜索和局部搜索	MUST
+E2-24	搜索结果必须保留来源和目标对象关系	MUST
+E2-25	搜索范围必须清晰可识别	MUST
+E2-26	Deep Link 必须映射到统一的语义路由	MUST
+E2-27	导航状态必须支持合理的恢复策略	MUST
+E2-28	导航路径应使用轻量级标识，不依赖完整业务模型	MUST
+E2-29	路由必须验证对象存在性和访问权限	MUST
+E2-30	导航转场必须服务于页面关系和空间连续性	MUST
+E2-31	导航必须适配屏幕尺寸、窗口变化和输入方式	MUST
+E2-32	新导航 API 必须检查目标系统版本及兼容性	MUST
+反模式	典型问题	正确方向
+Tab Overload	Tab 数量过多	重新划分顶层功能
+Action as Tab	把新建、删除放进 Tab	使用 Toolbar / Button
+Shared Navigation Stack	所有 Tab 共用路径	每个 Tab 独立导航状态
+Tab Reset	切换 Tab 后页面被重置	保留各自上下文
+Hidden Tab Bar	进入详情就无故隐藏 Tab	保持主导航可识别
+Navigation as Modal	普通详情使用 Sheet	使用 Push
+Modal Stacking	连续叠加多个 Sheet	管理任务层级
+Broken Back	自定义返回破坏系统行为	保留标准 Back
+Navigation Dead End	页面没有合理返回路径	明确退出和返回
+Fake Sidebar	把所有页面都塞进 Sidebar	按内容关系组织
+Split View Misuse	小屏幕强行展示多栏	自适应折叠
+Toolbar Overload	工具栏塞入过多操作	分组和 Menu
+Search Fragmentation	多个互不相关的搜索入口	建立统一搜索体系
+Search Scope Confusion	不清楚搜索范围	明确全局或局部
+Lost Navigation State	离开后丢失进度	状态保存和恢复
+Broken Deep Link	外部链接进入错误页面	统一路由解析
+Fake Zoom	所有页面都使用缩放转场	转场必须有来源关系
+Navigation Coupling	页面直接修改所有路由状态	统一 Router 管理
+Hardcoded Device Layout	只适配 iPhone 竖屏	根据可用空间适配
+Glass Everywhere	导航和内容层都堆玻璃	遵循 UI Layer 与 Content Layer 分离
+E3-01	卡片必须具有明确的信息主题和内容边界	MUST
+E3-02	不得将所有页面内容机械卡片化	MUST
+E3-03	必须根据内容和用户意图确定卡片职责	MUST
+E3-04	必须区分展示型、导航型、操作型和复合型卡片	MUST
+E3-05	导航型卡片优先使用原生导航语义	MUST
+E3-06	卡片主交互区和次级操作区必须明确分离	MUST
+E3-07	不得嵌套具有冲突行为的交互控件	MUST
+E3-08	卡片点击区域必须具有可预测的行为	MUST
+E3-09	必须为交互卡片设计必要的按压反馈	MUST
+E3-10	交互状态必须与业务状态分离	MUST
+E3-11	只实现当前卡片真正需要的状态	MUST
+E3-12	卡片状态必须与真实数据同步	MUST
+E3-13	可展开内容必须具有清晰的展开和收起语义	MUST
+E3-14	展开方式应根据内容关系决定	SHOULD
+E3-15	选择模式必须具有明确的模式状态和退出方式	MUST
+E3-16	编辑模式与批量选择模式必须区分	MUST
+E3-17	高风险操作必须提供合理的保护或恢复机制	MUST
+E3-18	Swipe Actions 必须作为辅助操作入口	MUST
+E3-19	全滑操作必须考虑操作风险	MUST
+E3-20	Context Menu 应只展示与当前对象相关的操作	MUST
+E3-21	核心操作不得仅依赖隐藏手势	MUST
+E3-22	拖动必须提供清晰的来源、目标和结果反馈	MUST
+E3-23	拖动排序必须同步真实数据顺序	MUST
+E3-24	拖动和滚动之间必须避免手势冲突	MUST
+E3-25	父子卡片必须具有真实的信息或业务关系	MUST
+E3-26	不得通过无限嵌套卡片表达层级	MUST
+E3-27	不同业务卡片应共享统一设计基础，但不要求相同布局	MUST
+E3-28	卡片必须适应不同屏幕尺寸和 Dynamic Type	MUST
+E3-29	复合卡片必须具有正确的无障碍语义	MUST
+E3-30	不得仅通过颜色表达重要交互状态	MUST
+E3-31	卡片动效必须服务于状态反馈和空间连续性	MUST
+E3-32	内容容器和浮动交互层必须遵循材质使用边界	MUST
+E4-01	数据表达必须以用户需要理解的问题为起点	MUST
+E4-02	必须先识别数据类型，再选择可视化形式	MUST
+E4-03	关键指标必须具有明确的名称、数值和必要单位	MUST
+E4-04	时序数据必须明确时间范围和统计周期	MUST
+E4-05	数字精度必须符合数据可信精度	MUST
+E4-06	数值与单位必须保持明确的语义关联	MUST
+E4-07	绝对值、相对变化和比较基准必须明确区分	MUST
+E4-08	数据趋势的正负含义必须由业务语义决定	MUST
+E4-09	必须区分 Progress、Gauge 和多目标进度表达	MUST
+E4-10	不确定进度不得显示虚假百分比	MUST
+E4-11	超额完成不得丢失真实数值	MUST
+E4-12	多重进度环必须具有明确的多指标关系	SHOULD
+E4-13	图表类型必须匹配数据关系与用户任务	MUST
+E4-14	简单数据提供任务优先考虑列表或表格	MUST
+E4-15	柱状图必须正确处理数值基线	MUST
+E4-16	折线图必须保留时间顺序和真实数据关系	MUST
+E4-17	面积图必须具有明确的数量或规模表达意义	MUST
+E4-18	堆叠图必须明确总量与组成关系	MUST
+E4-19	饼图和环形图仅用于适合的整体占比数据	MUST
+E4-20	图表必须使用符合语义的坐标轴范围	MUST
+E4-21	动态坐标轴必须避免误导跨时间范围比较	MUST
+E4-22	数据缺失不得伪装为真实零值	MUST
+E4-23	数据插值、平滑和预测必须保持透明	MUST
+E4-24	同一数据系列必须保持稳定的颜色身份	MUST
+E4-25	分类、顺序和发散数据必须采用对应的色彩逻辑	MUST
+E4-26	图表不能仅通过颜色传达重要信息	MUST
+E4-27	图表必须具有明确的标题、单位和必要摘要	MUST
+E4-28	图表交互不得成为获取核心信息的唯一方式	MUST
+E4-29	数据选择和时间范围切换必须保持语义一致	MUST
+E4-30	数据状态必须区分加载、正常、空值、零值和错误	MUST
+E4-31	部分数据、过期数据和离线数据必须明确表达	MUST
+E4-32	业务状态必须根据真实业务规则和阈值确定	MUST
+E4-33	实时数据必须准确表达更新时间和数据新鲜度	MUST
+E4-34	Dashboard 必须优先突出关键结论和重要指标	MUST
+E4-35	数据组件必须适配动态字体、设备尺寸和无障碍设置	MUST
+E4-36	数据计算、统计和 UI 表达必须保持合理分层	MUST
+反模式	问题	正确方向
+Chart Everywhere	所有数据都使用图表	先判断是否真的需要可视化
+Number Without Context	数字没有单位和时间	补充必要上下文
+Fake Precision	过多小数位	按真实精度展示
+Progress-Gauge Confusion	混淆进度和当前水平	区分目标完成与范围测量
+Fake Progress	未知进度显示虚假百分比	使用不确定进度
+Progress Capped at 100	超额完成信息丢失	图形封顶，数值保留
+Misleading Axis	坐标轴夸大差异	正确选择范围
+Missing Data as Zero	缺失值被当作零	明确缺失状态
+Arbitrary Smoothing	曲线过度平滑	保留真实数据特征
+Color-only Encoding	只靠颜色识别数据	增加形状和文字
+Unstable Category Colors	类别颜色随意改变	固定语义 Token
+Too Many Chart Series	系列过多难以识别	拆分或逐步展示
+Overloaded Dashboard	页面信息过多	先总结再深入
+Trend Without Baseline	趋势没有比较对象	明确基准
+Positive Means Good	把上升一律当作积极	根据业务语义判断
+Stale Data as Live	旧数据伪装实时	显示更新时间
+Empty Equals Zero	空数据被显示为零	区分 Empty 与 Zero
+Unlabeled Chart	图表没有标题和单位	提供明确描述
+Hidden Critical Values	重要数据必须通过手势查看	默认展示核心信息
+Inaccessible Chart	VoiceOver 无法理解图表	提供辅助描述和交互
+Fixed Chart Layout	不适应不同屏幕	自适应空间
+UI Calculates Everything	UI 层负责复杂统计	统计逻辑下沉至数据层
+Status Color Overload	所有异常都使用相同红色	区分风险等级和业务含义
+Decorative Data Animation	动画干扰数据阅读	动效服务于数据变化
+反模式	问题	正确方向
+Animation Everywhere	所有内容都添加动画	只动画有意义的变化
+Decorative Motion	动效只是装饰	建立明确反馈目的
+Excessive Spring	所有元素都弹跳	按场景选择运动曲线
+Random Motion Direction	动画方向不一致	统一空间逻辑
+Fake Shared Element	无关对象强行关联	只匹配同一对象
+Overloaded Transition	一个转场包含太多效果	一个主要运动焦点
+Long Interaction Delay	用户必须等待动画	允许及时交互
+Non-interruptible Motion	动画期间无法操作	支持合理中断
+Motion Without Feedback	操作没有明确结果	同步状态反馈
+Full Screen Rotation	无意义的场景旋转	使用简单转场
+Excessive Parallax	背景运动抢夺注意力	减少深度运动
+Over-animated Lists	所有列表项反复飞入	仅动画必要变化
+Stagger Overuse	错开动画过多	缩短并控制数量
+Fake Data Animation	数值动画掩盖真实变化	保持数据真实性
+Repeated Count-up	每次刷新都数字滚动	只在重要变化时使用
+Decorative Shimmer	骨架屏无限闪烁	只在必要加载期间播放
+Unnecessary Icon Bounce	所有图标点击都弹跳	图标动效对应语义
+Motion-only State	只有动画没有状态文字	多通道反馈
+Glass Everywhere	玻璃效果与内容混用	遵循材质层级
+Reduce Motion Ignored	不适配系统设置	提供简化替代
+Identity Instability	View ID 不稳定	使用稳定数据身份
+Global Animation Leakage	全页面动画相互影响	局部绑定 Animation
+Layout Animation Overload	大范围布局频繁变化	减少不必要重排
+Heavy Keyframe Work	逐帧执行复杂计算	预先准备动画数据
+Unverified Performance	只在模拟器检查	真机和 Instruments 验收
+E5-01	每个动效必须具有明确的反馈、连续性、层级或状态表达目的	MUST
+E5-02	动效不得干扰用户完成任务	MUST
+E5-03	高频交互应优先采用简洁、快速的反馈	MUST
+E5-04	动画时间和运动距离必须协调	SHOULD
+E5-05	Spring 必须根据交互场景控制回弹程度	MUST
+E5-06	同一交互流程必须具有统一的运动语言	MUST
+E5-07	不得为装饰目的持续播放无意义动画	MUST
+E5-08	页面转场必须符合导航层级和用户操作语义	MUST
+E5-09	同一对象的不同视图状态应尽可能保持身份连续性	SHOULD
+E5-10	共享元素动画只能用于具有真实对象关系的视图	MUST
+E5-11	页面进入和退出必须具有合理的方向关系	MUST
+E5-12	临时任务优先使用系统 Sheet 呈现方式	SHOULD
+E5-13	不相关的页面场景不应强行使用共享元素动画	MUST
+E5-14	动画应保持清晰的来源、目标和空间层级	MUST
+E5-15	展开和折叠必须具有清晰的状态连续性	MUST
+E5-16	组件插入和移除必须与真实数据变化同步	MUST
+E5-17	列表排序动画必须反映真实数据顺序	MUST
+E5-18	用户直接操控的对象必须尽可能跟随手势	MUST
+E5-19	手势释放后的运动必须考虑速度和最终位置	SHOULD
+E5-20	动画应允许合理中断和连续操作	MUST
+E5-21	滚动动效不得干扰阅读和内容识别	MUST
+E5-22	多元素动画必须具有明确的主次关系	MUST
+E5-23	数字动画必须表达真实的数据变化	MUST
+E5-24	图表动画不得改变用户对数据的真实判断	MUST
+E5-25	进度动画必须与实际业务进度保持同步	MUST
+E5-26	SF Symbols 动效必须符合图标语义	MUST
+E5-27	加载动画必须与真实加载状态对应	MUST
+E5-28	骨架屏动画应在加载结束后停止	MUST
+E5-29	Liquid Glass 动效优先采用系统原生能力	MUST
+E5-30	不得让材质动画压制主要内容的视觉表达	MUST
+E5-31	必须适配 Reduce Motion	MUST
+E5-32	重要状态不得仅通过动画传递	MUST
+E5-33	动效必须具有合理的性能成本	MUST
+E5-34	动画必须采用稳定的视图身份和状态管理	MUST
+E5-35	高频动画和复杂动画必须经过真机性能验收	MUST
+E5-36	动效 Token 必须统一管理并支持环境适配	MUST
+E6-01	每个反馈必须具有明确的交互或业务触发原因	MUST
+E6-02	反馈类型必须符合对应的操作语义	MUST
+E6-03	反馈必须与真实业务结果保持一致	MUST
+E6-04	反馈强度必须与操作重要性相匹配	MUST
+E6-05	不得为所有普通操作机械添加触觉和声音	MUST
+E6-06	高频操作必须控制反馈频率	MUST
+E6-07	同一种业务语义必须保持一致的反馈语言	MUST
+E6-08	优先使用系统原生触觉反馈	MUST
+E6-09	原生控件已有触觉时不得重复触发	MUST
+E6-10	Selection、Impact、Notification 不得随意混用	MUST
+E6-11	自定义触觉必须具有明确的体验价值	MUST
+E6-12	连续触觉必须具有合理的持续时间和使用场景	MUST
+E6-13	自定义触觉必须检查设备能力	MUST
+E6-14	自定义触觉必须管理 Engine 生命周期	MUST
+E6-15	触觉参数必须符合目标设备的实际表现	SHOULD
+E6-16	视觉、声音和触觉必须保持事件语义一致	MUST
+E6-17	同一交互事件的多模态反馈必须协调时间	MUST
+E6-18	声音不得无意义地打断其他音频体验	MUST
+E6-19	非必要音效必须尊重系统静音和音量行为	MUST
+E6-20	声音和触觉必须根据实际效用决定是否同时使用	MUST
+E6-21	重要反馈不得仅通过单一感官传递	MUST
+E6-22	多模态反馈必须允许合理的独立控制	MUST
+E6-23	触觉设计必须考虑设备硬件差异	MUST
+E6-24	跨设备必须统一反馈语义，而非强制统一物理表现	MUST
+E6-25	Apple Watch 必须控制触觉频率和功耗	MUST
+E6-26	自定义触觉必须提供关闭或静音方式	MUST
+E6-27	必须尊重系统触觉设置	MUST
+E6-28	反馈不能替代文字、图标和 VoiceOver 语义	MUST
+E6-29	Reduce Motion 与触觉设置必须分别处理	MUST
+E6-30	音频反馈必须考虑听觉无障碍	MUST
+E6-31	Feedback Token 必须统一管理	MUST
+E6-32	反馈调用必须与真实事件关联并避免重复执行	MUST
+E7-01	必须明确区分内容层与功能交互层	MUST
+E7-02	Liquid Glass 优先用于导航和交互控件	MUST
+E7-03	普通内容区域不得机械使用 Liquid Glass	MUST
+E7-04	标准材质必须根据语义职责选择	MUST
+E7-05	Clear Glass 仅用于具有充分视觉背景依据的场景	MUST
+E7-06	透明度不得损害内容可读性	MUST
+E7-07	材质必须适配深色模式和系统辅助显示设置	MUST
+E7-08	材质上的文字和图标必须保持足够对比度	MUST
+E7-09	阴影、模糊和透明效果必须具有明确层级目的	MUST
+E7-10	多个玻璃元素应合理组织容器和形变关系	SHOULD
+E7-11	组件圆角必须遵循统一几何 Token	MUST
+E7-12	嵌套容器必须考虑 Corner Concentricity	SHOULD
+E7-13	阴影不得代替空间布局和信息层级	MUST
+E7-14	内容表面和浮动控件必须具有明确层级关系	MUST
+E7-15	自定义交互控件必须定义完整的必要状态	MUST
+E7-16	自定义按钮必须具有 Pressed 状态	MUST
+E7-17	Focused 与 Pressed 必须具有不同语义	MUST
+E7-18	Selected 与 Pressed 必须保持区分	MUST
+E7-19	Disabled、Loading 和 Read-only 必须区分	MUST
+E7-20	Error 状态必须提供明确原因和修复方向	MUST
+E7-21	Hover 必须根据实际输入设备决定是否使用	MUST
+E7-22	Focus 必须清晰可见且遵循系统焦点行为	MUST
+E7-23	重要状态不得仅通过颜色表达	MUST
+E7-24	Loading 状态应尽量保持组件布局稳定	MUST
+E7-25	组件状态变化必须与真实业务状态一致	MUST
+E8-01	每个核心页面必须明确用户目标	MUST
+E8-02	核心操作必须具有明确可发现性	MUST
+E8-03	用户操作结果必须具有可预测性	MUST
+E8-04	相同交互语义必须保持一致	MUST
+E8-05	高频任务必须考虑操作效率	MUST
+E8-06	重要操作必须考虑撤销和错误恢复	MUST
+E8-07	交互必须提供及时且明确的反馈	MUST
+E8-08	不得为了视觉简洁隐藏必要功能	MUST
+E8-09	每个核心页面必须定义主要业务状态	MUST
+E8-10	必须检查 Empty、Loading、Success 和 Error	MUST
+E8-11	必须检查 Offline 和 Permission Denied 等异常	MUST
+E8-12	必须验证数据边界和超长内容	MUST
+E8-13	操作中断和重复操作必须得到合理处理	MUST
+E8-14	错误状态必须提供恢复路径	MUST
+E8-15	数据修改必须防止意外丢失	MUST
+E8-16	可点击区域必须满足平台触控要求	MUST
+E8-17	重要控件必须具有正确辅助技术语义	MUST
+E8-18	必须支持 Dynamic Type	MUST
+E8-19	必须检查文字、图标与背景对比度	MUST
+E8-20	必须验证 VoiceOver 核心流程	MUST
+E8-21	必须检查焦点顺序和辅助输入方式	MUST
+E8-22	必须检查 Reduce Motion、Reduce Transparency 等设置	MUST
+E8-23	核心任务必须具有完整流程验收	MUST
+E8-24	核心页面必须进行截图和视觉审查	MUST
+E8-25	必须验证不同设备尺寸和显示环境	MUST
+E8-26	必须进行真实设备交互测试	MUST
+E8-27	必须检查动画、滚动和页面响应性能	MUST
+E8-28	必须使用 Accessibility Inspector 进行辅助审查	MUST
+E8-29	发现的问题必须分级、记录并复测	MUST
+E8-30	PASS 必须有实际验收证据支持	MUST
+F1	建立分层 Design Tokens	MUST
+F1	组件优先依赖 Semantic Tokens	MUST
+F1	颜色和材质支持系统环境	MUST
+F1	Token 具有唯一来源和依赖关系	MUST
+F1	Token 修改必须分析影响范围	MUST
+F2	原生组件优先	MUST
+F2	组件使用组合而非复杂继承	MUST
+F2	基础组件和业务组件分离	MUST
+F2	组件必须具有明确职责	MUST
+F2	核心组件必须定义状态与契约	MUST
+F3	动态颜色使用语义映射	MUST
+F3	支持 Dynamic Type	MUST
+F3	支持深色模式和增强对比度	MUST
+F3	自定义字体必须适配系统字号	MUST
+F3	系统环境适配集中管理	MUST
+F4	优先内容驱动布局	MUST
+F4	不依赖固定设备尺寸	MUST
+F4	尊重 Safe Area	MUST
+F4	支持窗口变化和不同布局环境	MUST
+F4	验证本地化和动态字号	MUST
+F5	同一业务状态具有唯一权威数据源	MUST
+F5	状态放在最小共同祖先	MUST
+F5	区分 UI、Feature 和持久化状态	MUST
+F5	View 不承担复杂业务逻辑	MUST
+F5	异步操作必须具有明确生命周期	MUST
+F6	设计规则映射到代码实现	MUST
+F6	核心规则必须能够追溯	MUST
+F6	组件必须有使用契约	SHOULD
+F6	建立统一 Preview Gallery	SHOULD
+F7	核心页面建立视觉基准	MUST
+F7	共享 Token 变化触发相关回归测试	MUST
+F7	视觉差异必须经过分析	MUST
+F7	基准截图更新必须经过审查	MUST
+F8	建立分层测试体系	MUST
+F8	核心流程必须有 UI Test	MUST
+F8	执行无障碍审查	MUST
+F8	关键体验必须进行真机验证	MUST
+F8	测试结果必须真实记录	MUST
+F9	主 Skill 负责工作流程	MUST
+F9	详细规范按需加载	MUST
+F9	规则分为 MUST、SHOULD、MAY	MUST
+F9	设计指导与工程强制检查分离	MUST
+F9	Skill 必须经过实际任务评估	MUST
+F9	最终结果必须提供验收证据	MUST

@@ -1,0 +1,5 @@
+* text=auto
+
+# Package identity uses byte hashes; preserve all payload line endings.
+skills/works-by-design/** -text
+*.png binary

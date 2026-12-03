@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": {
+    "source_records": 797,
+    "canonical_entries": 742,
+    "nonblank_lines": 1483,
+    "source_hash": "11f89b2888ad3ccb8669bcf81977aff7c956b23feebffcc593fc11952eef41f2",
+    "errors": 0
+  },
+  "errors": [],
+  "limits": "Structure/traceability only; no claim about complete semantic, visual or runtime correctness."
+}

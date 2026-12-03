@@ -1,0 +1,93 @@
+[
+  {
+    "task": "dashboard",
+    "references": 10,
+    "utf8_bytes_including_entry": 160709,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "card",
+    "references": 8,
+    "utf8_bytes_including_entry": 104721,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "brand",
+    "references": 9,
+    "utf8_bytes_including_entry": 95334,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "dark",
+    "references": 8,
+    "utf8_bytes_including_entry": 58218,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "responsive",
+    "references": 6,
+    "utf8_bytes_including_entry": 32585,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "navigation",
+    "references": 6,
+    "utf8_bytes_including_entry": 71532,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "chart",
+    "references": 6,
+    "utf8_bytes_including_entry": 112915,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "glass",
+    "references": 7,
+    "utf8_bytes_including_entry": 64876,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "dynamic-type",
+    "references": 8,
+    "utf8_bytes_including_entry": 121738,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "audit",
+    "references": 7,
+    "utf8_bytes_including_entry": 55162,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "state",
+    "references": 8,
+    "utf8_bytes_including_entry": 171751,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "accessibility",
+    "references": 7,
+    "utf8_bytes_including_entry": 188461,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  },
+  {
+    "task": "visual-regression",
+    "references": 6,
+    "utf8_bytes_including_entry": 21529,
+    "full_rule_corpus_bytes": 819690,
+    "method": "Explicit-route byte count, not observed model token usage; files can be read by section."
+  }
+]
