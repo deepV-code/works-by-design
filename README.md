@@ -18,7 +18,55 @@ Works by Design helps an agent move from understanding needs to shaping product 
 - Improve an existing experience and check how changes affect established tasks.
 - Hand off decisions with their scope, rationale, unresolved questions, and acceptance conditions.
 
-Shared workflows cover Web, Android, and iOS/iPadOS. The specialized knowledge base is currently deepest for iOS/iPadOS; platform coverage and validation are not uniform. Most detailed reference material is currently written in Chinese.
+## How the workflow is organized
+
+The skill uses ten connected decision stages. They are a map for choosing the work a task needs, not a checklist that every request must complete.
+
+| Stages | Main work |
+| --- | --- |
+| **S0–S1** | Define the task, people, goals, evidence, and assumptions. |
+| **S2–S3** | Organize product information and entry points; design actions, states, feedback, and recovery. |
+| **S4–S5** | Explore screen structure and layout; choose a visual direction that fits the product and content. |
+| **S6–S7** | Validate a representative page and shared patterns; extend the chosen experience to the required screens and states. |
+| **S8–S9** | Implement and integrate in the host project; review against the task and revise affected decisions. |
+
+A new product can move from S0 toward S9. An existing product enters at the earliest unresolved decision that affects the requested change. Evidence can reopen an earlier decision and send only its dependent work back for review. The workflow supports design specifications, prototypes, implementation, or review; the request and available tools determine which deliverable is appropriate.
+
+Knowledge is selected by platform, stage, and task. The package includes shared routes for Web, Android, and iOS/iPadOS, plus a larger Apple-specific rule base. Coverage and evidence are not equally deep across platforms. Most detailed reference material is currently written in Chinese. The documented installer targets Codex; other agent hosts may need their own packaging or discovery setup.
+
+The reference library currently organizes 742 canonical entries across 29 rule topic files, alongside stage workflows, platform guidance, and implementation and review material. These counts describe the project's knowledge base; they are not a claim that every rule is an official platform requirement or has been validated in every environment. The router is intended to load material relevant to the current task, rather than the entire library.
+
+## Time and token use
+
+**A full product workflow can take substantial time and consume substantial model context and tokens.** The cost grows when a task spans many stages, platforms, screens, unresolved product choices, codebase exploration, prototypes, implementation, and repeated visual or interaction checks. Cost also depends on the model, the project materials available, and how many iterations are needed. There is no reliable fixed time or token estimate for every project.
+
+The skill is organized to load relevant sections as needed; a focused edit does not require reading the entire knowledge base. To keep a task bounded:
+
+- Name the target platform, the requested deliverable, and what is out of scope.
+- Ask for a **quick first pass** on one screen, flow, stage, or decision. Request a concise handoff and stop before implementation if you only need a plan.
+- Share the relevant brief, project conventions, representative screen or flow, and important constraints up front. This can reduce discovery and correction rounds.
+- Reserve a full end-to-end pass for work that actually needs product strategy, architecture, visual design, implementation, and review together.
+- If you have a hard time or token budget, state it and define a stopping point. Exact enforcement depends on whether the model host exposes budget controls; the skill itself does not meter usage.
+
+For example:
+
+```text
+Use $works-by-design for a quick pass on the checkout error state only.
+Use the existing product decisions, identify the main recovery issue,
+and return one recommended change plus the evidence still needed.
+Do not explore unrelated screens or implement it.
+```
+
+```text
+Use $works-by-design for an end-to-end redesign of this mobile flow.
+Cover the task model, architecture, interaction, visual direction,
+implementation, and review on iOS and Android. Share a short checkpoint
+after the brief and after the representative-page direction.
+```
+
+## Scope and practical limits
+
+Works by Design provides decision guidance and a route through design knowledge. It cannot create evidence that is unavailable in the project or environment. A text-only walkthrough does not verify a rendered layout; a screenshot does not prove behavior; passing a package check does not establish usability or product quality. Real browser, simulator, device, accessibility, performance, or user validation requires the corresponding product artifacts, tools, and evidence. The skill's own instructions and visual defaults should be adapted to the host product and checked against the applicable platform guidance.
 
 ## Install in Codex
 
