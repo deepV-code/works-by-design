@@ -1,6 +1,0 @@
-interface:
-  display_name: "Works by Design"
-  short_description: "Product and interface design for web and mobile"
-  default_prompt: "Use $works-by-design to design, implement, and audit this UI/UX task on its target platforms against the existing project."
-policy:
-  allow_implicit_invocation: true

@@ -1,14 +1,14 @@
-# Works by Design
+# work-by-desgin
 
 **A product & interface design skill for AI agents.**
 
-[简体中文](README.zh-CN.md) · [Skill entrypoint](skills/works-by-design/SKILL.md) · [Contributing](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [Skill entrypoint](skills/work-by-desgin/SKILL.md) · [Contributing](CONTRIBUTING.md)
 
 > Design is how it works. — Steve Jobs
 
 Understand deeply. Explore freely. Design intentionally. Refine continuously.
 
-Works by Design helps an agent move from understanding needs to shaping product flows, interactions, visual direction, implementation, and review. It connects design decisions to the knowledge needed at each stage, while preserving the product's goals, brand, platform, and existing decisions.
+work-by-desgin helps an agent move from understanding needs to shaping product flows, interactions, visual direction, implementation, and review. It connects design decisions to the knowledge needed at each stage, while preserving the product's goals, brand, platform, and existing decisions.
 
 ## What it helps with
 
@@ -36,6 +36,10 @@ Knowledge is selected by platform, stage, and task. The package includes shared 
 
 The reference library currently organizes 742 canonical entries across 29 rule topic files, alongside stage workflows, platform guidance, and implementation and review material. These counts describe the project's knowledge base; they are not a claim that every rule is an official platform requirement or has been validated in every environment. The router is intended to load material relevant to the current task, rather than the entire library.
 
+## Included in 0.2.0
+
+The renamed `$work-by-desgin` package now includes the reviewed M–T craft methods, stage handoffs, knowledge-role and complete-condition authority consolidation, and scoped SwiftUI state/toolchain guidance. The selected revision is R05; the later R06 draft is not included. See [release scope](docs/RELEASE_SCOPE.md) for actual evidence and limits.
+
 ## Time and token use
 
 **A full product workflow can take substantial time and consume substantial model context and tokens.** The cost grows when a task spans many stages, platforms, screens, unresolved product choices, codebase exploration, prototypes, implementation, and repeated visual or interaction checks. Cost also depends on the model, the project materials available, and how many iterations are needed. There is no reliable fixed time or token estimate for every project.
@@ -51,14 +55,14 @@ The skill is organized to load relevant sections as needed; a focused edit does 
 For example:
 
 ```text
-Use $works-by-design for a quick pass on the checkout error state only.
+Use $work-by-desgin for a quick pass on the checkout error state only.
 Use the existing product decisions, identify the main recovery issue,
 and return one recommended change plus the evidence still needed.
 Do not explore unrelated screens or implement it.
 ```
 
 ```text
-Use $works-by-design for an end-to-end redesign of this mobile flow.
+Use $work-by-desgin for an end-to-end redesign of this mobile flow.
 Cover the task model, architecture, interaction, visual direction,
 implementation, and review on iOS and Android. Share a short checkpoint
 after the brief and after the representative-page direction.
@@ -66,7 +70,7 @@ after the brief and after the representative-page direction.
 
 ## Scope and practical limits
 
-Works by Design provides decision guidance and a route through design knowledge. It cannot create evidence that is unavailable in the project or environment. A text-only walkthrough does not verify a rendered layout; a screenshot does not prove behavior; passing a package check does not establish usability or product quality. Real browser, simulator, device, accessibility, performance, or user validation requires the corresponding product artifacts, tools, and evidence. The skill's own instructions and visual defaults should be adapted to the host product and checked against the applicable platform guidance.
+work-by-desgin provides decision guidance and a route through design knowledge. It cannot create evidence that is unavailable in the project or environment. A text-only walkthrough does not verify a rendered layout; a screenshot does not prove behavior; passing a package check does not establish usability or product quality. Real browser, simulator, device, accessibility, performance, or user validation requires the corresponding product artifacts, tools, and evidence. The skill's own instructions and visual defaults should be adapted to the host product and checked against the applicable platform guidance.
 
 ## Install in Codex
 
@@ -75,13 +79,13 @@ Requires Git and Python 3.10+. From a directory where you want to keep the check
 ```sh
 git clone https://github.com/deepV-code/works-by-design.git
 cd works-by-design
-python3 skills/works-by-design/scripts/install_skill.py
+python3 skills/work-by-desgin/scripts/install_skill.py
 ```
 
-The installer validates the package and installs it to `~/.agents/skills/works-by-design`. It refuses to overwrite an existing destination. To install into the current project instead:
+The installer validates the package and installs it to `~/.agents/skills/work-by-desgin`. It refuses to overwrite an existing destination. To install into the current project instead:
 
 ```sh
-python3 skills/works-by-design/scripts/install_skill.py --destination .agents/skills/works-by-design
+python3 skills/work-by-desgin/scripts/install_skill.py --destination .agents/skills/work-by-desgin
 ```
 
 If the skill does not appear in your current session, check it in a new session. For an older installation named `modern-ios-design-skill`, see the [migration notes](docs/MIGRATION.md).
@@ -89,24 +93,24 @@ If the skill does not appear in your current session, check it in a new session.
 ## Try it
 
 ```text
-Use $works-by-design to turn this rough product idea into a brief and
+Use $work-by-desgin to turn this rough product idea into a brief and
 compare meaningful alternatives for its main task. Identify assumptions
 that could change the design.
 ```
 
 ```text
-Use $works-by-design to improve this dashboard. Preserve the approved
+Use $work-by-desgin to improve this dashboard. Preserve the approved
 business semantics, inspect the current task flow, and compare the
 proposed experience against the existing one.
 ```
 
 ```text
-Use $works-by-design to add this capability to an existing mobile app.
+Use $work-by-desgin to add this capability to an existing mobile app.
 Decide where it belongs, cover its states, and explain what existing
 tasks and shared components need to be checked.
 ```
 
-The agent enters at the earliest decision affected by the task. A local correction can stay local; a new product can follow the full [S0–S9 stage workflow](skills/works-by-design/references/product-stages.md). Deliverables may be a brief, specification, prototype, implementation, or review, according to the request and available tools.
+The agent enters at the earliest decision affected by the task. A local correction can stay local; a new product can follow the full [S0–S9 stage workflow](skills/work-by-desgin/references/product-stages.md). Deliverables may be a brief, specification, prototype, implementation, or review, according to the request and available tools.
 
 ## Design philosophy
 
@@ -127,19 +131,19 @@ The opening quote comes from Steve Jobs in Rob Walker's [The Guts of a New Machi
 From the repository root:
 
 ```sh
-python3 skills/works-by-design/scripts/validate_skill.py
-python3 skills/works-by-design/scripts/skill_identity.py --verify-manifest
-python3 -m unittest discover -s skills/works-by-design/tests -v
+python3 skills/work-by-desgin/scripts/validate_skill.py
+python3 skills/work-by-desgin/scripts/skill_identity.py --verify-manifest
+python3 -m unittest discover -s skills/work-by-desgin/tests -v
 ```
 
 The Python checks use the standard library. Image comparison tests require macOS and a working Swift toolchain; they are skipped on other platforms. The included Xcode probe additionally requires compatible Xcode, SDKs, and simulators.
 
-Checks cover package structure, references, routing, source traceability, and helper behavior. They do not establish visual quality, usability, accessibility, or performance for a production product. Historical native evidence retains known failures and unrun checks; see [release scope](docs/RELEASE_SCOPE.md) and the [historical validation report](skills/works-by-design/reports/G5_FINAL_VALIDATION_REPORT.md).
+Checks cover package structure, references, routing, source traceability, and helper behavior. They do not establish visual quality, usability, accessibility, or performance for a production product. Historical native evidence retains known failures and unrun checks; see [release scope](docs/RELEASE_SCOPE.md) and the [historical validation report](skills/work-by-desgin/reports/G5_FINAL_VALIDATION_REPORT.md).
 
 ## Repository layout
 
 ```text
-skills/works-by-design/
+skills/work-by-desgin/
   SKILL.md       Task selection and loading routes
   agents/        Display metadata
   references/    Stage activities and scoped design knowledge

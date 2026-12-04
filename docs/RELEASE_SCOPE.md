@@ -1,25 +1,22 @@
-# Initial public preview — 2026-12-03
+# work-by-desgin 0.2.0 — 2026-12-04
 
-Works by Design starts from the maintained `modern-ios-design-skill` working copy dated 2026-12-03. Public package version `0.1.0` starts a new project version series; the historical `1.0.0` native reports belong to the earlier project.
+This release migrates the skill identifier, display name, invocation and package directory to `work-by-desgin` and publishes the reviewed R05 maintenance revision. The repository URL remains unchanged. Public version 0.2.0 continues the 0.1.0 series; historical 1.0.0 reports retain the earlier project identity.
 
 ## Included
 
-- Shared S0–S9 design activities, rule loading, handoffs, and change propagation.
-- Web, Android, and iOS/iPadOS entry routes, with a larger iOS-specific rule base.
-- Helpers, schemas, templates, an iOS probe, and regression tests.
-- Original project rule bytes, canonical source mapping, and a public derivative of historical evidence.
-- New identity, bilingual project introduction, license, contribution guidance, and migration instructions.
+- Shared art direction, motion, color, shape, material/spatial depth, visual assets, typography/optical refinement, and sensory methods from the M–T integration.
+- S0–S9 execution, handoffs and reopening, scoped platform/topic loading, and component/asset acceptance contracts.
+- Current classification and complete-condition authorities for 742 durable knowledge entries: 493 rules, 24 usage entries, 181 diagnostics, 33 evaluation entries, 2 procedures and 9 historical entries. Counts are not universal product obligations.
+- Stable source provenance and identifiers, updated helpers/tests and SwiftUI state/toolchain loading guidance.
 
-The knowledge base is mainly Chinese. The broader platform routes do not imply equal depth or production validation on every platform, host, or model.
+## Validation and limits
 
-## Evidence boundaries
+The maintenance review covered 742 existing entries, 558 candidates, 119 methods and 35 guides. Actual scoped stage/consumer tasks and eight original representative design cases, with explicitly separate infrastructure recovery pairs, informed the selected revision. Outcomes included improvements, tradeoffs, timeouts and failures. No general design-quality superiority, human user-study result, equal cross-platform depth or whole-library empirical efficacy is claimed.
 
-The historical native report records an unresolved automatic contrast finding and checks that were not run, including device-dependent interaction and accessibility work. Later stage/routing checks and bounded model probes do not close those findings or establish a general improvement in design quality.
+The later R06 capacity candidate is not included: independent known-case consumers still showed step-label crowding. Native maximum-text complete-chain probe failures remain recorded in private maintenance evidence; the maintainer's user excluded that chain from this release's acceptance scope. This does not remove accessibility guidance or turn a failed check into PASS.
 
-This publication changes identity, installation paths, packaging, and public documentation. The rule source bytes and current canonical runtime contracts are preserved. Private maintenance studies are not bundled; historical references to them are retained as provenance and are not independently reproducible here.
+Publication validates the exported package, identity, helper behavior, Markdown links and installation. It does not rerun the design experiments. Historical contrast failures and unrun hardware/AT checks remain historical evidence, not claims of a fully validated product.
 
-Publication checks are recorded separately in [PUBLICATION_CHECKS.md](PUBLICATION_CHECKS.md). Native product builds, simulator UI tests, human usability studies, and cross-model quality comparisons are not rerun as part of repository creation.
+## Public evidence
 
-## Public export
-
-Author-machine paths, simulator identifiers, the unrelated application inventory, and the local installation receipt are redacted or withheld as described in [PUBLIC_EXPORT.md](../skills/works-by-design/reports/PUBLIC_EXPORT.md). Historical pass/fail outcomes are unchanged. Screenshots are synthetic probe fixtures, not a promised visual style or showcase of production quality.
+Private chats, experiment products, raw model traces, account receipts, machine paths and device identifiers are not added. Existing public historical evidence stays unchanged. A scoped release summary is included in [RELEASE_VALIDATION.md](../skills/work-by-desgin/reports/RELEASE_VALIDATION.md). See [PUBLIC_EXPORT.md](../skills/work-by-desgin/reports/PUBLIC_EXPORT.md) for prior export transformations and [PUBLICATION_CHECKS.md](PUBLICATION_CHECKS.md) for release checks.
