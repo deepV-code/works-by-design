@@ -1,8 +1,8 @@
 # Name correction and current runtime export — 2026-12-06
 
-The current package is `work-by-design` 0.2.3. The name correction adds no new design obligations. It includes the intervening palette/direction comparison and approved A/B/C rule clarifications described in the [release scope](../../../docs/RELEASE_SCOPE.md) and [current platform evidence](../references/official-platform-compatibility.md#已裁决修订的依据与项目边界).
+The current package is `work-by-design` 0.2.3. The name correction adds no new design obligations. It includes the intervening palette/direction comparison and approved A/B/C rule clarifications described in the [release scope](https://github.com/deepV-code/works-by-design/blob/main/docs/RELEASE_SCOPE.md) and [current platform evidence](../references/official-platform-compatibility.md#已裁决修订的依据与项目边界).
 
-Publication checks are recorded in [PUBLICATION_CHECKS.md](../../../docs/PUBLICATION_CHECKS.md). No new product or model design-quality experiment was run for this name correction. The following R05 summary retains its original identity, date and evidence limits.
+Publication checks are recorded in [PUBLICATION_CHECKS.md](https://github.com/deepV-code/works-by-design/blob/main/docs/PUBLICATION_CHECKS.md). No new product or model design-quality experiment was run for this name correction. The following R05 summary retains its original identity, date and evidence limits.
 
 ---
 
