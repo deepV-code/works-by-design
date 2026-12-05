@@ -1,0 +1,6 @@
+interface:
+  display_name: "work-by-design"
+  short_description: "Product flows, interface design and audits for web and mobile"
+  default_prompt: "Use $work-by-design to design, implement, and audit this UI/UX task on its target platforms against the existing project."
+policy:
+  allow_implicit_invocation: true

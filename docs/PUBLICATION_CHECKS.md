@@ -1,3 +1,23 @@
+# Publication checks — 2026-12-06 / work-by-design 0.2.3
+
+Scope: correct the former `work-by-desgin` spelling across the current skill identity, invocation, package/install paths, schema URL, documentation and CI. The correctly spelled `deepV-code/works-by-design` repository address remains unchanged. Publish the intervening reviewed palette/direction and approved A/B/C runtime changes described in [release scope](RELEASE_SCOPE.md).
+
+| Check | Observed result |
+| --- | --- |
+| Maintenance and public structural audits | PASS in both packages; 797 source records, 742 canonical entries, 3718 explicit fields, zero errors |
+| Runtime contracts | PASS in both packages; original IDs, source bytes and historical classification retained |
+| Helper regressions | 110/110 PASS for maintenance; 110/110 PASS for exported public package on macOS |
+| Skill-creator validation | PASS for both corrected entrypoints |
+| Repository Markdown paths/anchors | PASS; 101 Markdown files, zero broken targets |
+| Current entrypoints | Corrected name in SKILL.md, UI metadata, default invocation, default installation destination, schema URL, README examples and CI paths |
+| Public export | Current runtime files and canonical metadata refreshed; existing privacy-reviewed historical reports retained rather than importing local machine reports |
+
+These local checks do not rerun product design experiments or establish equal platform depth, actual accessibility, product usability or aesthetic improvement. Remote CI results must be read from the matching GitHub Actions run. Source snapshots and historical outcomes are retained; former names in dated history or migration instructions are intentional.
+
+The following sections retain earlier publication records. Their package links follow the corrected directory; their names, counts and evidence scopes remain historical.
+
+---
+
 # Publication checks — 2026-12-04 / work-by-desgin 0.2.0
 
 Scope: publish the reviewed R05 runtime integration and migrate the skill identity, invocation, package/install paths and CI to `work-by-desgin`. The repository URL stays unchanged. No new model design experiments were run for this publication.
@@ -13,7 +33,7 @@ Scope: publish the reviewed R05 runtime integration and migrate the skill identi
 | Source snapshot | Original bytes unchanged; SHA-256 `11f89b2888ad3ccb8669bcf81977aff7c956b23feebffcc593fc11952eef41f2` |
 | Machine paths and common credential patterns | No matches in 170 scanned public text files; pattern scanning is not an exhaustive secret guarantee |
 
-Private chats, model/account logs, experiment products, local installation receipts and simulator identifiers were not added. The root installer and metadata use the new slug; old names remain only where historical provenance or the unchanged repository URL requires them. Current scoped maintenance evidence and limitations are in [release scope](RELEASE_SCOPE.md) and [the package summary](../skills/work-by-desgin/reports/RELEASE_VALIDATION.md).
+Private chats, model/account logs, experiment products, local installation receipts and simulator identifiers were not added. The root installer and metadata use the new slug; old names remain only where historical provenance or the unchanged repository URL requires them. Current scoped maintenance evidence and limitations are in [release scope](RELEASE_SCOPE.md) and [the package summary](../skills/work-by-design/reports/RELEASE_VALIDATION.md).
 
 GitHub Actions has been updated to the new package path. Remote CI results must be read from Actions; these local checks do not claim that an unobserved remote run passed. No product-quality, all-platform or human-usability guarantee follows from the package checks.
 

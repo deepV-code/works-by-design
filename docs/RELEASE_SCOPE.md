@@ -1,6 +1,10 @@
-# work-by-desgin 0.2.0 — 2026-12-04
+# work-by-design 0.2.3 — 2026-12-06
 
-This release migrates the skill identifier, display name, invocation and package directory to `work-by-desgin` and publishes the reviewed R05 maintenance revision. The repository URL remains unchanged. Public version 0.2.0 continues the 0.1.0 series; historical 1.0.0 reports retain the earlier project identity.
+This release corrects the former `work-by-desgin` spelling in the current skill name, display name, invocation, package directory and installer. The repository address remains `deepV-code/works-by-design`. It also publishes the intervening reviewed 0.2.1 palette/direction-comparison changes and 0.2.2 approved rule clarifications. Historical original sources and test outcomes retain their identities.
+
+The 0.2.2 scope includes typography and leading boundaries, all context-menu commands being reachable through the main interface, limited-width Live Activity sizing, toggle defaults/project choices, ordinary/modal/minimized/immersive navigation, per-animation reduced-motion handling, icon and router summaries, background candidates, and material/shadow decisions. Android navigation visuals use a custom shell under the project policy while preserving system Back; Web uses actual links, browser history and appropriate controls. The complete current rationale is in the [platform evidence register](../skills/work-by-design/references/official-platform-compatibility.md#已裁决修订的依据与项目边界).
+
+The existing reviewed R05 content remains included; R06 remains excluded. The earlier R05 maintenance review and publication history are described below. Shared principles and platform-specific implementations still need fuller rule-by-rule mapping; current numbered-library pass rates must not be used to compare platform quality.
 
 ## Included
 
@@ -19,4 +23,4 @@ Publication validates the exported package, identity, helper behavior, Markdown 
 
 ## Public evidence
 
-Private chats, experiment products, raw model traces, account receipts, machine paths and device identifiers are not added. Existing public historical evidence stays unchanged. A scoped release summary is included in [RELEASE_VALIDATION.md](../skills/work-by-desgin/reports/RELEASE_VALIDATION.md). See [PUBLIC_EXPORT.md](../skills/work-by-desgin/reports/PUBLIC_EXPORT.md) for prior export transformations and [PUBLICATION_CHECKS.md](PUBLICATION_CHECKS.md) for release checks.
+Private chats, experiment products, raw model traces, account receipts, machine paths and device identifiers are not added. Existing public historical evidence stays unchanged. A scoped release summary is included in [RELEASE_VALIDATION.md](../skills/work-by-design/reports/RELEASE_VALIDATION.md). See [PUBLIC_EXPORT.md](../skills/work-by-design/reports/PUBLIC_EXPORT.md) for prior export transformations and [PUBLICATION_CHECKS.md](PUBLICATION_CHECKS.md) for release checks.
